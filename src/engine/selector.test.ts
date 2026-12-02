@@ -1,0 +1,103 @@
+import { describe, expect, it } from 'vitest';
+import type { City, CityFeatures, Question } from '../types';
+import { FEATURE_KEYS } from '../types';
+import { applyAnswer, createInitialState } from './matcher';
+import { selectNextQuestion } from './selector';
+
+function features(overrides: Partial<CityFeatures> = {}): CityFeatures {
+  return { ...(Object.fromEntries(FEATURE_KEYS.map((key) => [key, 0.5])) as CityFeatures), ...overrides };
+}
+
+const base = {
+  country: '测试国',
+  countryCode: 'TS',
+  scope: 'global' as const,
+  latitude: 0,
+  longitude: 0,
+  profileLevel: 'curated' as const,
+  summary: '测试城市',
+  highlights: ['测试'],
+  sources: ['测试'],
+};
+
+const cities: City[] = [
+  { ...base, id: 'a', name: '甲', features: features({ coastal: 0.9, mountain: 0.1, urbanIntensity: 0.8 }) },
+  { ...base, id: 'b', name: '乙', features: features({ coastal: 0.1, mountain: 0.9, urbanIntensity: 0.2 }) },
+  { ...base, id: 'c', name: '丙', features: features({ coastal: 0.8, mountain: 0.2, urbanIntensity: 0.7 }) },
+  { ...base, id: 'd', name: '丁', features: features({ coastal: 0.2, mountain: 0.8, urbanIntensity: 0.3 }) },
+];
+
+const questions: Question[] = [
+  {
+    id: 'strong-coast', type: 'choice', category: 'geography', prompt: '你想靠近海吗？',
+    options: [
+      { id: 'yes', label: '想', signals: [{ feature: 'coastal', target: 0.9, weight: 1 }] },
+      { id: 'no', label: '不想', signals: [{ feature: 'coastal', target: 0.1, weight: 1 }] },
+      { id: 'maybe', label: '都可以', signals: [{ feature: 'coastal', target: 0.5, weight: 0.2 }] },
+      { id: 'unsure', label: '我不太确定', signals: [] },
+    ],
+  },
+  {
+    id: 'strong-mountain', type: 'choice', category: 'geography', prompt: '你想靠近山吗？',
+    options: [
+      { id: 'yes', label: '想', signals: [{ feature: 'mountain', target: 0.9, weight: 1 }] },
+      { id: 'no', label: '不想', signals: [{ feature: 'mountain', target: 0.1, weight: 1 }] },
+      { id: 'maybe', label: '都可以', signals: [{ feature: 'mountain', target: 0.5, weight: 0.2 }] },
+      { id: 'unsure', label: '我不太确定', signals: [] },
+    ],
+  },
+  {
+    id: 'weak-middle', type: 'choice', category: 'pace', prompt: '中间选项？',
+    options: [
+      { id: 'a', label: '甲', signals: [{ feature: 'coastal', target: 0.5, weight: 0.01 }] },
+      { id: 'b', label: '乙', signals: [{ feature: 'mountain', target: 0.5, weight: 0.01 }] },
+      { id: 'c', label: '丙', signals: [{ feature: 'urbanIntensity', target: 0.5, weight: 0.01 }] },
+      { id: 'unsure', label: '我不太确定', signals: [] },
+    ],
+  },
+  {
+    id: 'city-energy', type: 'choice', category: 'pace', prompt: '你想要热闹还是安静？',
+    options: [
+      { id: 'busy', label: '热闹', signals: [{ feature: 'urbanIntensity', target: 0.9, weight: 0.8 }] },
+      { id: 'quiet', label: '安静', signals: [{ feature: 'urbanIntensity', target: 0.1, weight: 0.8 }] },
+      { id: 'mix', label: '两者之间', signals: [{ feature: 'urbanIntensity', target: 0.5, weight: 0.3 }] },
+      { id: 'unsure', label: '我不太确定', signals: [] },
+    ],
+  },
+];
+
+describe('自适应选题', () => {
+  it('从第一题起就能选出题目', () => {
+    const state = createInitialState(cities);
+    expect(selectNextQuestion(state, cities, questions, [])).not.toBeNull();
+  });
+
+  it('不重复已问题目', () => {
+    const state = createInitialState(cities);
+    const next = selectNextQuestion(state, cities, questions, ['strong-coast']);
+    expect(next?.id).not.toBe('strong-coast');
+  });
+
+  it('不把题库数组顺序当作策略', () => {
+    const state = createInitialState(cities);
+    const forward = selectNextQuestion(state, cities, questions, []);
+    const reverse = selectNextQuestion(state, cities, [...questions].reverse(), []);
+    expect(forward?.id).toBe(reverse?.id);
+  });
+
+  it('优先选择当前区分度更高的题', () => {
+    const state = createInitialState(cities);
+    const next = selectNextQuestion(state, cities, questions, []);
+    expect(['strong-coast', 'strong-mountain', 'city-energy']).toContain(next?.id);
+    expect(next?.id).not.toBe('weak-middle');
+  });
+
+  it('后面的题会随当前后验变化', () => {
+    const initial = createInitialState(cities);
+    const first = questions[0];
+    const coastState = applyAnswer(initial, cities, first, first.options[0]);
+    const next = selectNextQuestion(coastState, cities, questions, ['strong-coast']);
+    expect(next).not.toBeNull();
+    expect(next?.id).not.toBe('strong-coast');
+  });
+});

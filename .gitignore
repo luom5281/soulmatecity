@@ -1,0 +1,14 @@
+node_modules/
+dist/
+work/
+outputs/
+.firecrawl/
+playwright-report/
+test-results/
+*.tsbuildinfo
+.DS_Store
+
+# 气候实验因接口限流未纳入正式构建
+scripts/fetch-climate.mjs
+scripts/enrich-climate.mjs
+scripts/climate-normals.json

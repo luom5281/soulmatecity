@@ -1,0 +1,4612 @@
+{
+  "global-5128581": {
+    "qid": "60",
+    "label": "纽约",
+    "population": 8804190,
+    "area": 1213.369839,
+    "latitude": 40.712777777,
+    "longitude": -74.006111111,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/NYC%20Downtown%20Manhattan%20Skyline%20seen%20from%20Paulus%20Hook%202019-12-20%20IMG%207347%20FRD%20%28cropped%29.jpg",
+    "website": "https://www.nyc.gov/main"
+  },
+  "global-2643743": {
+    "qid": "84",
+    "label": "伦敦",
+    "population": 8799728,
+    "area": 1572,
+    "latitude": 51.507222222,
+    "longitude": -0.1275,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/London%20Skyline%20%28125508655%29.jpeg",
+    "website": "https://www.london.gov.uk/"
+  },
+  "global-360630": {
+    "qid": "85",
+    "label": "开罗",
+    "population": 9801536,
+    "area": 528,
+    "latitude": 30.044444444,
+    "longitude": 31.235833333,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Cairo%20Skyline%20%282020%29.jpg",
+    "website": "https://www.cairo.gov.eg/"
+  },
+  "global-361058": {
+    "qid": "87",
+    "label": "亚历山大",
+    "population": 5362517,
+    "area": 2523,
+    "latitude": 31.1975,
+    "longitude": 29.8925,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/AlexandriaSkyline.jpg",
+    "website": "http://www.alexandria.gov.eg/"
+  },
+  "global-745044": {
+    "qid": "406",
+    "label": "伊斯坦布尔",
+    "population": 15655924,
+    "area": 5343,
+    "latitude": 41.01,
+    "longitude": 28.960277777,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Istanbul%20Montage%202016.png",
+    "website": "http://www.istanbul.gov.tr/"
+  },
+  "global-524901": {
+    "qid": "649",
+    "label": "莫斯科",
+    "population": 13274285,
+    "area": 2562,
+    "latitude": 55.750555555,
+    "longitude": 37.6175,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Saint%20Basil%27s%20Cathedral%20and%20the%20Red%20Square.jpg",
+    "website": "https://visit-moscow-city.ru/"
+  },
+  "global-498817": {
+    "qid": "656",
+    "label": "圣彼得堡",
+    "population": 5652922,
+    "area": 1439,
+    "latitude": 59.95,
+    "longitude": 30.316666666,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Peter%20%26%20Paul%20fortress%20in%20SPB%2003.jpg",
+    "website": "https://kvs.gov.spb.ru/en/"
+  },
+  "global-1816670": {
+    "qid": "956",
+    "label": "北京市",
+    "population": 21893095,
+    "area": 16410.54,
+    "latitude": 39.90403,
+    "longitude": 116.407526,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Skyline%20of%20Beijing%20CBD%20with%20B-5906%20approaching%20%2820211016171955%29.jpg",
+    "website": "https://www.beijing.gov.cn/"
+  },
+  "global-1279233": {
+    "qid": "1070",
+    "label": "艾哈迈达巴德",
+    "population": 7645000,
+    "area": 395,
+    "latitude": 23.021944444,
+    "longitude": 72.579722222,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Amdavad%20Aerial.jpg",
+    "website": "https://ahmedabadcity.gov.in/"
+  },
+  "global-1275339": {
+    "qid": "1156",
+    "label": "孟买",
+    "population": 15414288,
+    "area": 603,
+    "latitude": 19.075833333,
+    "longitude": 72.8775,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Panoramic%20view%20of%20Taj%20Palace%20Hotel%20and%20Taj%20Tower%20with%20the%20iconic%20Gateway%20of%20India%20in%20the%20background%20%28cropped%29.jpg",
+    "website": "https://portal.mcgm.gov.in/"
+  },
+  "global-1273294": {
+    "qid": "1353",
+    "label": "德里",
+    "population": 26495000,
+    "area": 1397.3,
+    "latitude": 28.666666666,
+    "longitude": 77.216666666,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Red%20Fort%20in%20Delhi%2003-2016%20img3.jpg",
+    "website": "https://mcdonline.nic.in/"
+  },
+  "global-1185241": {
+    "qid": "1354",
+    "label": "达卡市",
+    "population": 16800000,
+    "area": 368,
+    "latitude": 23.728888888,
+    "longitude": 90.394444444,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Dhaka%20skyline1.jpg",
+    "website": "https://dhaka.gov.bd/"
+  },
+  "global-1277333": {
+    "qid": "1355",
+    "label": "班加罗尔",
+    "population": 12327000,
+    "area": 741,
+    "latitude": 12.9791198,
+    "longitude": 77.5912997,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/UB%20City.jpg",
+    "website": "https://gba.karnataka.gov.in/"
+  },
+  "global-1269843": {
+    "qid": "1361",
+    "label": "海得拉巴",
+    "population": 9191000,
+    "area": 2053,
+    "latitude": 17.361666666,
+    "longitude": 78.474722222,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Hyderabad%20Montage%202020.jpg",
+    "website": "http://www.ghmc.gov.in/"
+  },
+  "global-3530597": {
+    "qid": "1489",
+    "label": "墨西哥城",
+    "population": 9209944,
+    "area": 1485,
+    "latitude": 19.353773,
+    "longitude": -99.13589,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Sobrevuelos%20CDMX%20HJ2A5091%20%2840386338731%29.jpg",
+    "website": "https://mexicocity.cdmx.gob.mx/"
+  },
+  "global-1850147": {
+    "qid": "1490",
+    "label": "东京都",
+    "population": 14264798,
+    "area": 2194.05,
+    "latitude": 35.689444444,
+    "longitude": 139.691666666,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Skyscrapers%20of%20Shinjuku%202009%20January%20%28revised%29.jpg",
+    "website": "https://www.metro.tokyo.lg.jp/"
+  },
+  "global-2293538": {
+    "qid": "1515",
+    "label": "阿比让",
+    "population": 5616633,
+    "area": 2119,
+    "latitude": 5.336388888,
+    "longitude": -4.026666666,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Plateau%202010%2C%20Abidjan.jpg",
+    "website": "https://www.abidjan.district.ci/"
+  },
+  "global-98182": {
+    "qid": "1530",
+    "label": "巴格达",
+    "population": 8126755,
+    "area": 673,
+    "latitude": 33.315277777,
+    "longitude": 44.366111111,
+    "image": "",
+    "website": "https://amanatbaghdad.gov.iq"
+  },
+  "global-1566083": {
+    "qid": "1854",
+    "label": "胡志明市",
+    "population": 14002598,
+    "area": 6772.59,
+    "latitude": 10.775555555,
+    "longitude": 106.701944444,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ho%20Chi%20Minh%20City%20Skyline.jpg",
+    "website": "http://www.hochiminhcity.gov.vn/"
+  },
+  "global-1581130": {
+    "qid": "1858",
+    "label": "河内",
+    "population": 8717600,
+    "area": 3359.84,
+    "latitude": 21.0245,
+    "longitude": 105.84117,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Th%C3%A1p%20R%C3%B9a%20-%20NKS.jpg",
+    "website": "https://hanoi.gov.vn/"
+  },
+  "global-1609350": {
+    "qid": "1861",
+    "label": "曼谷",
+    "population": 5676648,
+    "area": 1568.737,
+    "latitude": 13.75,
+    "longitude": 100.516666666,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Temple%20of%20the%20Emerald%20of%20buddha%20or%20Wat%20Phra%20Kaew%20%28cropped%29.jpg",
+    "website": "https://bangkok.go.th/"
+  },
+  "global-1668341": {
+    "qid": "1867",
+    "label": "台北市",
+    "population": 2442991,
+    "area": 271.7997,
+    "latitude": 25.0375,
+    "longitude": 121.5625,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/20260204%20Taipei%2C%20Taiwan%20Skyline.jpg",
+    "website": "https://www.gov.taipei/"
+  },
+  "global-160263": {
+    "qid": "1960",
+    "label": "达累斯萨拉姆",
+    "population": 4715000,
+    "area": 1393,
+    "latitude": -6.816111111,
+    "longitude": 39.280277777,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Dar%20es%20Salaam%20before%20dusk.jpg",
+    "website": "http://www.dcc.go.tz/"
+  },
+  "global-3688689": {
+    "qid": "2841",
+    "label": "波哥大",
+    "population": 8034649,
+    "area": 1578,
+    "latitude": 4.60971,
+    "longitude": -74.08175,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Centro%20internacional.JPG",
+    "website": "https://bogota.gov.co"
+  },
+  "global-3936456": {
+    "qid": "2868",
+    "label": "利马",
+    "population": 9943800,
+    "area": 2672.28,
+    "latitude": -12.06,
+    "longitude": -77.0375,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Plaza%20Mayor%20de%20Lima-1.jpg",
+    "website": ""
+  },
+  "global-2147714": {
+    "qid": "3130",
+    "label": "悉尼",
+    "population": 5450496,
+    "area": 12144.6,
+    "latitude": -33.867777777,
+    "longitude": 151.21,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/00%203178%20Sydney%2C%20Australia.jpg",
+    "website": "https://www.cityofsydney.nsw.gov.au/"
+  },
+  "global-2158177": {
+    "qid": "3141",
+    "label": "墨尔本",
+    "population": 5350705,
+    "area": 9993,
+    "latitude": -37.814166666,
+    "longitude": 144.963055555,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Melbourne%20CBD%20and%20Ceremonial%20Avenue%20%28in%202024%29%20as%20seen%20from%20the%20rooftop%20of%20Shrine%20of%20Remembrance.jpg",
+    "website": "https://www.visitmelbourne.com/"
+  },
+  "global-112931": {
+    "qid": "3616",
+    "label": "德黑兰",
+    "population": 8693706,
+    "area": 686,
+    "latitude": 35.688888888,
+    "longitude": 51.389722222,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/North%20of%20tehran.jpg",
+    "website": "https://www.tehran.ir/"
+  },
+  "global-1642911": {
+    "qid": "3630",
+    "label": "雅加达",
+    "population": 11135191,
+    "area": 662,
+    "latitude": -6.175277777,
+    "longitude": 106.826944444,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Jakarta.jpg",
+    "website": "https://www.jakarta.go.id/"
+  },
+  "global-2314302": {
+    "qid": "3838",
+    "label": "金沙萨",
+    "population": 14565700,
+    "area": 9965,
+    "latitude": -4.321944444,
+    "longitude": 15.311944444,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Vue%20Kinshasa.jpg",
+    "website": "http://www.kinshasa.cd"
+  },
+  "global-1808926": {
+    "qid": "4970",
+    "label": "杭州市",
+    "population": 11936010,
+    "area": 16853.57,
+    "latitude": 30.25,
+    "longitude": 120.1675,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Huanglong%20%26%20Broken%20Bridge%20-%20Hangzhou%20City%20%26%20West%20Lake%20near%20Broken%20Bridge.jpg",
+    "website": "http://www.hangzhou.gov.cn/"
+  },
+  "global-1790630": {
+    "qid": "5826",
+    "label": "西安市",
+    "population": 12952907,
+    "area": 10096.81,
+    "latitude": 34.261111111,
+    "longitude": 108.942222222,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/%E8%A5%BF%E5%AE%89%E9%92%9F%E6%A5%BC2020%20%281%29.jpg",
+    "website": "http://www.xa.gov.cn/"
+  },
+  "global-1174872": {
+    "qid": "8660",
+    "label": "卡拉奇",
+    "population": 14910352,
+    "area": 3527,
+    "latitude": 24.86,
+    "longitude": 67.01,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Karachi%20from%20above.jpg",
+    "website": "http://www.kmc.gos.pk/"
+  },
+  "global-2332459": {
+    "qid": "8673",
+    "label": "拉各斯",
+    "population": 15070000,
+    "area": 1171.28,
+    "latitude": 6.456111111,
+    "longitude": 3.393611111,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Skywater.jpg",
+    "website": "http://www.lagosstate.gov.ng/"
+  },
+  "global-1835848": {
+    "qid": "8684",
+    "label": "首尔",
+    "population": 9668465,
+    "area": 605.25,
+    "latitude": 37.56,
+    "longitude": 126.99,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/%EB%8D%95%EC%88%98%EA%B6%81%EC%9D%98%20%EA%B0%80%EC%9D%84.jpg",
+    "website": "https://english.seoul.go.kr/"
+  },
+  "global-1796236": {
+    "qid": "8686",
+    "label": "上海市",
+    "population": 24870895,
+    "area": 6341,
+    "latitude": 31.2325,
+    "longitude": 121.469166666,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/%E4%B8%8A%E6%B5%B7%C2%B7%E4%B8%8A%E6%B5%B7%E5%B8%82%C2%B7%EF%BC%88%E4%BF%AF%E6%8B%8D%EF%BC%89.jpg",
+    "website": "https://shanghai.gov.cn"
+  },
+  "global-1172451": {
+    "qid": "11739",
+    "label": "拉合尔",
+    "population": 11126285,
+    "area": 1772,
+    "latitude": 31.549722222,
+    "longitude": 74.343611111,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Eye%20Of%20Lahore%20%28Minar%20e%20Pakistan%29%20evening.jpg",
+    "website": "https://lahore-mc.punjab.gov.pk/"
+  },
+  "global-1809858": {
+    "qid": "16572",
+    "label": "广州市",
+    "population": 18676605,
+    "area": 7248.86,
+    "latitude": 23.13,
+    "longitude": 113.26,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Canton%20Tower%2020220626%20%28cropped%29.jpg",
+    "website": "https://www.gz.gov.cn/"
+  },
+  "global-1799962": {
+    "qid": "16666",
+    "label": "南京市",
+    "population": 9314685,
+    "area": 6587.02,
+    "latitude": 32.060833333,
+    "longitude": 118.778888888,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Nanjing%20CBD%20from%20City%20Wall.jpg",
+    "website": "https://www.nanjing.gov.cn/"
+  },
+  "global-1815286": {
+    "qid": "30002",
+    "label": "成都市",
+    "population": 20937757,
+    "area": 14378,
+    "latitude": 30.66,
+    "longitude": 104.063333333,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/%E9%9B%AA%E5%B1%B1%E4%B8%8B%E7%9A%84%E6%88%90%E9%83%BD%E5%B8%82%E5%A4%A9%E9%99%85%E7%BA%BF%20Chengdu%20skyline%20with%20snow%20capped%20mountains.jpg",
+    "website": "http://www.chengdu.gov.cn"
+  },
+  "global-993800": {
+    "qid": "34647",
+    "label": "约翰内斯堡",
+    "population": 4803262,
+    "area": 1644,
+    "latitude": -26.204361111,
+    "longitude": 28.041638888,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Johannesburg%20CBD.jpg",
+    "website": "https://joburg.org.za/"
+  },
+  "global-1886760": {
+    "qid": "42622",
+    "label": "苏州市",
+    "population": 12748262,
+    "area": 8657.32,
+    "latitude": 31.3,
+    "longitude": 120.619444444,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/%E4%B8%9C%E6%96%B9%E4%B9%8B%E9%97%A81.jpg",
+    "website": "http://www.suzhou.gov.cn"
+  },
+  "global-1797929": {
+    "qid": "170322",
+    "label": "青岛市",
+    "population": 10071722,
+    "area": 11282,
+    "latitude": 36.116666666,
+    "longitude": 120.4,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/%E9%9D%92%E5%B2%9B%E6%B9%9B%E5%B1%B1%E5%8F%8A%E5%A4%AA%E5%B9%B3%E5%B1%B1%E4%BF%AF%E7%9E%B0%202018-10-10.jpg",
+    "website": "http://english.qingdao.gov.cn"
+  },
+  "global-1804651": {
+    "qid": "182852",
+    "label": "昆明市",
+    "population": 8460088,
+    "area": 21013,
+    "latitude": 25.043333333,
+    "longitude": 102.706111111,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/%E4%BA%94%E5%8D%8E%E5%8C%BA%E4%B8%8E%E7%9B%98%E9%BE%99%E5%8C%BA%E5%A4%A9%E9%99%85%E7%BA%BF%20-%20%E8%88%AA%E6%8B%8D%20-%202025-05-16%2003.jpg",
+    "website": "https://www.km.gov.cn/"
+  },
+  "global-2335204": {
+    "qid": "182984",
+    "label": "卡诺",
+    "population": 4348000,
+    "area": 499,
+    "latitude": 12,
+    "longitude": 8.516666666,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/KanofromDalaHill.jpg",
+    "website": ""
+  },
+  "global-1795565": {
+    "qid": "28795105",
+    "label": "深圳",
+    "latitude": 22.54554,
+    "longitude": 114.0683,
+    "image": "",
+    "website": ""
+  },
+  "global-1880252": {
+    "qid": "49755161",
+    "label": "Q49755161",
+    "latitude": 1.28967,
+    "longitude": 103.85007,
+    "image": "",
+    "website": ""
+  },
+  "global-2950159": {
+    "qid": "64",
+    "label": "柏林",
+    "population": 3700577,
+    "area": 891.12,
+    "latitude": 52.516666666,
+    "longitude": 13.383333333,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Cityscape%20Berlin.jpg",
+    "website": "https://www.berlin.de/"
+  },
+  "global-5368361": {
+    "qid": "65",
+    "label": "洛杉矶",
+    "population": 3898747,
+    "area": 1302.15171,
+    "latitude": 34.05223,
+    "longitude": -118.24368,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Los%20Angeles%20with%20Mount%20Baldy.jpg",
+    "website": "https://lacity.gov/"
+  },
+  "global-6167865": {
+    "qid": "172",
+    "label": "多伦多",
+    "population": 2794356,
+    "area": 630.21,
+    "latitude": 43.670277777,
+    "longitude": -79.386666666,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Sunset%20Toronto%20Skyline%20Panorama%20Crop%20from%20Snake%20Island.jpg",
+    "website": "https://www.toronto.ca/"
+  },
+  "global-292223": {
+    "qid": "612",
+    "label": "迪拜",
+    "population": 3944751,
+    "area": 35,
+    "latitude": 25.269722222,
+    "longitude": 55.309444444,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Dubai%20Skyline%20mit%20Burj%20Khalifa%20%28cropped%29.jpg",
+    "website": "http://dubai.ae"
+  },
+  "global-1275004": {
+    "qid": "1348",
+    "label": "加尔各答",
+    "population": 4496694,
+    "area": 206.08,
+    "latitude": 22.5675,
+    "longitude": 88.37,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ketan%20donate4.jpg",
+    "website": "https://www.kmcgov.in"
+  },
+  "global-1264527": {
+    "qid": "1352",
+    "label": "金奈",
+    "population": 6599000,
+    "area": 426830040,
+    "latitude": 13.0825,
+    "longitude": 80.275,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ripon%20Building%20aerial%20view.jpg",
+    "website": "https://chennaicorporation.gov.in/"
+  },
+  "global-1692192": {
+    "qid": "1475",
+    "label": "奎松市",
+    "population": 3084270,
+    "area": 171.71,
+    "latitude": 14.65,
+    "longitude": 121.0475,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Katipunan%20area%20with%20Eastwood%20%28view%20from%20SMDC%20Blue%29%20%28Quezon%20City%20and%20Marikina%29%282017-09-06%29.jpg",
+    "website": "https://quezoncity.gov.ph/"
+  },
+  "global-3435910": {
+    "qid": "1486",
+    "label": "布宜诺斯艾利斯",
+    "population": 3121707,
+    "area": 203.3,
+    "latitude": -34.599722222,
+    "longitude": -58.381944444,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Vista%20a%C3%A9rea%20de%20la%20Plaza%20del%20Congreso%2010.jpg",
+    "website": "https://buenosaires.gob.ar"
+  },
+  "global-3646738": {
+    "qid": "1533",
+    "label": "加拉加斯",
+    "population": 2245744,
+    "area": 776,
+    "latitude": 10.506111111,
+    "longitude": -66.914444444,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Caracas%20desde%20el%20%C3%A1vila.jpg",
+    "website": "https://www.caracas.gob.ve/"
+  },
+  "global-1259229": {
+    "qid": "1538",
+    "label": "浦那",
+    "population": 6200000,
+    "area": 710,
+    "latitude": 18.521111111,
+    "longitude": 73.855277777,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Shaniwar%20Wada%20Main%20Gate%2001.jpg",
+    "website": "https://www.pmc.gov.in"
+  },
+  "global-703448": {
+    "qid": "1899",
+    "label": "基辅",
+    "population": 2952301,
+    "area": 848,
+    "latitude": 50.45,
+    "longitude": 30.523611111,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Kyiv%20%28234807751%29.jpeg",
+    "website": "https://kyivcity.gov.ua"
+  },
+  "global-3871336": {
+    "qid": "2887",
+    "label": "圣地亚哥",
+    "population": 6257516,
+    "area": 837.89,
+    "latitude": -33.4375,
+    "longitude": -70.65,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Santiago%20de%20Chile%2C%20Desde%20Cerro%20San%20Crist%C3%B3bal%20%28cropped%29.jpg",
+    "website": "https://www.gobiernosantiago.cl/"
+  },
+  "global-3652462": {
+    "qid": "2900",
+    "label": "基多",
+    "population": 1763275,
+    "area": 372.39,
+    "latitude": -0.22,
+    "longitude": -78.5125,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/FACHADA%20ASAMBLEA%20NACIONAL.%20QUITO%2C%2020%20DE%20FEBRERO%202020.%2001.jpg",
+    "website": ""
+  },
+  "global-344979": {
+    "qid": "3624",
+    "label": "亚的斯亚贝巴",
+    "population": 5704000,
+    "area": 526.99,
+    "latitude": 9.035833333,
+    "longitude": 38.7525,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/AddisView.jpg",
+    "website": "https://cityaddisababa.gov.et/"
+  },
+  "global-323786": {
+    "qid": "3640",
+    "label": "安卡拉",
+    "population": 5803482,
+    "area": 25632,
+    "latitude": 39.93576,
+    "longitude": 32.83869,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ankara%20%2816290014657%29.jpg",
+    "website": "https://www.ankara.bel.tr/"
+  },
+  "global-108410": {
+    "qid": "3692",
+    "label": "利雅得",
+    "population": 7009100,
+    "area": 1798,
+    "latitude": 24.638333333,
+    "longitude": 46.715,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Riyadh%20Skyline.jpg",
+    "website": "https://riyadh.sa/en/"
+  },
+  "global-184745": {
+    "qid": "3870",
+    "label": "内罗毕",
+    "population": 5545000,
+    "area": 696,
+    "latitude": -1.286388888,
+    "longitude": 36.817222222,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Nairobi%2C%20view%20from%20KICC.JPG",
+    "website": "https://nairobi.go.ke/"
+  },
+  "global-2240449": {
+    "qid": "3897",
+    "label": "罗安达",
+    "population": 2487444,
+    "area": 113000000,
+    "latitude": -8.815,
+    "longitude": 13.23,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Luanda%20feb09%20ost01.jpg",
+    "website": ""
+  },
+  "global-1255364": {
+    "qid": "4629",
+    "label": "苏拉特",
+    "population": 5935000,
+    "area": 327,
+    "latitude": 21.205,
+    "longitude": 72.84,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Surat%20at%20night.JPG",
+    "website": "http://www.suratmunicipal.org"
+  },
+  "global-3369157": {
+    "qid": "5465",
+    "label": "开普敦",
+    "population": 3776313,
+    "area": 2454.72,
+    "latitude": -33.925277777,
+    "longitude": 18.423888888,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ciudad%20del%20Cabo%20desde%20Cabeza%20de%20Le%C3%B3n%2C%20Sud%C3%A1frica%2C%202018-07-22%2C%20DD%2034.jpg",
+    "website": "http://www.capetown.gov.za"
+  },
+  "global-1007311": {
+    "qid": "5468",
+    "label": "德班",
+    "population": 595061,
+    "area": 225.91,
+    "latitude": -29.858333333,
+    "longitude": 31.025,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Durban%20-%20panoramio%20-%20---%3DXEON%3D---.jpg",
+    "website": "https://www.durban.gov.za/"
+  },
+  "global-1138958": {
+    "qid": "5838",
+    "label": "喀布尔",
+    "population": 5333284,
+    "area": 275,
+    "latitude": 34.532777777,
+    "longitude": 69.165833333,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Kabul%20TV%20Hill%20view.jpg",
+    "website": ""
+  },
+  "global-2553604": {
+    "qid": "7903",
+    "label": "卡萨布兰卡",
+    "population": 3215935,
+    "area": 384,
+    "latitude": 33.599166666,
+    "longitude": -7.62,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Au%20centre%20de%20Casablanca%20%288177200639%29.jpg",
+    "website": "https://www.casablancacity.ma/fr"
+  },
+  "global-1625822": {
+    "qid": "11462",
+    "label": "泗水",
+    "population": 3009286,
+    "area": 351,
+    "latitude": -7.246283611,
+    "longitude": 112.737767222,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Surabaya%20skyline.jpg",
+    "website": "http://www.surabaya.go.id"
+  },
+  "global-1838524": {
+    "qid": "16520",
+    "label": "釜山",
+    "population": 3453198,
+    "area": 769.83,
+    "latitude": 35.18,
+    "longitude": 129.075,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Korea-Busan-Busan%20Tower-01.jpg",
+    "website": "http://busan.go.kr/eng"
+  },
+  "global-2174003": {
+    "qid": "34932",
+    "label": "布里斯班",
+    "population": 2706966,
+    "area": 15826,
+    "latitude": -27.467777777,
+    "longitude": 153.027777777,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Skyline%20of%20Brisbane%20from%20Kangaroo%20Point%20Cliffs%20Park%2C%20Nov%202020%2C%2005.jpg",
+    "website": "https://www.brisbane.qld.gov.au/"
+  },
+  "global-311046": {
+    "qid": "35997",
+    "label": "伊兹密尔",
+    "population": 4493242,
+    "area": 944,
+    "latitude": 38.41273,
+    "longitude": 27.13838,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Izmir%20%2815383066346%29.jpg",
+    "website": "https://www.izmir.bel.tr/"
+  },
+  "global-1298824": {
+    "qid": "37995",
+    "label": "仰光",
+    "population": 6874000,
+    "area": 576,
+    "latitude": 16.795,
+    "longitude": 96.16,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/2016%20Rangun%2C%20Dawny%20budynek%20S%C4%85du%20Najwy%C5%BCszego%20%2815%29.jpg",
+    "website": "https://www.ycdc.gov.mm/"
+  },
+  "global-1848354": {
+    "qid": "38283",
+    "label": "横滨市",
+    "population": 3757630,
+    "area": 437.71,
+    "latitude": 35.450333333,
+    "longitude": 139.634222222,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Minato-mirai%20from%20Yamashita%20Park%20at%20night.jpg",
+    "website": "https://www.city.yokohama.lg.jp/"
+  },
+  "global-750269": {
+    "qid": "40738",
+    "label": "布尔萨",
+    "population": 2901396,
+    "area": 11043,
+    "latitude": 40.191330555,
+    "longitude": 29.080538888,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/City%20of%20Bursa.jpg",
+    "website": "http://www.bursa.bel.tr/"
+  },
+  "global-1799397": {
+    "qid": "42780",
+    "label": "宁波市",
+    "population": 9404283,
+    "area": 9365.58,
+    "latitude": 29.875,
+    "longitude": 121.549166666,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ningbo%20South%20Business%20District%2024-09-2018.jpg",
+    "website": "http://www.ningbo.gov.cn/index.html"
+  },
+  "global-1269515": {
+    "qid": "66485",
+    "label": "斋浦尔",
+    "population": 3073350,
+    "area": 467,
+    "latitude": 26.915,
+    "longitude": 75.82,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Jaipur%20Montage.png",
+    "website": "http://jaipurmc.org/"
+  },
+  "global-1267995": {
+    "qid": "66568",
+    "label": "坎普尔",
+    "population": 4581268,
+    "area": 3155,
+    "latitude": 26.4725,
+    "longitude": 80.331111111,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/JK%20Temple%28Juggilal%20Kamlapati%20temple%29%20is%20a%20temple%20in%20the%20Indian%20city%20of%20Kanpur.It%20is%20considered%20to%20be%20a%20unique%20blend%20of%20ancient%20and%20modern%20architecture.jpg",
+    "website": "https://kanpurnagar.nic.in/"
+  },
+  "global-1810821": {
+    "qid": "68481",
+    "label": "福州市",
+    "population": 8291268,
+    "area": 12250.72,
+    "latitude": 26.076944444,
+    "longitude": 119.291666666,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Fuzhou%20Taixi%20CBD.jpg",
+    "website": "https://www.fuzhou.gov.cn/"
+  },
+  "global-1790645": {
+    "qid": "68744",
+    "label": "厦门市",
+    "population": 5163970,
+    "area": 1699.39,
+    "latitude": 24.479722222,
+    "longitude": 118.081944444,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Xiamen%20night%20cityscape%202018%20-%20Flickr%20-%20Jaykhuang.jpg",
+    "website": "http://www.xiamen.gov.cn"
+  },
+  "global-360995": {
+    "qid": "81788",
+    "label": "吉萨",
+    "population": 4458135,
+    "area": 187,
+    "latitude": 29.987,
+    "longitude": 31.2118,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Giza%20Corniche.jpg",
+    "website": "http://www.giza.gov.eg/English/default.aspx"
+  },
+  "global-1166993": {
+    "qid": "93230",
+    "label": "拉瓦尔品第",
+    "population": 2098231,
+    "area": 5286,
+    "latitude": 33.6007,
+    "longitude": 73.0679,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Rawalpindi%20railway%20station%204.JPG",
+    "website": "http://www.rawalpindi.gov.pk/"
+  },
+  "global-1179400": {
+    "qid": "173985",
+    "label": "费萨拉巴德",
+    "population": 3203846,
+    "area": 1269.094174,
+    "latitude": 31.418,
+    "longitude": 73.079,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Clocktower%20Faisalabad%2C%20Panorama.jpg",
+    "website": "http://www.faisalabad.gov.pk/"
+  },
+  "global-2339354": {
+    "qid": "183298",
+    "label": "伊巴丹",
+    "population": 2559853,
+    "area": 3080,
+    "latitude": 7.3775,
+    "longitude": 3.905833333,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Aerial%20view%20of%20Ibadan%20from%20the%20top%20of%20Mapo%20Hall%201.jpg",
+    "website": "https://oyostate.gov.ng/"
+  },
+  "global-1809078": {
+    "qid": "189823",
+    "label": "海口市",
+    "population": 2873358,
+    "area": 2304,
+    "latitude": 20.02,
+    "longitude": 110.32,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Haikou%20skyline%206%20-%202009%2009%2007.jpg",
+    "website": "https://www.haikou.gov.cn"
+  },
+  "global-105343": {
+    "qid": "374365",
+    "label": "吉达",
+    "population": 4697000,
+    "area": 5460,
+    "latitude": 21.529166666,
+    "longitude": 39.161111111,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/%D8%A7%D9%84%D9%88%D8%A7%D8%AC%D9%87%D8%A9%20%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9%20%D9%81%D9%8A%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%AC%D8%AF%D8%A9%20%D8%BA%D8%B1%D8%A8%20%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9%20%282025%29.jpg",
+    "website": ""
+  },
+  "global-1205733": {
+    "qid": "376749",
+    "label": "吉大港",
+    "population": 3230507,
+    "area": 160.99,
+    "latitude": 22.335,
+    "longitude": 91.8325,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Chittagong%20collage.png",
+    "website": "https://ccc.gov.bd/"
+  },
+  "global-1168197": {
+    "qid": "1113311",
+    "label": "白沙瓦",
+    "population": 1970042,
+    "area": 1257,
+    "latitude": 34.014444444,
+    "longitude": 71.5675,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/City%20center%20Peshawar%20city.jpg",
+    "website": "https://cmgp.gkp.pk/"
+  },
+  "global-1871859": {
+    "qid": "27244260",
+    "label": "Q27244260",
+    "latitude": 39.03385,
+    "longitude": 125.75432,
+    "image": "",
+    "website": ""
+  },
+  "global-1815577": {
+    "qid": "49280524",
+    "label": "長沙",
+    "latitude": 28.19874,
+    "longitude": 112.97087,
+    "image": "",
+    "website": ""
+  },
+  "global-1668399": {
+    "qid": "49280784",
+    "label": "Q49280784",
+    "latitude": 24.1469,
+    "longitude": 120.6839,
+    "image": "",
+    "website": ""
+  },
+  "global-2460596": {
+    "qid": "49755115",
+    "label": "Building of the Ministry of Economy and Finance",
+    "latitude": 12.65,
+    "longitude": -8,
+    "image": "",
+    "website": ""
+  },
+  "global-3117735": {
+    "qid": "116170766",
+    "label": "Madrid city",
+    "population": 3332035,
+    "latitude": 40.40841191,
+    "longitude": -3.68760088,
+    "image": "",
+    "website": ""
+  },
+  "global-2988507": {
+    "qid": "90",
+    "label": "巴黎",
+    "population": 2103778,
+    "area": 105.4,
+    "latitude": 48.856666666,
+    "longitude": 2.352222222,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/La%20Tour%20Eiffel%20vue%20de%20la%20Tour%20Saint-Jacques%2C%20Paris%20ao%C3%BBt%202014%20%282%29.jpg",
+    "website": "https://www.paris.fr/"
+  },
+  "global-3169070": {
+    "qid": "220",
+    "label": "罗马",
+    "population": 2743851,
+    "area": 1287.36,
+    "latitude": 41.893055555,
+    "longitude": 12.482777777,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Rome%20Skyline%20%288012016319%29.jpg",
+    "website": "https://www.comune.roma.it/"
+  },
+  "global-4887398": {
+    "qid": "1297",
+    "label": "芝加哥",
+    "population": 2746388,
+    "area": 606.424,
+    "latitude": 41.881944444,
+    "longitude": -87.627777777,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/2010-02-19%203000x2000%20chicago%20skyline.jpg",
+    "website": "https://www.choosechicago.com/"
+  },
+  "global-3911925": {
+    "qid": "1491",
+    "label": "拉巴斯",
+    "population": 755732,
+    "area": 152,
+    "latitude": -16.495833333,
+    "longitude": -68.133333333,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/La%20Paz-center.jpg",
+    "website": "http://www.lapaz.bo/"
+  },
+  "global-1262180": {
+    "qid": "1513",
+    "label": "那格浦尔",
+    "population": 2405665,
+    "area": 218,
+    "latitude": 21.149722222,
+    "longitude": 79.080555555,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Sitabuldi%20Market.JPG",
+    "website": "https://nmcnagpur.gov.in/"
+  },
+  "global-3553478": {
+    "qid": "1563",
+    "label": "哈瓦那",
+    "population": 2492618,
+    "area": 728.26,
+    "latitude": 23.136666666,
+    "longitude": -82.358888888,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Cuba%20libre%20%286941395159%29.jpg",
+    "website": "https://www.lahabana.gob.cu/"
+  },
+  "global-53654": {
+    "qid": "2449",
+    "label": "摩加迪休",
+    "population": 2330708,
+    "area": 91,
+    "latitude": 2.039166666,
+    "longitude": 45.341944444,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Pictures%20from%20an%20armed%20convoy%20trip%20in%20Mogadishu.jpg",
+    "website": "https://bra.gov.so/"
+  },
+  "global-3469058": {
+    "qid": "2844",
+    "label": "巴西利亚",
+    "population": 2996899,
+    "area": 5802,
+    "latitude": -15.793888888,
+    "longitude": -47.882777777,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Planalto%20Central%20%28cropped%29.jpg",
+    "website": "http://www.brasilia.df.gov.br"
+  },
+  "global-2063523": {
+    "qid": "3183",
+    "label": "珀斯",
+    "population": 2141834,
+    "area": 6417,
+    "latitude": -31.955833333,
+    "longitude": 115.859722222,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Elizabeth%20Quay%20February%202016%20%28cropped%29.jpg",
+    "website": "https://perth.wa.gov.au/"
+  },
+  "global-2507480": {
+    "qid": "3561",
+    "label": "阿尔及尔",
+    "population": 2364230,
+    "area": 363,
+    "latitude": 36.776388888,
+    "longitude": 3.058611111,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Argel%203.jpg",
+    "website": "https://alger.mta.gov.dz/"
+  },
+  "global-2253354": {
+    "qid": "3718",
+    "label": "达喀尔",
+    "population": 1438725,
+    "area": 79.83,
+    "latitude": 14.672555555,
+    "longitude": -17.432,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Pointe%20des%20Almadies%20-%20Senegal.jpg",
+    "website": "https://dakarville.com/"
+  },
+  "global-2357048": {
+    "qid": "3777",
+    "label": "瓦加杜古",
+    "population": 2453496,
+    "area": 219300000,
+    "latitude": 12.368611111,
+    "longitude": -1.5275,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Monument%20aux%20h%C3%A9ros%20nationaux%20-%20Ouagadougou%20-%202024.jpg",
+    "website": "https://mairie-ouaga.bf/accueil"
+  },
+  "global-2352778": {
+    "qid": "3787",
+    "label": "阿布贾",
+    "population": 1693400,
+    "area": 713000000,
+    "latitude": 9.055555555,
+    "longitude": 7.491388888,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/The%20National%20Assembly%20Globe.jpg",
+    "website": "https://fcta.gov.ng/"
+  },
+  "global-2365267": {
+    "qid": "3792",
+    "label": "洛美",
+    "population": 2188376,
+    "area": 90000000,
+    "latitude": 6.13,
+    "longitude": 1.215833333,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Monuments%20de%20l%27ind%C3%A9pendance%20et%20Palais%20des%20congr%C3%A8s%20de%20Lom%C3%A9.jpg",
+    "website": ""
+  },
+  "global-909137": {
+    "qid": "3881",
+    "label": "卢萨卡",
+    "population": 2467563,
+    "area": 360,
+    "latitude": -15.416666666,
+    "longitude": 28.283333333,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Downtown%20Lusaka.JPG",
+    "website": "https://www.lcc.gov.zm/"
+  },
+  "global-964137": {
+    "qid": "3926",
+    "label": "比勒陀利亚",
+    "population": 741651,
+    "area": 687.54,
+    "latitude": -25.746388888,
+    "longitude": 28.188055555,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Pretoria%20CBD1.jpg",
+    "website": "https://www.tshwane.gov.za/"
+  },
+  "global-1214520": {
+    "qid": "5972",
+    "label": "棉兰",
+    "population": 2109330,
+    "area": 265100000,
+    "latitude": 3.589444444,
+    "longitude": 98.673888888,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Medan%20city%202019%20%28cropped%29.jpg",
+    "website": "https://portal.medan.go.id/"
+  },
+  "global-1273865": {
+    "qid": "9885",
+    "label": "哥印拜陀",
+    "population": 959823,
+    "area": 246750000,
+    "latitude": 11.000833333,
+    "longitude": 76.963333333,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Panoramic%20View%20of%20Coimbatore%20from%20Atop%20Marudhamalai%20Temple.jpg",
+    "website": "https://www.ccmc.gov.in/"
+  },
+  "global-1649378": {
+    "qid": "10392",
+    "label": "勿加泗",
+    "population": 2381053,
+    "area": 210.49,
+    "latitude": -6.233333333,
+    "longitude": 107,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Bekasi%20Station%2005.jpg",
+    "website": "http://bekasikota.go.id"
+  },
+  "global-1856057": {
+    "qid": "11751",
+    "label": "名古屋市",
+    "population": 2326844,
+    "area": 326.43,
+    "latitude": 35.181388888,
+    "longitude": 136.906388888,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Japan%20Nagoya.png",
+    "website": "https://www.city.nagoya.jp/"
+  },
+  "global-4699066": {
+    "qid": "16555",
+    "label": "休斯敦",
+    "population": 2304580,
+    "area": 1724.544507,
+    "latitude": 29.762777777,
+    "longitude": -95.383055555,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Houston%20montage.jpg",
+    "website": "https://www.houstontx.gov/"
+  },
+  "global-5110302": {
+    "qid": "18419",
+    "label": "布鲁克林区",
+    "population": 2736074,
+    "area": 251,
+    "latitude": 40.650833333,
+    "longitude": -73.949722222,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Bedstuybrownstone1.jpg",
+    "website": "https://www.brooklynbp.nyc.gov/"
+  },
+  "global-5133273": {
+    "qid": "18424",
+    "label": "皇后區",
+    "population": 2405464,
+    "area": 461,
+    "latitude": 40.713611111,
+    "longitude": -73.828055555,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Queens%20Montage%202012%201.png",
+    "website": "http://www.queensbp.org/"
+  },
+  "global-3492908": {
+    "qid": "34820",
+    "label": "圣多明哥",
+    "population": 2201941,
+    "area": 1302.2,
+    "latitude": 18.4625,
+    "longitude": -69.936111111,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Santo%20Domingo%20%28Dominican%20Republic%29%20taken%20atop%20Novocentro%20tower%20viewing%20the%20city%20to%20the%20southwest%202010.jpg",
+    "website": "https://adn.gob.do/"
+  },
+  "global-1853909": {
+    "qid": "35765",
+    "label": "大阪市",
+    "population": 2751862,
+    "area": 223,
+    "latitude": 34.69375,
+    "longitude": 135.502111111,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Osaka%20Castle%2002bs3200.jpg",
+    "website": "https://www.city.osaka.lg.jp/"
+  },
+  "global-170063": {
+    "qid": "41183",
+    "label": "阿勒颇",
+    "population": 2003671,
+    "area": 190,
+    "latitude": 36.2,
+    "longitude": 37.16,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Aleppo%2C%20View%20of%20the%20city%2C%20Syria.jpg",
+    "website": "https://alp-city.sy/"
+  },
+  "global-3657509": {
+    "qid": "43509",
+    "label": "瓜亚基尔",
+    "population": 2650288,
+    "area": 354.48,
+    "latitude": -2.19,
+    "longitude": -79.8875,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Gye13.jpg",
+    "website": "https://www.guayaquil.gob.ec/"
+  },
+  "global-3860259": {
+    "qid": "44210",
+    "label": "科尔多瓦",
+    "population": 1505250,
+    "area": 576,
+    "latitude": -31.416666666,
+    "longitude": -64.183333333,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Montaje%20CBA%209.jpg",
+    "website": "https://cordoba.gob.ar/"
+  },
+  "global-1264733": {
+    "qid": "47916",
+    "label": "勒克瑙",
+    "population": 3382000,
+    "area": 631,
+    "latitude": 26.847,
+    "longitude": 80.947,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Gomti%20river%20in%20Downtown%20New%20Lucknow.JPG",
+    "website": "https://lucknow.nic.in/"
+  },
+  "global-314830": {
+    "qid": "93338",
+    "label": "加济安泰普",
+    "population": 1680723,
+    "area": 7642,
+    "latitude": 37.062777777,
+    "longitude": 37.379166666,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Gaziantepskyline.jpg",
+    "website": "http://www.gaziantep.gov.tr/"
+  },
+  "global-124665": {
+    "qid": "121157",
+    "label": "马什哈德",
+    "population": 3001184,
+    "area": 328,
+    "latitude": 36.297494444,
+    "longitude": 59.605923055,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Aerial%20view%20of%20imam%20reza%20shrine%20-%201976.jpg",
+    "website": "https://www.mashhad.ir/"
+  },
+  "global-1673820": {
+    "qid": "181557",
+    "label": "高雄市",
+    "population": 2733964,
+    "area": 2951.8524,
+    "latitude": 22.615,
+    "longitude": 120.2975,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Kaohsiung%20Skyline%202020.jpg",
+    "website": "https://www.kcg.gov.tw/en"
+  },
+  "global-2298890": {
+    "qid": "182059",
+    "label": "库马西",
+    "population": 3903480,
+    "area": 254,
+    "latitude": 6.7,
+    "longitude": -1.625,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Kronum%20Kumasi%202018-11-08%20%28130246%29.jpg",
+    "website": "http://www.kma.gov.gh"
+  },
+  "global-1169825": {
+    "qid": "185453",
+    "label": "木尔坦",
+    "population": 1871843,
+    "area": 286,
+    "latitude": 30.197777777,
+    "longitude": 71.471111111,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/MultanMontage.jpg",
+    "website": "http://www.multan.gov.pk/"
+  },
+  "global-922704": {
+    "qid": "187593",
+    "label": "卢本巴希",
+    "population": 1786397,
+    "area": 747000000,
+    "latitude": -11.664166666,
+    "longitude": 27.482777777,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Downtown%20Lubumbashi%2C%20Democratic%20Republic%20of%20the%20Congo%20-%2020061130.jpg",
+    "website": "https://villedelubumbashi.gouv.cd/"
+  },
+  "global-2324774": {
+    "qid": "217432",
+    "label": "哈科特港",
+    "population": 3480000,
+    "area": 360,
+    "latitude": 4.765466,
+    "longitude": 7.016316,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Pitakwa.jpg",
+    "website": ""
+  },
+  "global-1177662": {
+    "qid": "243322",
+    "label": "古吉兰瓦拉",
+    "population": 2027001,
+    "area": 240,
+    "latitude": 32.15,
+    "longitude": 74.183333333,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Gujranwala%20flyover.jpg",
+    "website": "http://www.gujranwala.gop.pk/"
+  },
+  "global-1650357": {
+    "qid": "12523299",
+    "label": "University of Bandung Raya",
+    "latitude": -6.89971157,
+    "longitude": 107.597019881,
+    "image": "",
+    "website": "http://www.unbar.ac.id"
+  },
+  "global-209228": {
+    "qid": "22463308",
+    "label": "Q22463308",
+    "latitude": -6.13603,
+    "longitude": 23.58979,
+    "image": "",
+    "website": ""
+  },
+  "global-3674962": {
+    "qid": "23686302",
+    "label": "Medellín",
+    "latitude": 6.25,
+    "longitude": -75.58333,
+    "image": "",
+    "website": ""
+  },
+  "global-3687925": {
+    "qid": "23696223",
+    "label": "Cali",
+    "population": 2234400,
+    "latitude": 3.437222222,
+    "longitude": -76.5225,
+    "image": "",
+    "website": ""
+  },
+  "global-1835329": {
+    "qid": "27267111",
+    "label": "Q27267111",
+    "latitude": 35.870277777,
+    "longitude": 128.591111111,
+    "image": "",
+    "website": ""
+  },
+  "global-3470127": {
+    "qid": "31859976",
+    "label": "Belo Horizonte",
+    "latitude": -19.928055555,
+    "longitude": -43.941944444,
+    "image": "",
+    "website": ""
+  },
+  "global-587084": {
+    "qid": "31900267",
+    "label": "Baku",
+    "latitude": 40.37767,
+    "longitude": 49.89201,
+    "image": "",
+    "website": ""
+  },
+  "global-3399415": {
+    "qid": "32014941",
+    "label": "Fortaleza",
+    "latitude": -3.71722,
+    "longitude": -38.54306,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Vista%20de%20Fortaleza%2C%202021.jpg",
+    "website": ""
+  },
+  "global-3450554": {
+    "qid": "32148682",
+    "label": "Salvador",
+    "latitude": -12.983055555,
+    "longitude": -38.492777777,
+    "image": "",
+    "website": ""
+  },
+  "global-1512569": {
+    "qid": "269",
+    "label": "塔什干",
+    "population": 2956384,
+    "area": 334.8,
+    "latitude": 41.311111111,
+    "longitude": 69.279722222,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Aerial%20view%20of%20Tashkent%2C%20Uzbekistan.JPG",
+    "website": "https://tashkent.uz"
+  },
+  "global-756135": {
+    "qid": "270",
+    "label": "华沙",
+    "population": 1862402,
+    "area": 517.2,
+    "latitude": 52.23,
+    "longitude": 21.011111111,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Castle%20Square%20%2822346p%29.jpg",
+    "website": "https://um.warszawa.pl"
+  },
+  "global-6077243": {
+    "qid": "340",
+    "label": "蒙特利尔",
+    "population": 1895211,
+    "area": 498,
+    "latitude": 45.5033426,
+    "longitude": -73.5868411,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Montreal-canada-parc-urban.jpg",
+    "website": "https://montreal.ca/"
+  },
+  "global-2911298": {
+    "qid": "1055",
+    "label": "汉堡",
+    "population": 1869473,
+    "area": 755.09,
+    "latitude": 53.55,
+    "longitude": 10,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Hamburg%20view%20St.%20Nikolai.jpg",
+    "website": "https://www.hamburg.com/"
+  },
+  "global-1715348": {
+    "qid": "1473",
+    "label": "达沃市",
+    "population": 1848947,
+    "area": 2443.61,
+    "latitude": 7.066233333,
+    "longitude": 125.609441666,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Victoria%20Plaza%20Davao.JPG",
+    "website": "http://www.davaocity.gov.ph/"
+  },
+  "global-292968": {
+    "qid": "1519",
+    "label": "阿布扎比",
+    "population": 1570000,
+    "area": 972,
+    "latitude": 24.451111111,
+    "longitude": 54.396944444,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/%D0%90%D0%B1%D1%83-%D0%94%D0%B0%D0%B1%D0%B8%20%28Abu%20Dhabi%29%20-%20panoramio%20%281%29.jpg",
+    "website": "https://www.tamm.abudhabi/"
+  },
+  "global-2761369": {
+    "qid": "1741",
+    "label": "维也纳",
+    "population": 2028289,
+    "area": 414.83,
+    "latitude": 48.208333333,
+    "longitude": 16.3725,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Wien%20katedra%20sw%20Szczepana%20widok%20z%20wiezy%206.jpg",
+    "website": "https://www.wien.gv.at/"
+  },
+  "global-3054643": {
+    "qid": "1781",
+    "label": "布达佩斯",
+    "population": 1675777,
+    "area": 525.14,
+    "latitude": 47.498333333,
+    "longitude": 19.040833333,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Budapest%2C%20Hungary%20%28explored%29%20%2814995308504%29.jpg",
+    "website": "https://budapest.hu/"
+  },
+  "global-379252": {
+    "qid": "1963",
+    "label": "喀土穆",
+    "population": 5345000,
+    "area": 30000,
+    "latitude": 15.60308,
+    "longitude": 32.52654,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Elmek%20Nimir%20Bridge.jpg",
+    "website": ""
+  },
+  "global-625144": {
+    "qid": "2280",
+    "label": "明斯克",
+    "population": 1995091,
+    "area": 409.5,
+    "latitude": 53.902246,
+    "longitude": 27.561837,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/%D0%9C%D1%96%D0%BD%D1%81%D0%BA.%20%D0%A1%D0%BA%D0%B2%D0%B5%D1%80%20%D0%BF%D0%B0%20%D0%BF%D0%BB%D0%BE%D1%88%D1%87%D1%8B%20%D0%9D%D0%B5%D0%B7%D0%B0%D0%BB%D0%B5%D0%B6%D0%BD%D0%B0%D1%81%D1%86%D1%96.jpg",
+    "website": "https://minsk.gov.by/"
+  },
+  "global-71137": {
+    "qid": "2471",
+    "label": "萨那",
+    "population": 2957000,
+    "area": 3450,
+    "latitude": 15.35,
+    "longitude": 44.2,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/San%27a03%20flickr.jpg",
+    "website": "http://www.sanaacity.com/"
+  },
+  "global-2538475": {
+    "qid": "3551",
+    "label": "拉巴特",
+    "population": 515619,
+    "area": 118,
+    "latitude": 34.021111111,
+    "longitude": -6.841388888,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Kasbah%20des%20Oudaias%20P1060356.JPG",
+    "website": ""
+  },
+  "global-2422465": {
+    "qid": "3733",
+    "label": "科纳克里",
+    "population": 1667864,
+    "area": 450,
+    "latitude": 9.509166666,
+    "longitude": -13.712222222,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Un%20aper%C3%A7u%20de%20la%20ville%20de%20conakry.jpg",
+    "website": ""
+  },
+  "global-2306104": {
+    "qid": "3761",
+    "label": "阿克拉",
+    "population": 1782150,
+    "area": 173000000,
+    "latitude": 5.55602,
+    "longitude": -0.1969,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Accra%20town.jpg",
+    "website": "https://ama.gov.gh"
+  },
+  "global-276781": {
+    "qid": "3820",
+    "label": "贝鲁特",
+    "population": 2421354,
+    "area": 20,
+    "latitude": 33.886944444,
+    "longitude": 35.513055555,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Beirutcity.jpg",
+    "website": "http://www.beirut.gov.lb/"
+  },
+  "global-2260535": {
+    "qid": "3844",
+    "label": "布拉柴维尔",
+    "population": 2145783,
+    "area": 588,
+    "latitude": -4.269444444,
+    "longitude": 15.271111111,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Quartier%20OCH.jpg",
+    "website": "https://developpement-durable.gouv.cg/2017/06/05/brazzaville-brazza-la-verte/"
+  },
+  "global-232422": {
+    "qid": "3894",
+    "label": "坎帕拉",
+    "population": 1680600,
+    "area": 189000000,
+    "latitude": 0.313611111,
+    "longitude": 32.581111111,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/View%20from%207th%20floor%20on%20Crane%20Chambers%20at%20Kampala%20road%20-%20panoramio.jpg",
+    "website": "https://www.kcca.go.ug/"
+  },
+  "global-1633070": {
+    "qid": "8131",
+    "label": "巨港",
+    "population": 1535952,
+    "area": 374030000,
+    "latitude": -2.983333333,
+    "longitude": 104.764444444,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Montage%20of%20Palembang.jpg",
+    "website": "https://www.palembang.go.id"
+  },
+  "global-3529612": {
+    "qid": "8972",
+    "label": "埃卡特佩克莫雷洛斯",
+    "population": 1655015,
+    "latitude": 19.599069444,
+    "longitude": -99.049158611,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/M-15-169-04-00.JPG",
+    "website": "http://www.ecatepec.com/"
+  },
+  "global-1625084": {
+    "qid": "10127",
+    "label": "丹格朗",
+    "population": 2237006,
+    "area": 164.54,
+    "latitude": -6.170277777,
+    "longitude": 106.640277777,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/CBD%20Alam%20Sutera.jpg",
+    "website": "https://www.tangerangkota.go.id"
+  },
+  "global-1627896": {
+    "qid": "11025",
+    "label": "三宝垄",
+    "population": 1621384,
+    "area": 373.78,
+    "latitude": -6.99,
+    "longitude": 110.4225,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Becak%20Tugu%20Muda%20Semarang%20Central%20Java.jpg",
+    "website": "http://semarangkota.go.id"
+  },
+  "global-1253573": {
+    "qid": "11909",
+    "label": "瓦多达拉",
+    "population": 3100260,
+    "area": 235,
+    "latitude": 22.3,
+    "longitude": 73.2,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/NyayM.jpg",
+    "website": "https://vmc.gov.in/"
+  },
+  "global-5308655": {
+    "qid": "16556",
+    "label": "菲尼克斯",
+    "population": 1608139,
+    "area": 1341.477468,
+    "latitude": 33.448333333,
+    "longitude": -112.073888888,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Phoenix%2C%20Arizona.JPG",
+    "website": "https://www.phoenix.gov"
+  },
+  "global-683506": {
+    "qid": "19660",
+    "label": "布加勒斯特",
+    "population": 1716961,
+    "area": 226,
+    "latitude": 44.413361111,
+    "longitude": 26.097777777,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Bucharest-Skyline-01.jpg",
+    "website": "https://www.pmb.ro/"
+  },
+  "global-1526384": {
+    "qid": "35493",
+    "label": "阿拉木图",
+    "population": 2228675,
+    "area": 682,
+    "latitude": 43.24,
+    "longitude": 76.915,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/13%20%D0%92%D0%B8%D0%B4%20%D0%BD%D0%B0%20%D0%90%D0%BB%D0%BC%D0%B0-%D0%90%D1%82%D1%83%20%D1%81%20%D0%B3%D0%BE%D1%80%D1%8B%20%D0%9A%D0%BE%D0%BA%20%D0%A2%D1%8E%D0%B1%D0%B5.jpg",
+    "website": "https://almaty.kz"
+  },
+  "global-2128295": {
+    "qid": "37951",
+    "label": "札幌市",
+    "population": 1959313,
+    "area": 1121.26,
+    "latitude": 43.061944444,
+    "longitude": 141.354444444,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/%E6%9C%AD%E5%B9%8C%E3%82%BF%E3%83%AF%E3%83%BC%E9%9B%BB%E6%B3%A2%E5%A1%94%E5%B1%95%E6%9C%9B%E5%8F%B0%E3%81%8B%E3%82%89%E6%9C%AD%E5%B9%8C%E9%A7%85%E6%96%B9%E9%9D%A2%20-%20panoramio.jpg",
+    "website": "https://www.city.sapporo.jp/"
+  },
+  "global-325363": {
+    "qid": "38545",
+    "label": "阿达纳",
+    "population": 1765981,
+    "area": 13844,
+    "latitude": 36.9863599,
+    "longitude": 35.3252861,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Adana1.jpg",
+    "website": "https://www.adana.bel.tr"
+  },
+  "global-3625549": {
+    "qid": "54880",
+    "label": "巴伦西亚",
+    "population": 1484430,
+    "area": 119,
+    "latitude": 10.166666666,
+    "longitude": -68,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Valencia%20%28Venezuela%29%20Skyline.jpg",
+    "website": "http://www.alcaldiadevalencia.gob.ve/"
+  },
+  "global-1269743": {
+    "qid": "66616",
+    "label": "印多尔",
+    "population": 1994397,
+    "area": 530,
+    "latitude": 22.718611111,
+    "longitude": 75.855,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Indore%20Rajwada.jpg",
+    "website": "https://indore.nic.in/"
+  },
+  "global-99072": {
+    "qid": "83317",
+    "label": "摩苏尔",
+    "population": 1792000,
+    "area": 180,
+    "latitude": 36.341666666,
+    "longitude": 43.129166666,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Collage%20of%20Mosul.png",
+    "website": ""
+  },
+  "global-316541": {
+    "qid": "83387",
+    "label": "迪亚巴克尔",
+    "population": 1732396,
+    "latitude": 37.91583,
+    "longitude": 40.21889,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/City%20of%20Diyarbak%C4%B1r.jpg",
+    "website": "http://www.diyarbakir.bel.tr/"
+  },
+  "global-3981609": {
+    "qid": "124739",
+    "label": "蒂华纳",
+    "population": 1964788,
+    "area": 637,
+    "latitude": 32.536447,
+    "longitude": -117.037155,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Panoramica%20Paseo%20Del%20Rio.jpg",
+    "website": "https://magicaltowns.mx/baja-california/tijuana/"
+  },
+  "global-3521081": {
+    "qid": "125293",
+    "label": "普埃布拉",
+    "population": 1542232,
+    "area": 546,
+    "latitude": 19.051388888,
+    "longitude": -98.217777777,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Catedral%20puebla%20nocturna.jpg",
+    "website": "https://www.pueblacapital.gob.mx/"
+  },
+  "global-1668355": {
+    "qid": "140631",
+    "label": "台南市",
+    "population": 1874686,
+    "area": 2191.65,
+    "latitude": 22.99,
+    "longitude": 120.185,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Downtown%20Tainan%282012%29.jpg",
+    "website": "https://www.tainan.gov.tw/"
+  },
+  "global-3904906": {
+    "qid": "170688",
+    "label": "圣克鲁斯-德拉谢拉",
+    "population": 3122605,
+    "area": 535,
+    "latitude": -17.789166666,
+    "longitude": -63.1975,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Northern%20Skyline%20Santa%20Cruz.jpg",
+    "website": ""
+  },
+  "global-3633009": {
+    "qid": "171632",
+    "label": "马拉开波",
+    "population": 1551539,
+    "area": 1393,
+    "latitude": 10.633333333,
+    "longitude": -71.633333333,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Maracaibo%20panoramica%20avenida%20Cecilio%20Acosta%20cuted.jpg",
+    "website": "https://comunas.gob.ve/?s=Maracaibo"
+  },
+  "global-365137": {
+    "qid": "180921",
+    "label": "恩图曼",
+    "population": 2805396,
+    "area": 614.9,
+    "latitude": 15.683517,
+    "longitude": 32.462887,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Omdurman%20Market.JPG",
+    "website": ""
+  },
+  "global-1254661": {
+    "qid": "207749",
+    "label": "塔那",
+    "population": 1886941,
+    "area": 147,
+    "latitude": 19.18,
+    "longitude": 72.963333333,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/View%20from%2017%20minutes%27%20Yeoor%20walk%20%285676110302%29.jpg",
+    "website": "http://www.thane.nic.in/"
+  },
+  "global-2335727": {
+    "qid": "208318",
+    "label": "卡杜纳",
+    "population": 760084,
+    "area": 431000000,
+    "latitude": 10.5105,
+    "longitude": 7.4165,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Kaduna%20River%2C%20Kaduna%20%28Nigeria%29%2C%202007.JPG",
+    "website": "http://www.kadunastate.gov.ng/"
+  },
+  "global-953781": {
+    "qid": "217426",
+    "label": "索韦托",
+    "population": 1271628,
+    "area": 200,
+    "latitude": -26.267777777,
+    "longitude": 27.858611111,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Rdphouses.jpg",
+    "website": ""
+  },
+  "global-292672": {
+    "qid": "289693",
+    "label": "沙迦",
+    "population": 1247749,
+    "area": 235.5,
+    "latitude": 25.3375,
+    "longitude": 55.411944444,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Sharjah%20city%20skyline%20in%202015.jpg",
+    "website": "https://www.sharjah.ae/"
+  },
+  "global-195272": {
+    "qid": "302912",
+    "label": "卡卡梅加",
+    "population": 91778,
+    "latitude": 0.283333333,
+    "longitude": 34.75,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Cykeltaxi%20i%20kakamega.jpg",
+    "website": ""
+  },
+  "global-2347283": {
+    "qid": "320704",
+    "label": "贝宁城",
+    "population": 1780000,
+    "area": 1204,
+    "latitude": 6.3176,
+    "longitude": 5.6145,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/New%20Benin%20Market%2C%20Benin%20City.jpg",
+    "website": ""
+  },
+  "global-1176734": {
+    "qid": "1640079",
+    "label": "海得拉巴",
+    "population": 1732693,
+    "area": 319,
+    "latitude": 25.379166666,
+    "longitude": 68.368333333,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/PK%20Hyderabad%20asv2020-02%20img29%20Pakka%20Qila%20Road.jpg",
+    "website": "http://www.hyderabad.gov.pk"
+  },
+  "global-3526683": {
+    "qid": "5923757",
+    "label": "Iztapalapa de Cuitláhuac",
+    "latitude": 19.35738,
+    "longitude": -99.0671,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/San%20Lucas%20Iztapalapa.jpg",
+    "website": ""
+  },
+  "global-3390760": {
+    "qid": "22061296",
+    "label": "Recife",
+    "latitude": -8.05389,
+    "longitude": -34.88111,
+    "image": "",
+    "website": ""
+  },
+  "global-2422488": {
+    "qid": "24854316",
+    "label": "Camayenne",
+    "latitude": 9.535,
+    "longitude": -13.687777777,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/H%C3%B4pital%20Donka%2C%20B%C3%A2timent%20de%20la%20chirurgie.jpg",
+    "website": ""
+  },
+  "global-3173435": {
+    "qid": "490",
+    "label": "米兰",
+    "population": 1363093,
+    "area": 181.67,
+    "latitude": 45.466944444,
+    "longitude": 9.19,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Milano%2C%20Duomo%20with%20Milan%20Cathedral%20and%20Galleria%20Vittorio%20Emanuele%20II%2C%202016.jpg",
+    "website": "https://www.comune.milano.it/"
+  },
+  "global-1496747": {
+    "qid": "883",
+    "label": "新西伯利亚",
+    "population": 1637266,
+    "area": 505.6,
+    "latitude": 55.033333333,
+    "longitude": 82.916666666,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Novosibirsk%20view.jpg",
+    "website": "https://www.novo-sibirsk.ru/"
+  },
+  "global-1486209": {
+    "qid": "887",
+    "label": "叶卡捷琳堡",
+    "population": 1468833,
+    "area": 468,
+    "latitude": 56.835555555,
+    "longitude": 60.612777777,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Views%20of%20Yekaterinburg%20from%20Vysotsky%20viewpoint%20-%2012.jpg",
+    "website": "https://ekbconnection.ru/"
+  },
+  "global-4726206": {
+    "qid": "975",
+    "label": "圣安东尼奥",
+    "population": 1434625,
+    "area": 1208.777336,
+    "latitude": 29.425,
+    "longitude": -98.493888888,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/SA%20Montage%20Nima.png",
+    "website": "https://www.sa.gov/"
+  },
+  "global-4560349": {
+    "qid": "1345",
+    "label": "费城",
+    "population": 1603797,
+    "area": 369.609252,
+    "latitude": 39.952777777,
+    "longitude": -75.163611111,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Philadelphia%20skyline%2020240528%20%28cropped%29.jpg",
+    "website": "https://phila.gov/"
+  },
+  "global-1701668": {
+    "qid": "1461",
+    "label": "马尼拉",
+    "population": 1902590,
+    "area": 24.98,
+    "latitude": 14.595833333,
+    "longitude": 120.977222222,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Big%20Manila.jpg",
+    "website": "https://manila.gov.ph/"
+  },
+  "global-1526273": {
+    "qid": "1520",
+    "label": "阿斯塔纳",
+    "population": 1078362,
+    "area": 797.33,
+    "latitude": 51.133333333,
+    "longitude": 71.433333333,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Trip%20to%20Astana%20%282015-10-24%29%2001.jpg",
+    "website": "https://www.gov.kz/memleket/entities/astana"
+  },
+  "global-2867714": {
+    "qid": "1726",
+    "label": "慕尼黑",
+    "population": 1505036,
+    "area": 310.71,
+    "latitude": 48.1375,
+    "longitude": 11.575,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Stadtbild%20M%C3%BCnchen.jpg",
+    "website": "https://stadt.muenchen.de/rathaus.html"
+  },
+  "global-2673730": {
+    "qid": "1754",
+    "label": "斯德哥尔摩",
+    "population": 984748,
+    "area": 187.16,
+    "latitude": 59.329444444,
+    "longitude": 18.068611111,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Stockholm%20gamlastan%20etc.jpg",
+    "website": "https://start.stockholm/"
+  },
+  "global-1821306": {
+    "qid": "1850",
+    "label": "金边",
+    "population": 2129371,
+    "area": 678.46,
+    "latitude": 11.569583333,
+    "longitude": 104.921027777,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Phnom%20Penh%20aerial.jpg",
+    "website": "https://www.phnompenh.gov.kh/"
+  },
+  "global-1735161": {
+    "qid": "1865",
+    "label": "吉隆坡",
+    "population": 9000280,
+    "area": 243.65,
+    "latitude": 3.147777777,
+    "longitude": 101.695277777,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Kuala%20Lumpur%20with%20Petronas%20Towers.jpg",
+    "website": "http://www.dbkl.gov.my"
+  },
+  "global-3439389": {
+    "qid": "2933",
+    "label": "亚松森",
+    "population": 462241,
+    "area": 117,
+    "latitude": -25.28,
+    "longitude": -57.634444444,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Asunci%C3%B3n%20Paraguay.jpg",
+    "website": "https://www.asuncion.gov.py/"
+  },
+  "global-1283240": {
+    "qid": "3037",
+    "label": "加德满都",
+    "population": 845767,
+    "area": 49450000,
+    "latitude": 27.71,
+    "longitude": 85.32,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Kathmandu%20Avion%2001.JPG",
+    "website": "https://kathmandu.gov.np/"
+  },
+  "global-2274895": {
+    "qid": "3748",
+    "label": "蒙罗维亚",
+    "population": 1761032,
+    "area": 194.25,
+    "latitude": 6.310555555,
+    "longitude": -10.804722222,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Liberia%2C%20Africa%20-%20panoramio%20%28256%29.jpg",
+    "website": "https://monrovia.gov.lr/"
+  },
+  "global-170654": {
+    "qid": "3766",
+    "label": "大马士革",
+    "population": 2685360,
+    "area": 10500,
+    "latitude": 33.513,
+    "longitude": 36.292,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Damascus%20coll.jpg",
+    "website": "http://www.damascus.gov.sy/"
+  },
+  "global-890299": {
+    "qid": "3921",
+    "label": "哈拉雷",
+    "population": 2150000,
+    "area": 960600000,
+    "latitude": -17.829166666,
+    "longitude": 31.052222222,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Harare%20skyline.jpg",
+    "website": "http://hararecity.co.zw"
+  },
+  "global-2078025": {
+    "qid": "5112",
+    "label": "阿德莱德",
+    "population": 1387290,
+    "area": 1295,
+    "latitude": -34.9275,
+    "longitude": 138.6,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Adelaide%20DougBarber.jpg",
+    "website": "https://www.cityofadelaide.com.au/"
+  },
+  "global-104515": {
+    "qid": "5806",
+    "label": "麦加",
+    "population": 2427924,
+    "area": 760,
+    "latitude": 21.4225,
+    "longitude": 39.826111111,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Makkah%20Montage.jpg",
+    "website": "https://hmm.gov.sa"
+  },
+  "global-4005539": {
+    "qid": "9022",
+    "label": "瓜达拉哈拉",
+    "population": 1385621,
+    "area": 145,
+    "latitude": 20.676388888,
+    "longitude": -103.342222222,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Panor%C3%A1mica%20Guadalajara%20desde%20edificio%20Bansi%20hacia%20norte%20%28cropped%29.jpg",
+    "website": "https://guadalajara.gob.mx/"
+  },
+  "global-8581443": {
+    "qid": "10128",
+    "label": "南唐格朗",
+    "population": 1644899,
+    "area": 147.19,
+    "latitude": -6.288888888,
+    "longitude": 106.718055555,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Balai%20Kota%20Tangsel.jpg",
+    "website": "http://tangerangselatankota.go.id"
+  },
+  "global-5391811": {
+    "qid": "16552",
+    "label": "圣迭戈",
+    "population": 1386932,
+    "area": 964.497168,
+    "latitude": 32.715,
+    "longitude": -117.1625,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/San%20Diego%20skyline%2018%20%28cropped%29.jpg",
+    "website": "https://www.sandiego.gov/"
+  },
+  "global-4013708": {
+    "qid": "26590",
+    "label": "华雷斯城",
+    "population": 1501551,
+    "area": 321.19,
+    "latitude": 31.6685,
+    "longitude": -106.42,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Juarez%20montage.jpg",
+    "website": "https://www.juarez.gob.mx/"
+  },
+  "global-1863967": {
+    "qid": "26600",
+    "label": "福冈市",
+    "population": 1603043,
+    "area": 340030000,
+    "latitude": 33.590138888,
+    "longitude": 130.401722222,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Hakata%20Port%20from%20Fukuoka%20Tower.jpg",
+    "website": "https://www.city.fukuoka.lg.jp/"
+  },
+  "global-1857910": {
+    "qid": "34600",
+    "label": "京都市",
+    "population": 1463723,
+    "area": 827.83,
+    "latitude": 35.011611111,
+    "longitude": 135.768111111,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Pedestrian%20road%20with%20pavements%2C%20paper%20umbrellas%20and%20people%20in%20yukata%2C%20Higashiyama-ku%2C%20Kyoto%2C%20Japan.jpg",
+    "website": "https://www.city.kyoto.lg.jp/"
+  },
+  "global-1580240": {
+    "qid": "36167",
+    "label": "顺化市",
+    "population": 652572,
+    "area": 265.99,
+    "latitude": 16.456111111,
+    "longitude": 107.576388888,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ho%C3%A0ng%20th%C3%A0nh%20Hu%E1%BA%BF.jpg",
+    "website": ""
+  },
+  "global-128747": {
+    "qid": "36529",
+    "label": "卡拉季",
+    "population": 1592492,
+    "area": 162,
+    "latitude": 35.832777777,
+    "longitude": 50.991666666,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Azimieh%20Aerial%20View.jpg",
+    "website": "https://karaj.ir"
+  },
+  "global-2193733": {
+    "qid": "37100",
+    "label": "奥克兰都会区",
+    "population": 1470100,
+    "area": 559,
+    "latitude": -36.849166666,
+    "longitude": 174.765277777,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Auckland%20CBD.jpg",
+    "website": "https://aucklandnz.com"
+  },
+  "global-1841811": {
+    "qid": "41283",
+    "label": "光州广域市",
+    "population": 1490092,
+    "area": 501.18,
+    "latitude": 35.166666666,
+    "longitude": 126.916666666,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/%EB%AC%B4%EC%A7%84%EA%B3%A0%EC%84%B1%EC%A7%80%EC%97%90%EC%84%9C%20%EB%82%B4%EB%A0%A4%EB%8B%A4%EB%B3%B8%20%EA%B4%91%EC%A3%BC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%8B%9C%EA%B0%80%EC%A7%80.jpg",
+    "website": "https://www.gwangju.go.kr/"
+  },
+  "global-418863": {
+    "qid": "42053",
+    "label": "伊斯法罕",
+    "population": 1961260,
+    "area": 493.82,
+    "latitude": 32.6525,
+    "longitude": 51.674722222,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Naghshe%20jahan%2001.jpg",
+    "website": "https://isfahan.ir/"
+  },
+  "global-706483": {
+    "qid": "42308",
+    "label": "哈尔科夫",
+    "population": 1421125,
+    "area": 350,
+    "latitude": 49.9925,
+    "longitude": 36.231111111,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/%D0%A3%D1%81%D0%BF%D0%B5%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9%20%D1%81%D0%BE%D0%B1%D0%BE%D1%80%20%D0%B2%D0%B7%D0%B8%D0%BC%D0%BA%D1%83%2C%20%D0%B0%D0%B5%D1%80%D0%BE%D1%84%D0%BE%D1%82%D0%BE.jpg",
+    "website": "https://www.city.kharkiv.ua/"
+  },
+  "global-1859171": {
+    "qid": "48320",
+    "label": "神户市",
+    "population": 1521707,
+    "area": 557.02,
+    "latitude": 34.690166666,
+    "longitude": 135.195444444,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Kobe%20Port%20Tower%20and%20Maritime%20Museum%2C%20November%202016.jpg",
+    "website": "https://www.city.kobe.lg.jp/"
+  },
+  "global-308464": {
+    "qid": "48338",
+    "label": "开塞利",
+    "population": 1389680,
+    "latitude": 38.7225,
+    "longitude": 35.4875,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/City%20of%20Kayseri.png",
+    "website": "http://www.kayseri.bel.tr/"
+  },
+  "global-306571": {
+    "qid": "79857",
+    "label": "科尼亚",
+    "population": 2232374,
+    "area": 41001,
+    "latitude": 37.847054,
+    "longitude": 32.5161,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/City%20of%20Konya.jpg",
+    "website": "https://www.konya.bel.tr"
+  },
+  "global-113646": {
+    "qid": "80053",
+    "label": "大不里士",
+    "population": 1558693,
+    "area": 324,
+    "latitude": 38.073888888,
+    "longitude": 46.296111111,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Panorama%20of%20Tabriz.jpg",
+    "website": "https://tabriz.ir/"
+  },
+  "global-95446": {
+    "qid": "132754",
+    "label": "埃尔比勒",
+    "population": 846000,
+    "area": 12000,
+    "latitude": 36.191111111,
+    "longitude": 44.009444444,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Citadel%20%28old%20city%29%20of%20Hewl%C3%AAr%20%28Erbil%29.jpg",
+    "website": ""
+  },
+  "global-212730": {
+    "qid": "146723",
+    "label": "基桑加尼",
+    "population": 1366000,
+    "area": 1910,
+    "latitude": 0.515277777,
+    "longitude": 25.191111111,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Kisangani%20rond-point%20Cath%C3%A9drale%20et%20Congo%20Palace.jpg",
+    "website": ""
+  },
+  "global-3979770": {
+    "qid": "147402",
+    "label": "萨波潘",
+    "population": 1257547,
+    "area": 200,
+    "latitude": 20.720833333,
+    "longitude": -103.391111111,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Zapopan%2C%20Jalisco%2C%20Mexico%2C%202021%20-%20012.jpg",
+    "website": "https://www.zapopan.gob.mx/"
+  },
+  "global-3991164": {
+    "qid": "173121",
+    "label": "克雷塔罗",
+    "population": 794789,
+    "latitude": 20.588055555,
+    "longitude": -100.388055555,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Acueducto%20qro.jpg",
+    "website": "https://queretaro.travel/lugares/santiago-de-queretaro/"
+  },
+  "global-1167528": {
+    "qid": "185458",
+    "label": "奎达",
+    "population": 1001205,
+    "area": 265.3,
+    "latitude": 30.195833333,
+    "longitude": 67.017222222,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Jinnah%20Road%2C%20Quetta.JPG",
+    "website": "http://www.balochistan.gov.pk/"
+  },
+  "global-3998655": {
+    "qid": "189128",
+    "label": "莱昂",
+    "population": 1579803,
+    "latitude": 21.121944444,
+    "longitude": -101.683333333,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Le%C3%B3n%20montage.jpg",
+    "website": "http://www.leon.gob.mx"
+  },
+  "global-1809498": {
+    "qid": "189633",
+    "label": "桂林市",
+    "population": 5085500,
+    "area": 27667.28,
+    "latitude": 25.266666666,
+    "longitude": 110.283333333,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/View%20of%20Guilin%20from%20Elephant%20Trunk%20Hill.jpg",
+    "website": "http://www.guilin.gov.cn/"
+  },
+  "global-1336135": {
+    "qid": "243325",
+    "label": "库尔纳市",
+    "population": 928891,
+    "area": 59.57,
+    "latitude": 22.816666666,
+    "longitude": 89.55,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Zero%20point%2C%20khulna.jpg",
+    "website": ""
+  },
+  "global-2326016": {
+    "qid": "852238",
+    "label": "奥尼查",
+    "population": 1483000,
+    "area": 36.19,
+    "latitude": 6.132955934,
+    "longitude": 6.792383846,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Dr.%20Nnamdi%20Azikiwe%20of%20Africa.%20in%20Owelle%20Osowa%20Anya%20Onitsha.%20Anambra%20State.%20Nigeria%20%282%29.jpg",
+    "website": "https://imeobionitsha.org/"
+  },
+  "global-1586203": {
+    "qid": "11840144",
+    "label": "Cần Thơ",
+    "latitude": 10.037222222,
+    "longitude": 105.788333333,
+    "image": "",
+    "website": ""
+  },
+  "global-3405870": {
+    "qid": "22060306",
+    "label": "Belém",
+    "latitude": -1.45583,
+    "longitude": -48.50444,
+    "image": "",
+    "website": ""
+  },
+  "global-3452925": {
+    "qid": "22067568",
+    "label": "Porto Alegre",
+    "latitude": -30.03283,
+    "longitude": -51.23019,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Vistas%20de%20Porto%20Alegre%20%28cropped%29.jpg",
+    "website": ""
+  },
+  "global-1622786": {
+    "qid": "24828295",
+    "label": "Makassar",
+    "latitude": -5.14,
+    "longitude": 119.4221,
+    "image": "",
+    "website": ""
+  },
+  "global-1835235": {
+    "qid": "27267138",
+    "label": "大田",
+    "latitude": 36.321388888,
+    "longitude": 127.419722222,
+    "image": "",
+    "website": ""
+  },
+  "global-3462377": {
+    "qid": "32124520",
+    "label": "Q32124520",
+    "latitude": -16.67861,
+    "longitude": -49.25389,
+    "image": "",
+    "website": ""
+  },
+  "global-2800866": {
+    "qid": "239",
+    "label": "布鲁塞尔",
+    "population": 195546,
+    "area": 33.08,
+    "latitude": 50.846666666,
+    "longitude": 4.351666666,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Brussels%20view%20from%20Mont%20des%20Arts%2C%20Brussels%2C%20Belgium%20%28cropped%29.jpg",
+    "website": "https://www.brussel.be/"
+  },
+  "global-727011": {
+    "qid": "472",
+    "label": "索非亚",
+    "population": 1213134,
+    "area": 492.029,
+    "latitude": 42.697886,
+    "longitude": 23.321726,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Panoramic%20view%20over%20central%20Sofia%20and%20the%20Vitosha%20Mountain%202017-10-08.jpg",
+    "website": "https://sofia.bg"
+  },
+  "global-3143244": {
+    "qid": "585",
+    "label": "奥斯陆",
+    "population": 717710,
+    "area": 454.12,
+    "latitude": 59.913333333,
+    "longitude": 10.738888888,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Oslo%20newer%20montage%202013.png",
+    "website": "https://www.oslo.kommune.no/"
+  },
+  "global-611717": {
+    "qid": "994",
+    "label": "第比利斯",
+    "population": 1331485,
+    "area": 720,
+    "latitude": 41.7225,
+    "longitude": 44.7925,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/View%20of%20Tbilisi%20from%20Tabori%20Church%202023-10-08-2.jpg",
+    "website": "https://my.tbilisi.gov.ge/"
+  },
+  "global-3067696": {
+    "qid": "1085",
+    "label": "布拉格",
+    "population": 1397880,
+    "area": 496.21,
+    "latitude": 50.0875,
+    "longitude": 14.421388888,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Pet%C5%99%C3%ADn%20Tower%20View%20IMG%203020.JPG",
+    "website": "https://praha.eu/"
+  },
+  "global-281184": {
+    "qid": "1218",
+    "label": "耶路撒冷",
+    "population": 1050151,
+    "area": 125.42,
+    "latitude": 31.776679,
+    "longitude": 35.234156,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Dome%20of%20the%20Rock%20seen%20from%20the%20Mount%20of%20Olives%20%2812395649153%29%20%28cropped%29.jpg",
+    "website": "https://www.jerusalem.muni.il/"
+  },
+  "global-3441575": {
+    "qid": "1335",
+    "label": "蒙得维的亚",
+    "population": 1302954,
+    "area": 730,
+    "latitude": -34.905916666,
+    "longitude": -56.191311111,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Collage%20Landmarks%20of%20Montevideo.jpg",
+    "website": ""
+  },
+  "global-1684308": {
+    "qid": "1643",
+    "label": "达义市",
+    "population": 1308085,
+    "area": 47.28,
+    "latitude": 14.516666666,
+    "longitude": 121.05,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Bonifacio%20High%20Street.JPG",
+    "website": "https://taguig.gov.ph/"
+  },
+  "global-2618425": {
+    "qid": "1748",
+    "label": "哥本哈根",
+    "population": 667099,
+    "area": 90.9,
+    "latitude": 55.676111111,
+    "longitude": 12.568888888,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Copenhagen%20-%20view%20from%20Christiansborg%20castle.jpg",
+    "website": "https://www.kk.dk/"
+  },
+  "global-2964574": {
+    "qid": "1761",
+    "label": "都柏林",
+    "population": 592713,
+    "area": 114990000,
+    "latitude": 53.349722222,
+    "longitude": -6.260277777,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Dublin%20-%20aerial%20-%202025-07-07%2001.jpg",
+    "website": "http://www.dublincity.ie"
+  },
+  "global-6094817": {
+    "qid": "1930",
+    "label": "渥太华",
+    "population": 1017449,
+    "area": 2778.64,
+    "latitude": 45.424722222,
+    "longitude": -75.695,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ottawa%20Montage%202020.jpg",
+    "website": "https://ottawa.ca/"
+  },
+  "global-2210247": {
+    "qid": "3579",
+    "label": "的黎波里",
+    "population": 1293016,
+    "area": 3127,
+    "latitude": 32.8875,
+    "longitude": 13.1875,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Marcus%20Aurelius%20Arch%20Tripoli%20Libya.jpg",
+    "website": "http://www.tripoli.info"
+  },
+  "global-2427123": {
+    "qid": "3659",
+    "label": "恩贾梅纳",
+    "population": 1092066,
+    "area": 100,
+    "latitude": 12.11,
+    "longitude": 15.05,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Place%20de%20la%20nation4%20%28Tchad%29.jpg",
+    "website": ""
+  },
+  "global-2440485": {
+    "qid": "3674",
+    "label": "尼亚美",
+    "population": 1496260,
+    "area": 239300000,
+    "latitude": 13.515,
+    "longitude": 2.1175,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Niamey%20from%20grand%20mosque%20theatre%202006.jpg",
+    "website": ""
+  },
+  "global-2377450": {
+    "qid": "3688",
+    "label": "努瓦克肖特",
+    "population": 1446761,
+    "area": 1000,
+    "latitude": 18.08581,
+    "longitude": -15.9785,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/15-Nouakchott-eH-R0058185.jpg",
+    "website": "https://crn.mr/fr/"
+  },
+  "global-792680": {
+    "qid": "3711",
+    "label": "贝尔格莱德",
+    "population": 1197714,
+    "area": 359.96,
+    "latitude": 44.817777777,
+    "longitude": 20.456944444,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Beograd%20collage.jpg",
+    "website": "https://beograd.rs"
+  },
+  "global-250441": {
+    "qid": "3805",
+    "label": "安曼",
+    "population": 4007526,
+    "area": 1680,
+    "latitude": 31.930983,
+    "longitude": 35.926084,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Amman.jpg",
+    "website": "https://ammancity.gov.jo/"
+  },
+  "global-2220957": {
+    "qid": "3808",
+    "label": "雅温得",
+    "population": 2440462,
+    "area": 180,
+    "latitude": 3.857777777,
+    "longitude": 11.518055555,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Yaound%C3%A9%20view%20from%20central%20market%20%282014%29.JPG",
+    "website": ""
+  },
+  "global-202061": {
+    "qid": "3859",
+    "label": "基加利",
+    "population": 1745555,
+    "area": 730,
+    "latitude": -1.9525,
+    "longitude": 30.115,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Kigali2018Cropped.jpg",
+    "website": "https://www.kigalicity.gov.rw/"
+  },
+  "global-927967": {
+    "qid": "3876",
+    "label": "利隆圭",
+    "population": 989318,
+    "area": 727.79,
+    "latitude": -13.986388888,
+    "longitude": 33.768055555,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Lilongwe%20Area%202.jpg",
+    "website": "http://www.llcitycouncil.org/"
+  },
+  "global-1040652": {
+    "qid": "3889",
+    "label": "马普托",
+    "population": 1133200,
+    "area": 346.77,
+    "latitude": -25.968888888,
+    "longitude": 32.573333333,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Maputo%20seen%20from%20southeast%20-%20October%202006.jpg",
+    "website": "http://www.cmmaputo.gov.mz"
+  },
+  "global-1070940": {
+    "qid": "3915",
+    "label": "塔那那利佛",
+    "population": 1275207,
+    "area": 88000000,
+    "latitude": -18.91,
+    "longitude": 47.525,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Lake%20Anosy%2C%20Central%20Antananarivo%2C%20Capital%20of%20Madagascar%2C%20Photo%20by%20Sascha%20Grabow.jpg",
+    "website": ""
+  },
+  "global-323777": {
+    "qid": "6487",
+    "label": "安塔利亚",
+    "population": 2426356,
+    "area": 1417,
+    "latitude": 36.90812,
+    "longitude": 30.69556,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Antalya%20city.jpg",
+    "website": "http://www.antalya.bel.tr"
+  },
+  "global-6295587": {
+    "qid": "10103",
+    "label": "巴淡",
+    "population": 1196396,
+    "area": 1595,
+    "latitude": 1.13,
+    "longitude": 104.053055555,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Vue%20de%20batam2.jpg",
+    "website": "https://bpbatam.go.id/"
+  },
+  "global-4671654": {
+    "qid": "16559",
+    "label": "奥斯汀",
+    "population": 961855,
+    "area": 790.107506,
+    "latitude": 30.3,
+    "longitude": -97.733333333,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Skyline%20of%20Austin%2C%20Texas%20%28cropped%29.jpg",
+    "website": "https://austintexas.gov"
+  },
+  "global-1587923": {
+    "qid": "19316",
+    "label": "边和市",
+    "population": 1104000,
+    "area": 264.08,
+    "latitude": 10.950764,
+    "longitude": 106.822136,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Nh%C3%A0%20th%E1%BB%9D%20ch%C3%ADnh%20V%C4%83n%20mi%E1%BA%BFu%20Tr%E1%BA%A5n%20Bi%C3%AAn.jpg",
+    "website": "https://bienhoa.dongnai.gov.vn/"
+  },
+  "global-162183": {
+    "qid": "23438",
+    "label": "阿什哈巴德",
+    "population": 1030063,
+    "area": 765,
+    "latitude": 37.95,
+    "longitude": 58.383333333,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Neutrality-Road-Ashgabat-2015.JPG",
+    "website": "http://ashgabat.gov.tm/en/"
+  },
+  "global-3489854": {
+    "qid": "34692",
+    "label": "金斯敦",
+    "population": 937700,
+    "area": 22,
+    "latitude": 17.971388888,
+    "longitude": -76.793055555,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/PortofKingston.jpg",
+    "website": "http://www.ksac.gov.jm/"
+  },
+  "global-109223": {
+    "qid": "35484",
+    "label": "麦地那",
+    "population": 1411599,
+    "area": 589,
+    "latitude": 24.47,
+    "longitude": 39.61,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Madeena%20masjid%20nabavi%2012122008230.jpg",
+    "website": "https://www.amana-md.gov.sa/"
+  },
+  "global-5913490": {
+    "qid": "36312",
+    "label": "卡尔加里",
+    "population": 1306784,
+    "area": 825.56,
+    "latitude": 51.0475,
+    "longitude": -114.0625,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/PengrowthSaddledomeDay.jpg",
+    "website": ""
+  },
+  "global-6611854": {
+    "qid": "37400",
+    "label": "奈比多",
+    "population": 1160242,
+    "area": 7054.37,
+    "latitude": 19.7475,
+    "longitude": 96.115,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Naypyidaw%20--%20Water%20Fountain%20Garden.JPG",
+    "website": ""
+  },
+  "global-99532": {
+    "qid": "48195",
+    "label": "巴士拉",
+    "population": 1326564,
+    "area": 181,
+    "latitude": 30.515,
+    "longitude": 47.81,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Basra-Shatt-Al-Arab.jpg",
+    "website": "https://basra.gov.iq"
+  },
+  "global-2542997": {
+    "qid": "101625",
+    "label": "马拉喀什",
+    "population": 1002697,
+    "area": 230,
+    "latitude": 31.62947,
+    "longitude": -7.98108,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Djemaa%20el%20Fna%2C%20evening.JPG",
+    "website": "http://www.ville-marrakech.ma"
+  },
+  "global-2232593": {
+    "qid": "132830",
+    "label": "杜阿拉",
+    "population": 2768436,
+    "area": 210,
+    "latitude": 4.05,
+    "longitude": 9.7,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Douala.JPG",
+    "website": "https://douala.cm/"
+  },
+  "global-3523349": {
+    "qid": "165204",
+    "label": "梅里达",
+    "population": 892363,
+    "area": 883.41,
+    "latitude": 20.97,
+    "longitude": -89.62,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Collage%20Merida%20Yucatan.jpg",
+    "website": "http://www.merida.gob.mx/"
+  },
+  "global-214481": {
+    "qid": "205327",
+    "label": "卡南加",
+    "population": 1971704,
+    "area": 743,
+    "latitude": -5.896111111,
+    "longitude": 22.416666666,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Aerial%20photograph%20of%20Kananga.jpg",
+    "website": ""
+  },
+  "global-1796556": {
+    "qid": "319804",
+    "label": "三亚市",
+    "population": 1031396,
+    "area": 1919.6,
+    "latitude": 18.253333333,
+    "longitude": 109.503611111,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Hainan%20Sanya%201.jpg",
+    "website": "http://www.sanya.gov.cn/"
+  },
+  "global-2293521": {
+    "qid": "322624",
+    "label": "阿波波",
+    "population": 1340083,
+    "area": 90,
+    "latitude": 5.418888888,
+    "longitude": -4.020555555,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Tunnel%20du%20rond-point%20d%27Abobo%20en%20C%C3%B4te%20d%27Ivoire%2007.jpg",
+    "website": ""
+  },
+  "global-1183460": {
+    "qid": "806916",
+    "label": "本努",
+    "population": 62191,
+    "latitude": 32.988888888,
+    "longitude": 70.605555555,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Bannu%2C%20Pakistan.jpg",
+    "website": "https://bannu.kp.gov.pk/"
+  },
+  "global-3461786": {
+    "qid": "22064739",
+    "label": "Guarulhos",
+    "latitude": -23.46278,
+    "longitude": -46.53333,
+    "image": "",
+    "website": ""
+  },
+  "global-3687238": {
+    "qid": "23696017",
+    "label": "Cartagena",
+    "latitude": 10.39972,
+    "longitude": -75.51444,
+    "image": "",
+    "website": ""
+  },
+  "global-3598132": {
+    "qid": "25180112",
+    "label": "Guatemala City",
+    "latitude": 14.61382,
+    "longitude": -90.5409,
+    "image": "",
+    "website": ""
+  },
+  "global-1723510": {
+    "qid": "31515760",
+    "label": "Budta",
+    "latitude": 7.204166666,
+    "longitude": 124.439722222,
+    "image": "",
+    "website": ""
+  },
+  "global-3718426": {
+    "qid": "33707894",
+    "label": "Port-au-Prince",
+    "latitude": 18.54349,
+    "longitude": -72.33881,
+    "image": "",
+    "website": ""
+  },
+  "global-6940394": {
+    "qid": "49295329",
+    "label": "Q49295329",
+    "latitude": 35.90807,
+    "longitude": 139.65657,
+    "image": "",
+    "website": ""
+  },
+  "global-3172394": {
+    "qid": "49295418",
+    "label": "Q49295418",
+    "latitude": 40.85631,
+    "longitude": 14.24641,
+    "image": "",
+    "website": ""
+  },
+  "global-616052": {
+    "qid": "49755180",
+    "label": "Q49755180",
+    "latitude": 40.181111111,
+    "longitude": 44.513611111,
+    "image": "",
+    "website": ""
+  },
+  "global-3617763": {
+    "qid": "131546626",
+    "label": "马那瓜",
+    "latitude": 12.154680555,
+    "longitude": -86.273725,
+    "image": "",
+    "website": ""
+  },
+  "global-4140963": {
+    "qid": "61",
+    "label": "华盛顿哥伦比亚特区",
+    "population": 689545,
+    "area": 177,
+    "latitude": 38.895,
+    "longitude": -77.036666666,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Aerial%20view%20of%20White%20House%20and%20downtown%2C%20Washington%2C%20D.C%20LCCN2010630891.jpg",
+    "website": "https://dc.gov/"
+  },
+  "global-5391959": {
+    "qid": "62",
+    "label": "旧金山",
+    "population": 873965,
+    "area": 600.59028,
+    "latitude": 37.775,
+    "longitude": -122.419444444,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/San%20Francisco%20from%20the%20Marin%20Headlands%20in%20March%202019.jpg",
+    "website": "https://www.sf.gov/"
+  },
+  "global-4930956": {
+    "qid": "100",
+    "label": "波士顿",
+    "population": 675647,
+    "area": 232.167761,
+    "latitude": 42.360277777,
+    "longitude": -71.057777777,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Boston%20from%20the%20Harbour%2C%20Massachusetts%20%28493360%29%20%2810772382303%29.jpg",
+    "website": "https://www.boston.gov/"
+  },
+  "global-593116": {
+    "qid": "216",
+    "label": "维尔纽斯",
+    "population": 619405,
+    "area": 401,
+    "latitude": 54.687222222,
+    "longitude": 25.28,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Gedimino%20pilis%20by%20Augustas%20Didzgalvis.jpg",
+    "website": "https://vilnius.lt/"
+  },
+  "global-2996944": {
+    "qid": "456",
+    "label": "里昂",
+    "population": 519127,
+    "area": 47.87,
+    "latitude": 45.7675,
+    "longitude": 4.835,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/01.%20Panorama%20de%20Lyon%20pris%20depuis%20le%20toit%20de%20la%20Basilique%20de%20Fourvi%C3%A8re.jpg",
+    "website": "https://www.lyon.fr/"
+  },
+  "global-2267057": {
+    "qid": "597",
+    "label": "里斯本",
+    "population": 545796,
+    "area": 100.05,
+    "latitude": 38.708042,
+    "longitude": -9.139016,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Lisboa837.png",
+    "website": "https://www.lisboa.pt/"
+  },
+  "global-2759794": {
+    "qid": "727",
+    "label": "阿姆斯特丹",
+    "population": 921468,
+    "area": 219,
+    "latitude": 52.366666666,
+    "longitude": 4.883333333,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Amsterdam%20airphoto.jpg",
+    "website": "https://amsterdam.nl"
+  },
+  "global-1176615": {
+    "qid": "1362",
+    "label": "伊斯兰堡",
+    "population": 1014825,
+    "area": 906,
+    "latitude": 33.698888888,
+    "longitude": 73.036944444,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/King%20Faisal%20Mosque.jpg",
+    "website": "http://www.islamabad.gov.pk/"
+  },
+  "global-3186886": {
+    "qid": "1435",
+    "label": "萨格勒布",
+    "population": 767131,
+    "area": 305.8,
+    "latitude": 45.813055555,
+    "longitude": 15.977222222,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Zagreb%20%2829255640143%29.jpg",
+    "website": "https://www.zagreb.hr/"
+  },
+  "global-264371": {
+    "qid": "1524",
+    "label": "雅典",
+    "population": 643452,
+    "area": 39,
+    "latitude": 37.984166666,
+    "longitude": 23.728055555,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Akropolis%202015.jpg",
+    "website": "https://www.cityofathens.gr"
+  },
+  "global-658225": {
+    "qid": "1757",
+    "label": "赫尔辛基",
+    "population": 694392,
+    "area": 214.42,
+    "latitude": 60.170833333,
+    "longitude": 24.9375,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Helsinki%20Lutheran%20Cathedral%20%28panoraaman%C3%A4k%C3%B6ala%29-2%20%28s%C3%A4%C3%A4t%C3%B6%29.jpg",
+    "website": "https://www.hel.fi/sv"
+  },
+  "global-456172": {
+    "qid": "1773",
+    "label": "里加",
+    "population": 588911,
+    "area": 253.6,
+    "latitude": 56.9475,
+    "longitude": 24.106944444,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Vistas%20desde%20la%20iglesia%20de%20San%20Pedro%2C%20Riga%2C%20Letonia%2C%202012-08-07%2C%20DD%2012.JPG",
+    "website": "https://www.riga.lv/"
+  },
+  "global-3099434": {
+    "qid": "1792",
+    "label": "格但斯克",
+    "population": 487834,
+    "area": 683,
+    "latitude": 54.3482907,
+    "longitude": 18.6540233,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Calle%20Dlugie%20Pobrzeze%2C%20Gdansk%2C%20Polonia%2C%202013-05-20%2C%20DD%2005.jpg",
+    "website": "https://www.gdansk.pl/"
+  },
+  "global-2925533": {
+    "qid": "1794",
+    "label": "美因河畔法兰克福",
+    "population": 760656,
+    "area": 248.31,
+    "latitude": 50.110555555,
+    "longitude": 8.682222222,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Blick%20vom%20Kaiserdom%20%C3%BCber%20Frankfurt%20zur%20Skyline.jpg",
+    "website": "https://frankfurt.de"
+  },
+  "global-3081368": {
+    "qid": "1799",
+    "label": "弗罗茨瓦夫",
+    "population": 673531,
+    "area": 293,
+    "latitude": 51.11,
+    "longitude": 17.0325,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Rynek%20Starego%20Miasta%20We%20Wroclawiu%20%28152991773%29.jpeg",
+    "website": "http://www.wroclaw.pl/"
+  },
+  "global-1273874": {
+    "qid": "1800",
+    "label": "戈奇",
+    "population": 677381,
+    "area": 94.88,
+    "latitude": 9.966666666,
+    "longitude": 76.283333333,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Kochi%20India.jpg",
+    "website": "https://cochinmunicipalcorporation.kerala.gov.in/"
+  },
+  "global-3583361": {
+    "qid": "3110",
+    "label": "圣萨尔瓦多",
+    "population": 330543,
+    "area": 72.25,
+    "latitude": 13.697597222,
+    "longitude": -89.191155555,
+    "image": "",
+    "website": "https://www.sansalvador.gob.sv/"
+  },
+  "global-3600949": {
+    "qid": "3238",
+    "label": "特古西加尔巴",
+    "population": 1055729,
+    "area": 201.5,
+    "latitude": 14.105783333,
+    "longitude": -87.204705555,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Centro%20historico%20de%20Tegucigalpa%20y%20Comayag%C3%BCela.jpg",
+    "website": "https://amdc.hn/"
+  },
+  "global-2464470": {
+    "qid": "3572",
+    "label": "突尼斯市",
+    "population": 602560,
+    "area": 212630000,
+    "latitude": 36.800833333,
+    "longitude": 10.18,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Panoramique%20du%20centre%20de%20Tunis%20%283197369985%29%20%28cropped%29.jpg",
+    "website": "http://www.commune-tunis.gov.tn/"
+  },
+  "global-223817": {
+    "qid": "3604",
+    "label": "吉布提市",
+    "population": 603900,
+    "area": 200,
+    "latitude": 11.595,
+    "longitude": 43.148055555,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Djibouti%20City.jpg",
+    "website": "https://villededjibouti.dj/index.php"
+  },
+  "global-343300": {
+    "qid": "3642",
+    "label": "阿斯马拉",
+    "population": 963000,
+    "area": 12158.1,
+    "latitude": 15.333333333,
+    "longitude": 38.916666666,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Fiat%20tagliero%2C%2009.JPG",
+    "website": ""
+  },
+  "global-2409306": {
+    "qid": "3780",
+    "label": "弗里敦",
+    "population": 951000,
+    "area": 357000000,
+    "latitude": 8.487222222,
+    "longitude": -13.235555555,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Freetown-aerialview.jpg",
+    "website": "https://fcc.gov.sl/"
+  },
+  "global-2399697": {
+    "qid": "3825",
+    "label": "利伯维尔",
+    "population": 899000,
+    "area": 189,
+    "latitude": 0.407777777,
+    "longitude": 9.440277777,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Libreville1.jpg",
+    "website": "http://libreville.ga"
+  },
+  "global-287286": {
+    "qid": "3826",
+    "label": "马斯喀特",
+    "population": 1421409,
+    "area": 3500,
+    "latitude": 23.613888888,
+    "longitude": 58.592222222,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Old%20city%20of%20Maskat.jpg",
+    "website": "http://www.mm.gov.om/"
+  },
+  "global-2389853": {
+    "qid": "3832",
+    "label": "班吉",
+    "population": 889231,
+    "area": 67339690,
+    "latitude": 4.37325,
+    "longitude": 18.562833333,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Bangui%20City%20Centre.jpg",
+    "website": ""
+  },
+  "global-160196": {
+    "qid": "3866",
+    "label": "多多马",
+    "population": 213636,
+    "area": 2576,
+    "latitude": -6.1835,
+    "longitude": 35.746,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Scene%20at%20Nyerere%20Square%2C%20Dodoma%20City.jpg",
+    "website": "http://www.dodoma.go.tz/"
+  },
+  "global-5809844": {
+    "qid": "5083",
+    "label": "西雅图",
+    "population": 737015,
+    "area": 369.243614,
+    "latitude": 47.605,
+    "longitude": -122.33,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Seattle%20aerial%202%2C%20May%202023.png",
+    "website": "https://seattle.gov"
+  },
+  "global-5746545": {
+    "qid": "6106",
+    "label": "波特兰",
+    "population": 652503,
+    "area": 375.76985,
+    "latitude": 45.515,
+    "longitude": -122.679166666,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Portland%2C%20Oregon%20Collage.jpg",
+    "website": "https://www.portland.gov/"
+  },
+  "global-4164138": {
+    "qid": "8652",
+    "label": "迈阿密",
+    "population": 442241,
+    "area": 145.204218,
+    "latitude": 25.774166666,
+    "longitude": -80.193611111,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Downtown%20Miami%20aerial%202008.jpg",
+    "website": "http://miami.gov/"
+  },
+  "global-1651944": {
+    "qid": "9326",
+    "label": "万象",
+    "population": 948487,
+    "area": 3920,
+    "latitude": 17.98,
+    "longitude": 102.63,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/20171118%20Vientiane%203220%20DxO.jpg",
+    "website": "https://kpl.gov.la/En/detail.aspx?id=79850"
+  },
+  "global-3191281": {
+    "qid": "11194",
+    "label": "萨拉热窝",
+    "population": 275524,
+    "area": 141.5,
+    "latitude": 43.856388888,
+    "longitude": 18.413055555,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Sarajevo%20City%20Panorama.JPG",
+    "website": "https://www.sarajevo.ba/"
+  },
+  "global-1645528": {
+    "qid": "11506",
+    "label": "登巴萨",
+    "population": 670210,
+    "area": 123.98,
+    "latitude": -8.671666666,
+    "longitude": 115.233888888,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Aerial%20view%20of%20Bajra%20Sandhi%20Monument%20Denpasar%20Bali%20Indonesia.jpg",
+    "website": "http://www.denpasarkota.go.id/"
+  },
+  "global-1821274": {
+    "qid": "14773",
+    "label": "澳门",
+    "population": 682100,
+    "area": 118.4,
+    "latitude": 22.19,
+    "longitude": 113.538055555,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Panorama%20of%20Macau%20Peninsula2021.jpg",
+    "website": "https://www.gov.mo/en/"
+  },
+  "global-5419384": {
+    "qid": "16554",
+    "label": "丹佛",
+    "population": 715522,
+    "area": 401.359761,
+    "latitude": 39.739166666,
+    "longitude": -104.984722222,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Denver%2C%20Colorado%20skyline%20%28cropped%29.jpg",
+    "website": "https://www.denvergov.org"
+  },
+  "global-618426": {
+    "qid": "21197",
+    "label": "基希讷乌",
+    "population": 567038,
+    "area": 123,
+    "latitude": 47.022777777,
+    "longitude": 28.835277777,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Arch%20of%20Triumph%2C%20Chisinau%2C%20Republic%20of%20Moldova%20%2851160304626%20cropped%29.jpg",
+    "website": "https://www.chisinau.md/"
+  },
+  "global-2028462": {
+    "qid": "23430",
+    "label": "乌兰巴托",
+    "population": 1396288,
+    "area": 4704.4,
+    "latitude": 47.921357,
+    "longitude": 106.905515,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/UB%20downtown.jpg",
+    "website": "https://ulaanbaatar.mn/"
+  },
+  "global-2995469": {
+    "qid": "23482",
+    "label": "马赛",
+    "population": 886040,
+    "area": 240.62,
+    "latitude": 43.296666666,
+    "longitude": 5.376388888,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/View%20of%20Marseille%20from%20Notre-Dame%20de%20la%20Garde%204.jpg",
+    "website": "https://marseille.fr"
+  },
+  "global-786714": {
+    "qid": "25270",
+    "label": "普里什蒂纳",
+    "population": 227466,
+    "area": 523.13,
+    "latitude": 42.666666666,
+    "longitude": 21.166666666,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/PRISHTINA%202013%20%2813%29.jpg",
+    "website": "https://prishtinaonline.com/"
+  },
+  "global-3094802": {
+    "qid": "31487",
+    "label": "克拉科夫",
+    "population": 804237,
+    "area": 327,
+    "latitude": 50.061388888,
+    "longitude": 19.937222222,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Zamek%20Kr%C3%B3lewski%20na%20Wawelu%20%281%29.jpg",
+    "website": "http://www.krakow.pl/"
+  },
+  "global-2747891": {
+    "qid": "34370",
+    "label": "鹿特丹",
+    "population": 664311,
+    "area": 319.35,
+    "latitude": 51.92,
+    "longitude": 4.48,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Erasmusbrug%20seen%20from%20Euromast.jpg",
+    "website": "https://www.rotterdam.nl/"
+  },
+  "global-1248991": {
+    "qid": "35381",
+    "label": "科伦坡",
+    "population": 647557,
+    "area": 37321728,
+    "latitude": 6.926666666,
+    "longitude": 79.860555555,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Colombo%20skyline%202024.jpg",
+    "website": "http://www.cmc.lk/"
+  },
+  "global-1846266": {
+    "qid": "42142",
+    "label": "济州",
+    "population": 698358,
+    "area": 977.8,
+    "latitude": 33.509722222,
+    "longitude": 126.521944444,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Jeju%20-%20Hallasan.JPG",
+    "website": "https://www.jeju.go.kr/index.htm"
+  },
+  "global-148730": {
+    "qid": "2222874",
+    "label": "桑给巴尔市",
+    "population": 709809,
+    "latitude": -6.166666666,
+    "longitude": 39.2,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Stone%20Town%2C%20Zanzibar%20%281%29.jpg",
+    "website": ""
+  },
+  "global-2509954": {
+    "qid": "24017120",
+    "label": "City of Valencia",
+    "population": 769128,
+    "latitude": 39.45612,
+    "longitude": -0.35457,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Vista%20cap%20a%20l%27ajuntament%20des%20de%20l%27edifici%20Roca%2C%20Val%C3%A8ncia.JPG",
+    "website": ""
+  },
+  "global-3463237": {
+    "qid": "32124221",
+    "label": "Florianópolis",
+    "latitude": -27.59667,
+    "longitude": -48.54917,
+    "image": "",
+    "website": ""
+  },
+  "global-3165524": {
+    "qid": "33721642",
+    "label": "Torino",
+    "latitude": 45.05,
+    "longitude": 7.666666666,
+    "image": "",
+    "website": ""
+  },
+  "global-1221874": {
+    "qid": "49755125",
+    "label": "Q49755125",
+    "latitude": 38.53575,
+    "longitude": 68.77905,
+    "image": "",
+    "website": ""
+  },
+  "global-2510911": {
+    "qid": "55893348",
+    "label": "Seville city",
+    "population": 684025,
+    "latitude": 37.38620512,
+    "longitude": -5.99251368,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Plaza%20Virgen%20de%20los%20Reyes%2C%20Seville%2C%20Spain%20-%20Sep%202009.jpg",
+    "website": ""
+  },
+  "global-2514256": {
+    "qid": "116450968",
+    "label": "Málaga City",
+    "population": 543392,
+    "latitude": 36.72016,
+    "longitude": -4.42034,
+    "image": "",
+    "website": ""
+  },
+  "global-785842": {
+    "qid": "384",
+    "label": "斯科普里",
+    "population": 422540,
+    "area": 571.46,
+    "latitude": 41.996111111,
+    "longitude": 21.431666666,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Stone%20Bridge%20Skopje%204.jpg",
+    "website": "https://skopje.gov.mk"
+  },
+  "global-3196359": {
+    "qid": "437",
+    "label": "卢布尔雅那",
+    "population": 284293,
+    "area": 163.76,
+    "latitude": 46.051388888,
+    "longitude": 14.506111111,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/2021-07-28%20Ljubljana-0881.jpg",
+    "website": "https://www.ljubljana.si"
+  },
+  "global-1261481": {
+    "qid": "987",
+    "label": "新德里",
+    "population": 249998,
+    "area": 42.7,
+    "latitude": 28.613888888,
+    "longitude": 77.208888888,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/India%20Gate%20Legendary%20Saga%20Of%20Supreme%20Sacrifice.jpg",
+    "website": "http://www.ndmc.gov.in/"
+  },
+  "global-3031582": {
+    "qid": "1479",
+    "label": "波尔多",
+    "population": 267991,
+    "area": 49.36,
+    "latitude": 44.837777777,
+    "longitude": -0.579444444,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/138%20-%20Place%20de%20la%20Bourse%20et%20le%20miroir%20d%27eau%20-%20Bordeaux.jpg",
+    "website": "https://www.bordeaux.fr"
+  },
+  "global-588409": {
+    "qid": "1770",
+    "label": "塔林",
+    "population": 457572,
+    "area": 159.37,
+    "latitude": 59.437222222,
+    "longitude": 24.745,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Tallinna%20vanalinn%202015.jpg",
+    "website": "https://tallinn.ee"
+  },
+  "global-3060972": {
+    "qid": "1780",
+    "label": "布拉迪斯拉发",
+    "population": 480902,
+    "area": 367.664262,
+    "latitude": 48.1516988,
+    "longitude": 17.1093063,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Hlavn%C3%A9%20Namestie%20%2835096533142%29.jpg",
+    "website": "http://www.bratislava.sk/"
+  },
+  "global-373303": {
+    "qid": "1947",
+    "label": "朱巴",
+    "population": 500088,
+    "area": 52,
+    "latitude": 4.853888888,
+    "longitude": 31.5825,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Juba%20City.jpg",
+    "website": ""
+  },
+  "global-3571824": {
+    "qid": "2467",
+    "label": "拿骚",
+    "population": 227940,
+    "area": 207,
+    "latitude": 25.078055555,
+    "longitude": -77.338611111,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/BHA%20Nassau%2C%20Paradise%20Island%2C%20Atlantis%20Bridge%20001.jpg",
+    "website": "http://www.nassauparadiseisland.com/"
+  },
+  "global-3903987": {
+    "qid": "2907",
+    "label": "苏克雷",
+    "population": 360544,
+    "area": 1768,
+    "latitude": -19.0475,
+    "longitude": -65.26,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Sucre%20Square.jpg",
+    "website": "https://sucre.bo/"
+  },
+  "global-3383330": {
+    "qid": "3001",
+    "label": "帕拉马里博",
+    "population": 223757,
+    "area": 182,
+    "latitude": 5.866666666,
+    "longitude": -55.166666666,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Waterkant%20Paramaribo%20with%20the%20Unesco%20Heritage%20Buildings.jpg",
+    "website": "https://www.paramaribo.com/"
+  },
+  "global-3621849": {
+    "qid": "3070",
+    "label": "圣何塞",
+    "population": 335007,
+    "area": 44.62,
+    "latitude": 9.932738888,
+    "longitude": -84.079613888,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Cityscape%20of%20San%20Jos%C3%A9%2C%20Costa%20Rica%20%28253552473%29.jpg",
+    "website": "https://www.msj.go.cr/"
+  },
+  "global-2172517": {
+    "qid": "3114",
+    "label": "堪培拉",
+    "population": 381488,
+    "area": 471.78,
+    "latitude": -35.293055555,
+    "longitude": 149.126944444,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Canberra%20from%20Mt%20Ainslie%20%285642431515%29.jpg",
+    "website": "https://act.gov.au"
+  },
+  "global-3703443": {
+    "qid": "3306",
+    "label": "巴拿马城",
+    "population": 1540000,
+    "area": 275,
+    "latitude": 8.971111111,
+    "longitude": -79.534722222,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Panor%C3%A1mica%20nocturna%20de%20la%20ciudad%20de%20Panam%C3%A1.jpg",
+    "website": "https://mupa.gob.pa/"
+  },
+  "global-2374775": {
+    "qid": "3739",
+    "label": "比绍",
+    "population": 492004,
+    "area": 77.5,
+    "latitude": 11.86,
+    "longitude": -15.583333333,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/20130610%20-%20Monumento%20aos%20Her%C3%B3is%20da%20Independ%C3%AAncia.jpg",
+    "website": "https://www.cmbissau.com/"
+  },
+  "global-2279755": {
+    "qid": "3768",
+    "label": "亚穆苏克罗",
+    "population": 340234,
+    "area": 2075,
+    "latitude": 6.816111111,
+    "longitude": -5.274166666,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Inphb%20de%20Yamoussoukro%20%28Bosson%29.jpg",
+    "website": "http://www.yamoussoukro.district.ci/"
+  },
+  "global-2392087": {
+    "qid": "3799",
+    "label": "波多诺伏",
+    "population": 234168,
+    "area": 52,
+    "latitude": 6.483333333,
+    "longitude": 2.616666666,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Porto-Novo%20vue.jpg",
+    "website": "https://www.villedeportonovo.com"
+  },
+  "global-290030": {
+    "qid": "3861",
+    "label": "多哈",
+    "population": 1186023,
+    "area": 132000000,
+    "latitude": 25.286111111,
+    "longitude": 51.529444444,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Doha%20skyline%20in%20the%20morning%20%2812544910974%29.jpg",
+    "website": "https://visitqatar.com/fr-fr/about-qatar/doha"
+  },
+  "global-932505": {
+    "qid": "3909",
+    "label": "马塞卢",
+    "population": 343541,
+    "area": 138,
+    "latitude": -29.31,
+    "longitude": 27.48,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Maseru%20from%20Parliament%20Hill.jpg",
+    "website": ""
+  },
+  "global-933773": {
+    "qid": "3919",
+    "label": "哈博罗内",
+    "population": 235884,
+    "area": 169,
+    "latitude": -24.656944444,
+    "longitude": 25.908611111,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Gaborone%20skyline.JPG",
+    "website": "http://www.gov.bw/en/Ministries--Authorities/Local-Authorities/Gaborone-City-Council"
+  },
+  "global-3352136": {
+    "qid": "3935",
+    "label": "温得和克",
+    "population": 486169,
+    "area": 5133000000,
+    "latitude": -22.57,
+    "longitude": 17.083611111,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Windhoek-Skyline.jpg",
+    "website": "https://www.windhoekcc.org.na/"
+  },
+  "global-2973783": {
+    "qid": "6602",
+    "label": "斯特拉斯堡",
+    "population": 293771,
+    "area": 78.26,
+    "latitude": 48.573333333,
+    "longitude": 7.752222222,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Strasburg.jpg",
+    "website": "https://www.strasbourg.eu"
+  },
+  "global-1621177": {
+    "qid": "7568",
+    "label": "日惹",
+    "population": 422732,
+    "area": 32.5,
+    "latitude": -7.800456766,
+    "longitude": 110.391280229,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Yogyakarta%20Indonesia%20Tugu-Yogyakarta-02.jpg",
+    "website": "http://jogjakota.go.id"
+  },
+  "global-3378644": {
+    "qid": "10717",
+    "label": "乔治敦",
+    "population": 235017,
+    "area": 147.6,
+    "latitude": 6.805833333,
+    "longitude": -58.150833333,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/St%20George%27s%20Cathedral.jpg",
+    "website": ""
+  },
+  "global-3078610": {
+    "qid": "14960",
+    "label": "布尔诺",
+    "population": 402739,
+    "area": 230.182739,
+    "latitude": 49.195277777,
+    "longitude": 16.608333333,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Brno%2C%20%C5%A0t%C3%BD%C5%99ice%2C%20Pra%C5%BE%C3%A1kova%2C%20v%C3%BDhled%20z%20AZ%20Toweru%20%282013-05-22%3B%2028%29.jpg",
+    "website": "https://www.brno.cz/"
+  },
+  "global-734077": {
+    "qid": "17151",
+    "label": "塞萨洛尼基",
+    "population": 309617,
+    "area": 19.307,
+    "latitude": 40.640277777,
+    "longitude": 22.935555555,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Thessalonica%20Montage%20L.png",
+    "website": "https://thessaloniki.gr/"
+  },
+  "global-5856195": {
+    "qid": "18094",
+    "label": "火奴鲁鲁",
+    "population": 350964,
+    "area": 177.2,
+    "latitude": 21.304722222,
+    "longitude": -157.857222222,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/2022%20Views%20from%20Diamond%20Head%2002.jpg",
+    "website": "https://www.gohawaii.com/islands/oahu/regions/honolulu"
+  },
+  "global-3183875": {
+    "qid": "19689",
+    "label": "地拉那",
+    "population": 389323,
+    "area": 41.8,
+    "latitude": 41.328333333,
+    "longitude": 19.818055555,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Tirana%20from%20South.jpg",
+    "website": "https://www.tirana.al"
+  },
+  "global-3193044": {
+    "qid": "23564",
+    "label": "波德戈里察",
+    "population": 150977,
+    "area": 1205,
+    "latitude": 42.441388888,
+    "longitude": 19.262777777,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Titograd.jpg",
+    "website": "https://podgorica.me/"
+  },
+  "global-2179537": {
+    "qid": "23661",
+    "label": "惠灵顿",
+    "population": 216200,
+    "area": 444,
+    "latitude": -41.288888888,
+    "longitude": 174.777222222,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/WellingtonPanorama.jpg",
+    "website": "https://wellingtonnz.com"
+  },
+  "global-3161732": {
+    "qid": "26793",
+    "label": "卑尔根",
+    "population": 291189,
+    "area": 87.17,
+    "latitude": 60.3925,
+    "longitude": 5.323333333,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/00%204400%20View%20over%20the%20store%20Lungeg%C3%A5rdsvann%20-%20Bergen%20%28Norway%29.jpg",
+    "website": ""
+  },
+  "global-293397": {
+    "qid": "33935",
+    "label": "特拉维夫",
+    "population": 467875,
+    "area": 52,
+    "latitude": 32.08,
+    "longitude": 34.78,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/PikiWiki%20Israel%2068164%20port%20of%20jaffa.jpg",
+    "website": "https://www.tel-aviv.gov.il/"
+  },
+  "global-2990440": {
+    "qid": "33959",
+    "label": "尼斯",
+    "population": 357737,
+    "area": 71.92,
+    "latitude": 43.701944444,
+    "longitude": 7.268333333,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Port%20Of%20Nice%2C%20C%C3%B4te%20d%27Azur.jpg",
+    "website": "https://nice.fr"
+  },
+  "global-3868626": {
+    "qid": "33986",
+    "label": "瓦尔帕莱索",
+    "population": 296655,
+    "area": 47.98,
+    "latitude": -33.046111111,
+    "longitude": -71.619722222,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Valpara%C3%ADso%209451.jpg",
+    "website": "http://www.municipalidaddevalparaiso.cl/"
+  },
+  "global-4335045": {
+    "qid": "34404",
+    "label": "新奥尔良",
+    "population": 383997,
+    "area": 906.099114,
+    "latitude": 29.976111111,
+    "longitude": -90.078333333,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/New%20Orleans%20skyline-02.jpg",
+    "website": "https://nola.gov/"
+  },
+  "global-2088122": {
+    "qid": "36526",
+    "label": "莫尔兹比港",
+    "population": 317374,
+    "area": 240,
+    "latitude": -9.478888888,
+    "longitude": 147.149444444,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Port%20Moresby%20Town2%20Mschlauch.jpg",
+    "website": "http://www.portmoresby.com"
+  },
+  "global-4568127": {
+    "qid": "41211",
+    "label": "圣胡安",
+    "population": 342259,
+    "area": 120.193947,
+    "latitude": 18.465277777,
+    "longitude": -66.116666666,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/San%20Juan%2C%20Puerto%20Rico%20%282529298606%29.jpg",
+    "website": "https://sanjuan.pr/"
+  },
+  "global-294801": {
+    "qid": "41621",
+    "label": "海法",
+    "population": 282831,
+    "area": 57,
+    "latitude": 32.819166666,
+    "longitude": 34.999166666,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Haifa%20Shrine%20and%20Port.jpg",
+    "website": "http://www.haifa.muni.il"
+  },
+  "global-681290": {
+    "qid": "100188",
+    "label": "克卢日-纳波卡",
+    "population": 286598,
+    "area": 174.82,
+    "latitude": 46.76891,
+    "longitude": 23.59066,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/CJROCluj-Napoca%2019.jpg",
+    "website": "https://primariaclujnapoca.ro/"
+  },
+  "global-3522507": {
+    "qid": "131429",
+    "label": "瓦哈卡",
+    "population": 300050,
+    "area": 85.47,
+    "latitude": 17.060555555,
+    "longitude": -96.725277777,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Oaxaca%20centro.jpg",
+    "website": "https://oaxaca.travel/index.php/es/"
+  },
+  "global-1253986": {
+    "qid": "200340",
+    "label": "乌代布尔",
+    "population": 451100,
+    "area": 37,
+    "latitude": 24.583333333,
+    "longitude": 73.683333333,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Udaipur-Stadtpalast-42-vom%20Picholasee-2018-gje.jpg",
+    "website": "http://www.udaipurmc.org/"
+  },
+  "global-1814093": {
+    "qid": "855228",
+    "label": "大理市",
+    "population": 771128,
+    "area": 1739,
+    "latitude": 25.681111111,
+    "longitude": 100.300277777,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/%E5%A4%AA%E5%92%8C%E8%A1%97%E9%81%93%E5%85%A8%E6%99%AF%E5%9B%BE.jpg",
+    "website": "http://www.yndali.gov.cn/"
+  },
+  "global-3941584": {
+    "qid": "5582862",
+    "label": "库斯科",
+    "population": 428450,
+    "area": 142.48,
+    "latitude": -13.516944444,
+    "longitude": -71.978611111,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Cathedral%20at%20Cuszo%20Peru.jpg",
+    "website": ""
+  },
+  "global-2797656": {
+    "qid": "31590146",
+    "label": "Ghent",
+    "latitude": 51.07304,
+    "longitude": 3.73664,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Gent%20vanuit%20Meestentoren1.JPG",
+    "website": ""
+  },
+  "global-3128026": {
+    "qid": "31913753",
+    "label": "Bilbao City",
+    "latitude": 43.26035,
+    "longitude": -2.93341,
+    "image": "",
+    "website": ""
+  },
+  "global-2735943": {
+    "qid": "33707919",
+    "label": "Porto",
+    "latitude": 41.15556,
+    "longitude": -8.62672,
+    "image": "",
+    "website": ""
+  },
+  "global-3181928": {
+    "qid": "49295398",
+    "label": "Q49295398",
+    "latitude": 44.49381,
+    "longitude": 11.33875,
+    "image": "",
+    "website": ""
+  },
+  "global-2411585": {
+    "qid": "1410",
+    "label": "直布罗陀",
+    "population": 34003,
+    "area": 6.8,
+    "latitude": 36.14,
+    "longitude": -5.35,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Gibraltar%20aerial%20view%20looking%20northwest.jpg",
+    "website": "https://www.gibraltar.gov.gi"
+  },
+  "global-3201047": {
+    "qid": "1722",
+    "label": "杜布罗夫尼克",
+    "population": 41562,
+    "area": 12.1,
+    "latitude": 42.640277777,
+    "longitude": 18.108333333,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/The%20walls%20of%20the%20fortress%20and%20View%20of%20the%20old%20city.%20panorama.jpg",
+    "website": "https://dubrovnik.hr"
+  },
+  "global-3413829": {
+    "qid": "1764",
+    "label": "雷克雅未克",
+    "population": 138772,
+    "area": 244,
+    "latitude": 64.1475,
+    "longitude": -21.935,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Reykjav%C3%ADk%205545%20%28cropped%29.JPG",
+    "website": "https://reykjavik.is/"
+  },
+  "global-2960316": {
+    "qid": "1842",
+    "label": "卢森堡市",
+    "population": 137678,
+    "area": 5173.6603,
+    "latitude": 49.611388888,
+    "longitude": 6.13,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Luxembourg%20City%20Hall%20%2854540726309%29.jpg",
+    "website": "https://www.vdl.lu/"
+  },
+  "global-2413876": {
+    "qid": "3726",
+    "label": "班珠尔",
+    "population": 31356,
+    "area": 12.2,
+    "latitude": 13.453055555,
+    "longitude": -16.5775,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Banjul%20Gambia%20skyline.jpg",
+    "website": "https://www.banjulcity.gm/"
+  },
+  "global-3374333": {
+    "qid": "3751",
+    "label": "普拉亚",
+    "population": 159050,
+    "area": 102.6,
+    "latitude": 14.917719444,
+    "longitude": -23.509155555,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Praia%20Harbor.jpg",
+    "website": "https://lojacmp.com/"
+  },
+  "global-146268": {
+    "qid": "3856",
+    "label": "尼科西亚",
+    "population": 56848,
+    "area": 51.06,
+    "latitude": 35.1725,
+    "longitude": 33.365,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Nicosia%2001-2017%20img23%20View%20from%20Shacolas%20Tower.jpg",
+    "website": "https://www.nicosia.org.cy/"
+  },
+  "global-290340": {
+    "qid": "3882",
+    "label": "麦纳麦",
+    "population": 297502,
+    "area": 30,
+    "latitude": 26.216666666,
+    "longitude": 50.583333333,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Bahrain%20World%20trade%20Center%20.jpg",
+    "website": "https://www.capital.gov.bh"
+  },
+  "global-921772": {
+    "qid": "3901",
+    "label": "莫洛尼",
+    "population": 85400,
+    "area": 30,
+    "latitude": -11.703611111,
+    "longitude": 43.253611111,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Moroni%20harbour%20%282%29.jpg",
+    "website": ""
+  },
+  "global-934985": {
+    "qid": "3904",
+    "label": "姆巴巴内",
+    "population": 76218,
+    "area": 150,
+    "latitude": -26.316666666,
+    "longitude": 31.133333333,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Mbabane%20%286035476964%29.jpg",
+    "website": "http://www.mbabane.org.sz/"
+  },
+  "global-934154": {
+    "qid": "3929",
+    "label": "路易港",
+    "population": 149194,
+    "area": 46700000,
+    "latitude": -20.161944444,
+    "longitude": 57.498888888,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Mauritius%20port%20louis.jpg",
+    "website": "https://mccpl.mu/"
+  },
+  "global-2410763": {
+    "qid": "3932",
+    "label": "圣多美",
+    "population": 65468,
+    "area": 17,
+    "latitude": 0.3375,
+    "longitude": 6.728333333,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Org%204cd8129a56d8fa1d%201582100284000.jpg",
+    "website": ""
+  },
+  "global-1252416": {
+    "qid": "9270",
+    "label": "廷布",
+    "population": 114551,
+    "area": 27,
+    "latitude": 27.47135,
+    "longitude": 89.63367,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Thimphu-12-vom%20Buddha%20Dordenma-2015-gje.jpg",
+    "website": "http://www.thimphucity.bt/"
+  },
+  "global-1820906": {
+    "qid": "9279",
+    "label": "斯里巴加湾市",
+    "population": 50000,
+    "area": 100360000,
+    "latitude": 4.916666666,
+    "longitude": 114.916666666,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Sultan%20Omar%20Ali%20Saifuddin%20Mosque%2002.jpg",
+    "website": "http://www.municipal-bsb.gov.bn/"
+  },
+  "global-1645457": {
+    "qid": "9310",
+    "label": "帝力",
+    "population": 222323,
+    "area": 178.62,
+    "latitude": -8.553611111,
+    "longitude": 125.578333333,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Aussenministerium%20und%20Avenida%20de%20Portugal.jpg",
+    "website": ""
+  },
+  "global-1282027": {
+    "qid": "9347",
+    "label": "马累",
+    "population": 133019,
+    "area": 5.8,
+    "latitude": 4.175,
+    "longitude": 73.508333333,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Male-total.jpg",
+    "website": "https://malecity.gov.mv/en"
+  },
+  "global-2139521": {
+    "qid": "9733",
+    "label": "努美阿",
+    "population": 96082,
+    "area": 45.7,
+    "latitude": -22.266666666,
+    "longitude": 166.45,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Noum%C3%A9aCentre.jpg",
+    "website": "https://www.noumea.nc/"
+  },
+  "global-2800931": {
+    "qid": "12994",
+    "label": "布鲁日",
+    "population": 118509,
+    "area": 140.99,
+    "latitude": 51.208888888,
+    "longitude": 3.224166666,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Brugge-CanalRozenhoedkaai.JPG",
+    "website": "https://www.brugge.be/"
+  },
+  "global-285787": {
+    "qid": "35178",
+    "label": "科威特城",
+    "population": 2989000,
+    "latitude": 29.375,
+    "longitude": 47.98,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/LiberationTower.jpg",
+    "website": ""
+  },
+  "global-1580541": {
+    "qid": "36160",
+    "label": "会安市",
+    "population": 121716,
+    "area": 30,
+    "latitude": 15.877669444,
+    "longitude": 108.33265,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/H%E1%BB%99i%20An%2C%20Ancient%20Town%2C%202020-01%20CN-06.jpg",
+    "website": ""
+  },
+  "global-3374036": {
+    "qid": "36168",
+    "label": "布里奇顿",
+    "population": 98511,
+    "area": 38849821,
+    "latitude": 13.0975,
+    "longitude": -59.616666666,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Bridgetown%20aerial.JPG",
+    "website": "http://www.barbados.org/btown.htm"
+  },
+  "global-4035413": {
+    "qid": "36260",
+    "label": "阿皮亚",
+    "population": 37708,
+    "area": 123.81,
+    "latitude": -13.833333333,
+    "longitude": -171.833333333,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Samoa%20-%20Apia%20Govt%20buildings.jpg",
+    "website": ""
+  },
+  "global-3576022": {
+    "qid": "36262",
+    "label": "圣约翰",
+    "population": 21394,
+    "area": 10,
+    "latitude": 17.121111111,
+    "longitude": -61.844722222,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/St%20Johns%20Antigua%202012.jpg",
+    "website": "http://sjdcanu.com/"
+  },
+  "global-2135171": {
+    "qid": "37806",
+    "label": "维拉港",
+    "population": 49034,
+    "area": 23.6,
+    "latitude": -17.73333,
+    "longitude": 168.316667,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Port%20Vila%20aerial.jpg",
+    "website": "https://pvmc.gov.vu/"
+  },
+  "global-2198148": {
+    "qid": "38807",
+    "label": "苏瓦",
+    "population": 88271,
+    "area": 2048,
+    "latitude": -18.126666666,
+    "longitude": 178.44,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Suva%2C%20Fiji%2052.jpg",
+    "website": "https://www.suvacity.org"
+  },
+  "global-3573890": {
+    "qid": "39178",
+    "label": "西班牙港",
+    "population": 49031,
+    "area": 12,
+    "latitude": 10.666666666,
+    "longitude": -61.516666666,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/POS%20SKYLINE%202024%20BEAUTIFUL%20EVAN-P%202024%2010-8.jpg",
+    "website": "https://www.pos.gov.tt/"
+  },
+  "global-2108502": {
+    "qid": "40921",
+    "label": "霍尼亚拉",
+    "population": 84520,
+    "area": 22,
+    "latitude": -9.433333,
+    "longitude": 159.95,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Honiara%20aerial%20crop.jpg",
+    "website": ""
+  },
+  "global-3382160": {
+    "qid": "44401",
+    "label": "卡宴",
+    "population": 62675,
+    "area": 23.6,
+    "latitude": 4.938611111,
+    "longitude": -52.335,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Cayenne%20av%20G%C3%A9n%C3%A9ral-de-Gaulle.jpg",
+    "website": "https://ville-cayenne.com/"
+  },
+  "global-935264": {
+    "qid": "47045",
+    "label": "圣但尼",
+    "population": 155634,
+    "area": 142.79,
+    "latitude": -20.878888888,
+    "longitude": 55.448055555,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/SaintDenisReunion002.jpg",
+    "website": "https://www.saintdenis.re/"
+  },
+  "global-1153671": {
+    "qid": "52028",
+    "label": "清迈",
+    "population": 1198000,
+    "area": 405,
+    "latitude": 18.788888888,
+    "longitude": 98.983333333,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Panoramic%20view%20of%20Chiang%20Mai%20City.jpg",
+    "website": "https://www.cmcity.go.th/"
+  },
+  "global-1735106": {
+    "qid": "61092",
+    "label": "乔治市",
+    "population": 794313,
+    "area": 109.38,
+    "latitude": 5.4145,
+    "longitude": 100.3292,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Skyline%20of%20George%20Town%2C%20Penang%20at%20night%20January%202025%2002-01.jpg",
+    "website": "http://www.mbpp.gov.my/"
+  },
+  "global-3570675": {
+    "qid": "81621",
+    "label": "法兰西堡",
+    "population": 75506,
+    "area": 44.21,
+    "latitude": 14.6,
+    "longitude": -61.066666666,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Fort-de-france-harbor.jpg",
+    "website": "http://www.fortdefrance.fr"
+  },
+  "global-4033936": {
+    "qid": "130800",
+    "label": "帕皮提",
+    "population": 26654,
+    "area": 17.4,
+    "latitude": -17.539722222,
+    "longitude": -149.568888888,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Papeete%20-%20Marina%20Taina.JPG",
+    "website": "https://www.ville-papeete.pf/"
+  },
+  "global-3577154": {
+    "qid": "131243",
+    "label": "奥腊涅斯塔德",
+    "population": 28658,
+    "area": 23,
+    "latitude": 12.518611111,
+    "longitude": -70.035833333,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/ARUBA-oranjestad-hafen-1.jpg",
+    "website": ""
+  },
+  "global-921815": {
+    "qid": "132676",
+    "label": "马穆楚",
+    "population": 71437,
+    "area": 42.3,
+    "latitude": -12.781388888,
+    "longitude": 45.231666666,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Mamoudzou%20%2810029936275%29.jpg",
+    "website": "https://www.mamoudzou.yt"
+  },
+  "global-3513090": {
+    "qid": "132679",
+    "label": "威廉斯塔德",
+    "population": 136660,
+    "area": 144,
+    "latitude": 12.108,
+    "longitude": -68.935,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Handelskade%20in%20Willemstad.jpg",
+    "website": ""
+  },
+  "global-3042091": {
+    "qid": "147738",
+    "label": "圣赫利尔",
+    "population": 35822,
+    "area": 10.6,
+    "latitude": 49.185833333,
+    "longitude": -2.11,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/St%20Helier%20from%20Fort%20Regent%202013.JPG",
+    "website": "https://www.sthelier.je"
+  },
+  "global-426272": {
+    "qid": "167551",
+    "label": "基特加",
+    "population": 135467,
+    "area": 22,
+    "latitude": -3.428333333,
+    "longitude": 29.925,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Centre%20ville%20de%20Gitega.jpg",
+    "website": ""
+  },
+  "global-3580661": {
+    "qid": "172996",
+    "label": "乔治敦",
+    "population": 27704,
+    "area": 29,
+    "latitude": 19.296388888,
+    "longitude": -81.381666666,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/George%20Town%2C%20Cayman%20Islands%20-%20panoramio%20%281%29.jpg",
+    "website": ""
+  },
+  "global-1655559": {
+    "qid": "190165",
+    "label": "琅勃拉邦",
+    "population": 53792,
+    "area": 820,
+    "latitude": 19.89,
+    "longitude": 102.134722222,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Luang%20Prabang%2C%20Laos.%20III.jpg",
+    "website": "https://tourismluangprabang.gov.la/"
+  },
+  "global-1813253": {
+    "qid": "205914",
+    "label": "丽江市",
+    "population": 1253878,
+    "area": 20555,
+    "latitude": 26.880833333,
+    "longitude": 100.220833333,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Lijiang-canales-l02.jpg",
+    "website": "http://www.lijiang.gov.cn/"
+  },
+  "global-2660646": {
+    "qid": "30343751",
+    "label": "Thomson Reuters (Switzerland)",
+    "image": "",
+    "website": ""
+  },
+  "global-2993458": {
+    "qid": "49755141",
+    "label": "Q49755141",
+    "latitude": 43.733333333,
+    "longitude": 7.416666666,
+    "image": "",
+    "website": ""
+  },
+  "global-7828758": {
+    "qid": "49755159",
+    "label": "Saipan",
+    "population": 43385,
+    "latitude": 15.21233,
+    "longitude": 145.7545,
+    "image": "",
+    "website": ""
+  },
+  "global-2661604": {
+    "qid": "56447734",
+    "label": "Q56447734",
+    "latitude": 47.55839,
+    "longitude": 7.57327,
+    "image": "",
+    "website": ""
+  },
+  "global-3421319": {
+    "qid": "226",
+    "label": "努克",
+    "population": 18326,
+    "area": 686.3,
+    "latitude": 64.175,
+    "longitude": -51.733333333,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Nuuk%20-%20capital%20of%20Greenland%20-%20panoramio.jpg",
+    "website": "https://sermersooq.gl/"
+  },
+  "global-3042030": {
+    "qid": "1844",
+    "label": "瓦杜兹",
+    "population": 5668,
+    "area": 17.3,
+    "latitude": 47.140555555,
+    "longitude": 9.522222222,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/View%20of%20Vaduz.jpg",
+    "website": "https://www.vaduz.li/"
+  },
+  "global-3168070": {
+    "qid": "1848",
+    "label": "圣马力诺",
+    "population": 4040,
+    "area": 7.09,
+    "latitude": 43.932011111,
+    "longitude": 12.44845,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/View%20of%20Mount%20Titano%20-%20San%20Marino.jpg",
+    "website": "https://www.cittadisanmarino.sm/"
+  },
+  "global-3041563": {
+    "qid": "1863",
+    "label": "安道尔城",
+    "population": 24042,
+    "area": 30,
+    "latitude": 42.507222222,
+    "longitude": 1.522222222,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Andorra%20la%20Vella%20-%20view2.jpg",
+    "website": "https://www.andorralavella.ad"
+  },
+  "global-3582672": {
+    "qid": "3043",
+    "label": "贝尔墨邦",
+    "population": 20754,
+    "area": 32780000,
+    "latitude": 17.25,
+    "longitude": -88.7675,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Belmopan%20Parliament.jpg",
+    "website": "http://www.belmopancityonline.com/"
+  },
+  "global-241131": {
+    "qid": "3940",
+    "label": "维多利亚",
+    "population": 24701,
+    "area": 20.1,
+    "latitude": -4.623611111,
+    "longitude": 55.454444444,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Victoria%20view%20from%20Bel%20Eau%20asv2024-09%20img3.jpg",
+    "website": ""
+  },
+  "global-2611396": {
+    "qid": "10704",
+    "label": "托尔斯港",
+    "population": 14038,
+    "area": 117,
+    "latitude": 62.00981,
+    "longitude": -6.77135,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Tinganes%2057.jpg",
+    "website": "https://www.torshavn.fo/"
+  },
+  "global-3426691": {
+    "qid": "12245",
+    "label": "斯坦利",
+    "population": 2538,
+    "latitude": -51.693861,
+    "longitude": -57.849556,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Aerial%20photo%20Port%20Stanley.jpg",
+    "website": "https://www.falklandislands.com/our-islands/stanley-capital-of-the-falklands"
+  },
+  "global-2113779": {
+    "qid": "12919",
+    "label": "马朱罗",
+    "population": 30000,
+    "area": 9.7,
+    "latitude": 7.0918,
+    "longitude": 171.3802,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Majuro%20main%20road.jpg",
+    "website": ""
+  },
+  "global-3042237": {
+    "qid": "18569",
+    "label": "道格拉斯",
+    "population": 26677,
+    "area": 10.1,
+    "latitude": 54.15,
+    "longitude": -4.4775,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/The%20View%20From%20Douglas%20Head%2C%20Isle%20Of%20Man..jpg",
+    "website": "http://douglas.im"
+  },
+  "global-2729907": {
+    "qid": "25923",
+    "label": "朗伊尔城",
+    "population": 2417,
+    "area": 242.86,
+    "latitude": 78.216666666,
+    "longitude": 15.633333333,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Longyearbyen%20colourful%20homes.jpg",
+    "website": "http://www.lokalstyre.no/"
+  },
+  "global-3513392": {
+    "qid": "30958",
+    "label": "菲利普斯堡",
+    "population": 1338,
+    "latitude": 18.024166666,
+    "longitude": -63.043333333,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Philipsburg%20and%20the%20Great%20Bay%2C%20Sint%20Maarten%2C%20Caribbean.jpg",
+    "website": ""
+  },
+  "global-2161314": {
+    "qid": "30963",
+    "label": "金斯敦",
+    "latitude": -29.05,
+    "longitude": 167.966666666,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Norfolk%20Island%20jail1.jpg",
+    "website": "http://www.pitcairners.org/vt_kingston.html"
+  },
+  "global-4036284": {
+    "qid": "30966",
+    "label": "阿洛菲",
+    "population": 575,
+    "area": 46.48,
+    "latitude": -19.056,
+    "longitude": -169.921,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Main%20street%20of%20Alofi.jpg",
+    "website": "http://niuevillage.com/niue/export/sites/NTO/alofisouth.html"
+  },
+  "global-3370903": {
+    "qid": "30970",
+    "label": "詹姆斯敦",
+    "population": 1516,
+    "area": 3.6,
+    "latitude": -15.925138888,
+    "longitude": -5.717916666,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/St-Helena-Jamestown.jpg",
+    "website": ""
+  },
+  "global-2078127": {
+    "qid": "30980",
+    "label": "飞鱼湾",
+    "population": 1599,
+    "latitude": -10.421666666,
+    "longitude": 105.678055555,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Flying%20Fish%20Cove.jpg",
+    "website": ""
+  },
+  "global-3573197": {
+    "qid": "30985",
+    "label": "哈密尔顿",
+    "population": 3686,
+    "area": 0.7,
+    "latitude": 32.295,
+    "longitude": -64.783055555,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Front%20Street%2C%20Hamilton%2C%20Bermuda.jpg",
+    "website": "https://www.cityofhamilton.bm/"
+  },
+  "global-4044012": {
+    "qid": "30988",
+    "label": "阿加尼亚",
+    "population": 943,
+    "area": 2.45,
+    "latitude": 13.483333333,
+    "longitude": 144.75,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Hagatna%20from%20Fort%20Santa%20Agueda.JPG",
+    "website": "http://ns.gov.gu/agana.html"
+  },
+  "global-3578069": {
+    "qid": "30990",
+    "label": "普利茅斯",
+    "population": 0,
+    "latitude": 16.706416666,
+    "longitude": -62.215838888,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Plymouth%20Montserrat%20Heli.jpg",
+    "website": ""
+  },
+  "global-3573374": {
+    "qid": "30994",
+    "label": "瓦利",
+    "population": 1067,
+    "area": 2.72,
+    "latitude": 18.220833333,
+    "longitude": -63.051666666,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Wallblake%20House%2C%20The%20Valley.jpg",
+    "website": ""
+  },
+  "global-4034821": {
+    "qid": "31002",
+    "label": "马塔乌图",
+    "population": 1075,
+    "latitude": -13.2827,
+    "longitude": -176.1737,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Mata-Utu%20seen%20from%20a%20drone%20%28Wallis%20and%20Futuna%29.png",
+    "website": "https://www.wallis-et-futuna.gouv.fr"
+  },
+  "global-3579132": {
+    "qid": "34112",
+    "label": "古斯塔维亚",
+    "population": 9131,
+    "latitude": 17.898611111,
+    "longitude": -62.849166666,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Gustavia%20Harbor%2C%20Saint-Barth%C3%A9lemy.jpg",
+    "website": ""
+  },
+  "global-2110394": {
+    "qid": "34126",
+    "label": "富纳富提",
+    "population": 6025,
+    "area": 2.4,
+    "latitude": -8.504777777,
+    "longitude": 179.117361111,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Funafuti%20township.jpg",
+    "website": ""
+  },
+  "global-3576994": {
+    "qid": "34205",
+    "label": "科伯恩城",
+    "population": 4100,
+    "area": 17.39,
+    "latitude": 21.460277777,
+    "longitude": -71.141388888,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/TC-grand-turk-cockburn-strand.jpg",
+    "website": ""
+  },
+  "global-3575635": {
+    "qid": "36281",
+    "label": "罗索",
+    "population": 16571,
+    "area": 5.4,
+    "latitude": 15.3,
+    "longitude": -61.383333333,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/RoseauWide..jpg",
+    "website": ""
+  },
+  "global-4032402": {
+    "qid": "38834",
+    "label": "努库阿洛法",
+    "population": 23221,
+    "area": 11.41,
+    "latitude": -21.1343401,
+    "longitude": -175.201808,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Royal%20Palace%2C%20Nuku%27alofa%2C%20Nov%2018.jpg",
+    "website": ""
+  },
+  "global-3575551": {
+    "qid": "41295",
+    "label": "巴斯特尔",
+    "population": 12920,
+    "area": 6.47497,
+    "latitude": 17.298333333,
+    "longitude": -62.734166666,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Basseterre.jpeg",
+    "website": ""
+  },
+  "global-3577887": {
+    "qid": "41474",
+    "label": "金斯敦",
+    "population": 24518,
+    "area": 4.9,
+    "latitude": 13.15527,
+    "longitude": -61.22742,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/St.%20Vincent%2C%20Karibik%20-%20Kingstown%20City%20-%20panoramio.jpg",
+    "website": ""
+  },
+  "global-3579925": {
+    "qid": "41547",
+    "label": "圣乔治",
+    "population": 33734,
+    "latitude": 12.0525,
+    "longitude": -61.753055555,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Grenada%20-%20St.%20George.jpg",
+    "website": ""
+  },
+  "global-3576812": {
+    "qid": "41699",
+    "label": "卡斯特里",
+    "population": 20000,
+    "area": 79,
+    "latitude": 14.010833333,
+    "longitude": -60.989444444,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/CastriesStLucia.JPG",
+    "website": "https://castriescity.com/"
+  },
+  "global-2081986": {
+    "qid": "42751",
+    "label": "帕利基尔",
+    "population": 6227,
+    "latitude": 6.917777777,
+    "longitude": 158.185,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Palikir%20Government%20Buildings.jpg",
+    "website": ""
+  },
+  "global-4030723": {
+    "qid": "48273",
+    "label": "亚当斯敦",
+    "population": 50,
+    "area": 4.6,
+    "latitude": -25.066666666,
+    "longitude": -130.1,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Adamstown1.jpg",
+    "website": ""
+  },
+  "global-5881576": {
+    "qid": "51678",
+    "label": "帕果帕果",
+    "population": 3656,
+    "area": 141.8,
+    "latitude": -14.279444444,
+    "longitude": -170.700555555,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/PagoPago%20Harbor%20NPS.jpg",
+    "website": "https://pagopago.com/"
+  },
+  "global-4795467": {
+    "qid": "51681",
+    "label": "夏洛特阿马利亚",
+    "population": 14477,
+    "area": 3.14,
+    "latitude": 18.35,
+    "longitude": -64.95,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/View%20of%20St.%20Thomas.jpg",
+    "website": "http://www.st-thomas.com/"
+  },
+  "global-3579732": {
+    "qid": "167024",
+    "label": "巴斯特尔",
+    "population": 9417,
+    "area": 5.78,
+    "latitude": 15.996944444,
+    "longitude": -61.732777777,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Monts%20Cara%C3%AFbes%20depuis%20le%20Fort%20Louis%20Delgr%C3%A8s%20%C3%A0%20Basse-Terre.jpg",
+    "website": "http://ville-basseterre.fr"
+  },
+  "global-4035715": {
+    "qid": "170482",
+    "label": "阿瓦鲁阿",
+    "population": 4798,
+    "latitude": -21.207,
+    "longitude": -159.771,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Para%20o%20Tane%20Palace.jpg",
+    "website": "http://cook-islands.gov.ck"
+  },
+  "global-3042287": {
+    "qid": "174262",
+    "label": "圣彼得港",
+    "area": 6.5,
+    "latitude": 49.46,
+    "longitude": -2.55194,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/StPeterPortSouth.jpg",
+    "website": "http://www.stppcons.com/"
+  },
+  "global-3577430": {
+    "qid": "179431",
+    "label": "罗德城",
+    "population": 12603,
+    "latitude": 18.433333333,
+    "longitude": -64.616666666,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Roadtown%2C%20Tortola.jpg",
+    "website": ""
+  },
+  "global-3426466": {
+    "qid": "185672",
+    "label": "古利德维肯",
+    "latitude": -54.281472,
+    "longitude": -36.508028,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Grytviken%20Harbour%2C%20Island%20of%20South%20Georgia%2C%20United%20Kingdom.jpg",
+    "website": ""
+  },
+  "global-3424934": {
+    "qid": "185678",
+    "label": "圣皮埃尔",
+    "population": 5282,
+    "area": 25,
+    "latitude": 46.777777777,
+    "longitude": -56.177777777,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/3dansleportdestpierre2.jpg",
+    "website": "http://www.mairie-stpierre.fr"
+  },
+  "global-3578851": {
+    "qid": "200605",
+    "label": "马里戈特",
+    "population": 5700,
+    "area": 53.2,
+    "latitude": 18.066666666,
+    "longitude": -63.084722222,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Marigot%202.jpg",
+    "website": ""
+  },
+  "global-3513563": {
+    "qid": "331584",
+    "label": "克拉伦代克",
+    "population": 12531,
+    "latitude": 12.150833333,
+    "longitude": -68.276666666,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/BONAIRE-kralendijk-hafen-2.jpg",
+    "website": ""
+  },
+  "global-8063361": {
+    "qid": "515229",
+    "label": "恩吉鲁穆德",
+    "population": 0,
+    "latitude": 7.500556,
+    "longitude": 134.624167,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/State%20of%20Melekeok.png",
+    "website": ""
+  },
+  "global-1546102": {
+    "qid": "839559",
+    "label": "法兰西港",
+    "latitude": -49.35,
+    "longitude": 70.216666666,
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Port%20aux%20Fran%C3%A7ais.JPG",
+    "website": ""
+  },
+  "global-2562305": {
+    "qid": "20924973",
+    "label": "Q20924973",
+    "latitude": 35.89833,
+    "longitude": 14.5125,
+    "image": "",
+    "website": ""
+  },
+  "global-7304591": {
+    "qid": "22565692",
+    "label": "West Island",
+    "latitude": -12.15681,
+    "longitude": 96.82251,
+    "image": "",
+    "website": ""
+  },
+  "global-6691831": {
+    "qid": "32039279",
+    "label": "Vatican City",
+    "latitude": 41.90268,
+    "longitude": 12.45414,
+    "image": "",
+    "website": ""
+  },
+  "global-3041732": {
+    "qid": "32122272",
+    "label": "Mariehamn central locality",
+    "latitude": 60.09726,
+    "longitude": 19.93481,
+    "image": "",
+    "website": ""
+  },
+  "global-7626461": {
+    "qid": "49755176",
+    "label": "Q49755176",
+    "latitude": -0.55085,
+    "longitude": 166.9252,
+    "image": "",
+    "website": ""
+  }
+}
