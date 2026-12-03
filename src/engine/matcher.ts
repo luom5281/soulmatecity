@@ -185,9 +185,21 @@ export function matchConfidence(posterior: Float64Array, evidenceCount: number, 
   // 目标城市分组留出实验显示：并列城市多、候选池大时，单看覆盖度会高估。
   // 这里采用单调保守校准，把 posterior 集中度、top2 占比、覆盖度共同映射到概率；
   // 弥散分布低于 5%，只有非常明确的候选才可能越过 90%。
-  const rawScore = 0.45 * p1 + 0.25 * top2Share + 0.2 * concentration + 0.1 * coverage;
-  let calibrated = sigmoid(-6.3 + 14.9 * rawScore);
-  if (stability < 0.55) calibrated = Math.min(calibrated, 0.78);
+  let calibrated: number;
+  if (posterior.length >= 1000) {
+    // 县级候选池有数千个单位，p1 的绝对值很小，但相对均匀分布仍可能已经高出 5–12 倍。
+    // 这里用“相对均匀 Lift + top2 领先 + 覆盖度”单独校准，避免把县级单城把握压成 5%。
+    const lift = p1 / (1 / posterior.length);
+    const liftScore = Math.max(0, Math.min(1, (lift - 1) / 12));
+    const leadScore = Math.max(0, Math.min(1, (top2Share - 0.5) / 0.3));
+    calibrated = 0.02 + liftScore + 0.1 * leadScore + 0.02 * coverage;
+    calibrated = Math.max(0.01, Math.min(0.92, calibrated));
+    if (stability < 0.55) calibrated = Math.min(calibrated, 0.72);
+  } else {
+    const rawScore = 0.45 * p1 + 0.25 * top2Share + 0.2 * concentration + 0.1 * coverage;
+    calibrated = sigmoid(-6.3 + 14.9 * rawScore);
+    if (stability < 0.55) calibrated = Math.min(calibrated, 0.78);
+  }
   calibrated *= 0.75 + 0.25 * Math.max(0, Math.min(1, topDataQuality));
   return Math.max(0.001, Math.min(0.985, calibrated));
 }

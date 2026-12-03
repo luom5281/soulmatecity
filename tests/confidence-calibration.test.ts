@@ -21,6 +21,12 @@ describe('校准后的 top1 把握', () => {
     expect(confidence).toBeLessThan(0.2);
   });
 
+  it('大候选池完全弥散时也不会给出虚假高把握', () => {
+    const diffuse = new Float64Array(2974);
+    diffuse.fill(1 / 2974);
+    expect(matchConfidence(diffuse, 60, features, 1)).toBeLessThan(0.2);
+  });
+
   it('第一名明显领先时，概率会高于弥散分布，但不伪装成 100%', () => {
     const decisive = posterior(500, 0.72, 0.03);
     const confidence = matchConfidence(decisive, 60, features, 0.95);
