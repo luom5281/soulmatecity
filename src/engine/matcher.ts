@@ -107,7 +107,7 @@ function cityDistance(city: City, preference: PreferenceState, stats: Record<Fea
     if (localResidual !== undefined && Math.abs(target - 0.5) > 0.08) {
       const direction = target > 0.5 ? 1 : -1;
       const localSignal = Math.max(-1, Math.min(1, localResidual / 0.12)) * direction;
-      squared += importance * 0.075 * (1 - localSignal) ** 2;
+      squared += importance * 0.12 * (1 - localSignal) ** 2;
     }
     totalWeight += importance;
   }

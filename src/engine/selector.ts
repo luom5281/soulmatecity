@@ -126,6 +126,18 @@ function chooseWeighted<T>(items: Array<{ item: T; weight: number }>, random: nu
   return items.at(-1)!.item;
 }
 
+function featureScarcity(questions: Question[]): Map<FeatureKey, number> {
+  const counts = new Map<FeatureKey, number>();
+  for (const question of questions) {
+    for (const option of question.options) {
+      for (const signal of option.signals) counts.set(signal.feature, (counts.get(signal.feature) ?? 0) + 1);
+    }
+  }
+  const values = [...counts.values()].sort((a, b) => a - b);
+  const median = values[Math.floor(values.length / 2)] ?? 1;
+  return new Map([...counts].map(([feature, count]) => [feature, Math.max(0.75, Math.min(1.5, Math.sqrt(median / Math.max(1, count))))]));
+}
+
 export function selectNextQuestion(
   state: MatchState,
   cities: City[],
@@ -157,6 +169,7 @@ export function selectNextQuestion(
 
   const working = activeSubset(state, cities);
   const currentEntropy = entropy(working.posterior);
+  const scarcity = featureScarcity(questions);
   const featureVariance = new Map<FeatureKey, number>();
   for (const feature of Object.keys(state.featureStats) as FeatureKey[]) {
     let featureMean = 0;
@@ -179,7 +192,7 @@ export function selectNextQuestion(
       const stat = state.featureStats[feature];
       if (!stat) continue;
       const spread = targets.length ? Math.max(...targets) - Math.min(...targets) : 0;
-      score += stat.weight * Math.sqrt(Math.max(0, featureVariance.get(feature) ?? 0)) * spread;
+      score += stat.weight * (scarcity.get(feature) ?? 1) * Math.sqrt(Math.max(0, featureVariance.get(feature) ?? 0)) * spread;
     }
     return score;
   };
