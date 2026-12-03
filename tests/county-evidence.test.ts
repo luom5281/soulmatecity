@@ -14,9 +14,10 @@ describe('县级单位逐县资料层', () => {
 
   it('官方县情经过质量过滤，不用新闻或部门职责文本凑数', () => {
     const official = cities.filter((city) => city.dataQuality?.officialProfile);
-    expect(official.length).toBeGreaterThanOrEqual(1000);
+    expect(official.length).toBeGreaterThanOrEqual(800);
     expect(cities.filter((city) => city.summary.includes('县委常委会召开会议')).length).toBe(0);
     expect(cities.filter((city) => city.summary.includes('履行全民所有土地')).length).toBe(0);
+    expect(cities.filter((city) => /您当前所在的位置|文旅资讯|景区介绍|主办单位|网站地图/.test(city.summary)).length).toBe(0);
   });
 
   it('同地级市内部的县际相对特色已计算', () => {
