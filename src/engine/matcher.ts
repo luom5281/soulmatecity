@@ -99,16 +99,9 @@ function cityDistance(city: City, preference: PreferenceState, stats: Record<Fea
     if (!stat) continue;
     const scale = Math.max(0.025, stat.std);
     const percentile = normalCdf((city.features[feature] - stat.mean) / scale);
-    const difference = (percentile - target) / 0.18;
+    const difference = Math.abs(percentile - target) / 0.18;
     const importance = (1 - Math.exp(-accumulatedWeight)) * stat.weight;
-    squared += importance * difference * difference;
-    // 同地级市内部再比较“相对突出”的方向，避免所有县又被父级均值拉回同一团。
-    const localResidual = city.localProfile?.[feature];
-    if (localResidual !== undefined && Math.abs(target - 0.5) > 0.08) {
-      const direction = target > 0.5 ? 1 : -1;
-      const localSignal = Math.max(-1, Math.min(1, localResidual / 0.12)) * direction;
-      squared += importance * 0.12 * (1 - localSignal) ** 2;
-    }
+    squared += importance * difference;
     totalWeight += importance;
   }
   return totalWeight > 0 ? squared / totalWeight : 0;
