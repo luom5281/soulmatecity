@@ -174,8 +174,8 @@ export interface City {
     bounds: number[];
   };
   osmEvidence?: {
-    counts: Record<string, number>;
-    lengthsKm: Record<string, number>;
+    counts?: Record<string, number>;
+    lengthsKm?: Record<string, number>;
     populationDensity?: number;
     objectCount: number;
   };
@@ -188,6 +188,7 @@ export interface City {
     score: number;
   };
   features: CityFeatures;
+  localProfile?: Record<string, number>;
   sources: string[];
 }
 

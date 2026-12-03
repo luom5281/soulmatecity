@@ -22,7 +22,7 @@ interface Session {
   insufficient: boolean;
 }
 
-const MAX_QUESTIONS = 80;
+const MAX_QUESTIONS = 100;
 
 export function App() {
   const [view, setView] = useState<View>('landing');

@@ -48,21 +48,22 @@ interface ActiveSubset {
   posterior: Float64Array;
 }
 
-function activeSubset(state: MatchState, cities: City[], maxCities = 480): ActiveSubset {
-  if (cities.length <= maxCities) return { cities, posterior: state.posterior };
+function activeSubset(state: MatchState, cities: City[], maxCities?: number): ActiveSubset {
+  const focusLimit = maxCities ?? (state.evidenceCount >= 32 ? 80 : state.evidenceCount >= 16 ? 240 : 480);
+  if (cities.length <= focusLimit) return { cities, posterior: state.posterior };
   const indices: number[] = [];
   if (state.evidenceCount === 0) {
-    const step = Math.max(1, cities.length / maxCities);
-    for (let cursor = 0; cursor < cities.length && indices.length < maxCities; cursor += step) indices.push(Math.floor(cursor));
+    const step = Math.max(1, cities.length / focusLimit);
+    for (let cursor = 0; cursor < cities.length && indices.length < focusLimit; cursor += step) indices.push(Math.floor(Math.min(cities.length - 1, cursor)));
   } else {
     const ranked = Array.from(state.posterior.keys()).sort((a, b) => state.posterior[b] - state.posterior[a]);
-    const topCount = Math.min(ranked.length, Math.floor(maxCities * 0.72));
+    const topCount = Math.min(ranked.length, Math.floor(focusLimit * 0.82));
     indices.push(...ranked.slice(0, topCount));
     const remaining = ranked.slice(topCount);
-    const needed = Math.max(0, maxCities - indices.length);
+    const needed = Math.max(0, focusLimit - indices.length);
     if (remaining.length && needed) {
       const step = Math.max(1, remaining.length / needed);
-      for (let cursor = 0; cursor < remaining.length && indices.length < maxCities; cursor += step) indices.push(remaining[Math.floor(cursor)]);
+      for (let cursor = 0; cursor < remaining.length && indices.length < focusLimit; cursor += step) indices.push(remaining[Math.floor(cursor)]);
     }
   }
   const posterior = new Float64Array(indices.length);

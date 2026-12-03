@@ -19,6 +19,11 @@ describe('县级单位逐县资料层', () => {
     expect(cities.filter((city) => city.summary.includes('履行全民所有土地')).length).toBe(0);
   });
 
+  it('同地级市内部的县际相对特色已计算', () => {
+    expect(cities.every((city) => city.localProfile && Number.isFinite(city.localProfile.uniqueness))).toBe(true);
+    expect(cities.filter((city) => (city.localProfile?.uniqueness ?? 0) > 0.05).length).toBeGreaterThan(500);
+  });
+
   it('气候和 OSM 数据进入画像，且资料质量不是全城同分', () => {
     expect(new Set(cities.map((city) => city.dataQuality?.score)).size).toBeGreaterThan(5);
     expect(new Set(cities.map((city) => city.features.museumScene)).size).toBeGreaterThan(50);
