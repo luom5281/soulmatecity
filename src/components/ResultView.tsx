@@ -165,7 +165,7 @@ export function ResultView({ cities, state, questions, ranked, insufficient, onR
                   <div className="alternative" key={entry.city.id}>
                     <span>{entry.city.name}</span>
                     <span>{locationLabel(entry.city)}</span>
-                    <strong>{entry.rank === 2 ? '第二候选' : '第三候选'}</strong>
+                    <strong>{entry.rank === 2 ? '次选' : '第三'}</strong>
                   </div>
                 ))}
               </div>

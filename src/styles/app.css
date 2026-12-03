@@ -1125,6 +1125,7 @@ button:disabled {
 
 .alternative strong {
   color: var(--ink-soft);
+  white-space: nowrap;
   font-family: var(--serif);
   font-size: 14px;
   font-weight: 500;
