@@ -101,7 +101,7 @@ export const geographyQuestions: Question[] = [
     {
       label: '开阔地面没有近山',
       description: '更愿意看到大范围天空和远处地平线，不被山体围住。',
-      signals: [signal('mountain', 0.15, 0.6), signal('openness', 0.78, 0.7)],
+      signals: [signal('mountain', 0.15, 0.6), signal('hillTown', 0.2, 0.6), signal('openness', 0.78, 0.7)],
     },
   ]),
   createQuestion('geography', 'river-commute', 'geography-river-commute', '如果住处附近有河，你希望它怎样进入日常？', [

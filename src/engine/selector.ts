@@ -49,7 +49,7 @@ interface ActiveSubset {
 }
 
 function activeSubset(state: MatchState, cities: City[], maxCities?: number): ActiveSubset {
-  const focusLimit = maxCities ?? (state.evidenceCount >= 32 ? 80 : state.evidenceCount >= 16 ? 240 : 480);
+  const focusLimit = maxCities ?? (state.evidenceCount >= 40 ? 40 : state.evidenceCount >= 24 ? 80 : state.evidenceCount >= 10 ? 240 : 480);
   if (cities.length <= focusLimit) return { cities, posterior: state.posterior };
   const indices: number[] = [];
   if (state.evidenceCount === 0) {
@@ -198,6 +198,7 @@ export function selectNextQuestion(
   };
   const candidatesByDiscrimination = questions
     .filter((question) => !asked.has(question.id))
+    .filter((question) => !question.requires?.length || question.requires.some((feature) => (state.preference.weight[feature] ?? 0) > 0 || state.evidenceFeatures.includes(feature)))
     .map((question) => ({
       question,
       vector: questionWeights(question),
@@ -233,9 +234,10 @@ export function selectNextQuestion(
     .sort((a, b) => b.score - a.score || a.question.id.localeCompare(b.question.id));
 
   if (candidates.length === 0) return null;
-  const shortlistSize = Math.min(20, Math.max(8, Math.ceil(questions.length * 0.045)));
+  const shortlistSize = state.evidenceCount >= 32 ? 8 : Math.min(20, Math.max(8, Math.ceil(questions.length * 0.045)));
   const shortlist = candidates.slice(0, Math.min(shortlistSize, candidates.length));
   const lowest = shortlist.at(-1)!.score;
-  const weights = shortlist.map((candidate) => ({ item: candidate.question, weight: Math.max(0.001, candidate.score - lowest + 0.001) ** 1.35 }));
+  const weightExponent = state.evidenceCount >= 32 ? 1.7 : 1.35;
+  const weights = shortlist.map((candidate) => ({ item: candidate.question, weight: Math.max(0.001, candidate.score - lowest + 0.001) ** weightExponent }));
   return chooseWeighted(weights, mulberry32(seed + askedIds.length * 7919));
 }

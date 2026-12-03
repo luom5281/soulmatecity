@@ -22,7 +22,7 @@ interface Session {
   insufficient: boolean;
 }
 
-const MAX_QUESTIONS = 100;
+const MAX_QUESTIONS = 60;
 
 export function App() {
   const [view, setView] = useState<View>('landing');
@@ -221,7 +221,7 @@ export function App() {
                 {loading ? '正在展开地图' : '开始找城市'}
                 <span aria-hidden="true">↗</span>
               </button>
-              <span className="landing-actions__note">不登录 · 不留痕 · 约 32–55 个有效线索</span>
+              <span className="landing-actions__note">不登录 · 不留痕 · 约 32–55 个有效线索 · 最多 60 题</span>
             </div>
             {loadError ? <p className="load-error" role="alert">{loadError}</p> : null}
           </div>

@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { questions } from '../src/data/questions';
 import { FEATURE_KEYS, type QuestionCategory } from '../src/types';
+import { excludedQuestionIds, questionRequirements } from '../src/data/questions/quality';
 
 const categories: QuestionCategory[] = [
   'climate','geography','urbanForm','architecture','history','culture','economy',
@@ -9,7 +10,7 @@ const categories: QuestionCategory[] = [
 
 describe('题库 v2', () => {
   it('题目总量和类别覆盖达标', () => {
-    expect(questions.length).toBeGreaterThanOrEqual(430);
+    expect(questions.length).toBeGreaterThanOrEqual(460);
     for (const category of categories) {
       expect(questions.filter((question) => question.category === category).length, category).toBeGreaterThanOrEqual(20);
     }
@@ -42,6 +43,14 @@ describe('题库 v2', () => {
       expect(Math.min(...targets), `${feature} 低值`).toBeLessThanOrEqual(0.3);
       expect(Math.max(...targets), `${feature} 高值`).toBeGreaterThanOrEqual(0.7);
       expect(targets.some((target) => target >= 0.35 && target <= 0.65), `${feature} 中值`).toBe(true);
+    }
+  });
+
+  it('玩家实测判为低质量的题已退出正式题库', () => {
+    for (const id of excludedQuestionIds) expect(questions.some((question) => question.id === id), id).toBe(false);
+    for (const [id, requires] of Object.entries(questionRequirements)) {
+      const question = questions.find((item) => item.id === id);
+      if (question) expect(question.requires, id).toEqual(requires);
     }
   });
 

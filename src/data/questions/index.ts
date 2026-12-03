@@ -12,9 +12,11 @@ import { symbolsQuestions } from './symbols';
 import { networksQuestions } from './networks';
 import { lifeStageQuestions } from './lifeStage';
 import { localDistinctionQuestions } from './localDistinction';
+import { highInformationQuestions } from './highInformation';
+import { applyQuestionQuality } from './quality';
 import type { Question } from '../../types';
 
-export const questions: Question[] = [
+const rawQuestions: Question[] = [
   ...climateQuestions,
   ...geographyQuestions,
   ...urbanFormQuestions,
@@ -29,4 +31,7 @@ export const questions: Question[] = [
   ...networksQuestions,
   ...lifeStageQuestions,
   ...localDistinctionQuestions,
+  ...highInformationQuestions,
 ];
+
+export const questions = applyQuestionQuality(rawQuestions);

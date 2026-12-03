@@ -212,6 +212,7 @@ export interface Question {
   facet: string;
   prompt: string;
   options: Answer[];
+  requires?: FeatureKey[];
 }
 
 export interface RankedCity {

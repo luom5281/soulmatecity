@@ -263,7 +263,10 @@ export function applyAnswers(state: MatchState, cities: City[], question: Questi
   let topIndex = 0;
   for (let index = 1; index < posterior.length; index += 1) if (posterior[index] > posterior[topIndex]) topIndex = index;
   const topQuality = cities[topIndex]?.dataQuality?.score ?? (cities[0]?.scope === 'cn-county' ? 0.55 : 0.8);
-  const confidence = matchConfidence(posterior, evidenceCount, evidenceFeatures, stability, topQuality);
+  const calibrated = matchConfidence(posterior, evidenceCount, evidenceFeatures, stability, topQuality);
+  // 证据不足时不要把单题造成的偶然领先显示成高把握；超过 20 题后允许置信度随覆盖度缓慢修正。
+  const grounded = calibrated * (0.18 + 0.82 * Math.min(1, evidenceCount / 36));
+  const confidence = evidenceCount >= 12 ? Math.max(grounded, state.confidence) : grounded;
   const history = [...state.history, {
     questionId: question.id,
     answerIds: answers.map((answer) => answer.id),

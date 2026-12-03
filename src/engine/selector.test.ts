@@ -93,6 +93,23 @@ describe('自适应选题', () => {
     expect(strongCount).toBeGreaterThan(weakCount);
   });
 
+  it('带环境前置条件的进阶题未获得前序线索时不会出现', () => {
+    const conditional: Question = { ...questions[0], id: 'needs-water', requires: ['water'] };
+    const initial = createInitialState(cities);
+    expect(selectNextQuestion(initial, cities, [conditional], [])).toBeNull();
+    const waterQuestion: Question = {
+      id: 'water-anchor', type: 'choice', category: 'geography', facet: '水系', prompt: '水边活动',
+      options: [
+        { id: 'yes', label: '喜欢水边', signals: [{ feature: 'water', target: 0.9, weight: 1 }] },
+        { id: 'no', label: '不亲近水', signals: [{ feature: 'water', target: 0.1, weight: 1 }] },
+        { id: 'mid', label: '都可以', signals: [{ feature: 'water', target: 0.5, weight: 0.3 }] },
+        { id: 'unsure', label: '我不太确定', signals: [] },
+      ],
+    };
+    const anchored = applyAnswer(initial, cities, waterQuestion, waterQuestion.options[0]);
+    expect(selectNextQuestion(anchored, cities, [conditional], ['water-anchor'])).not.toBeNull();
+  });
+
   it('后面的题会随当前后验变化', () => {
     const initial = createInitialState(cities);
     const first = questions[0];
