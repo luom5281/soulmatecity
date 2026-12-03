@@ -29,7 +29,7 @@ const cities: City[] = [
 
 const questions: Question[] = [
   {
-    id: 'strong-coast', type: 'choice', category: 'geography', prompt: '你想靠近海吗？',
+    id: 'strong-coast', type: 'choice', category: 'geography', facet: '海岸偏好', prompt: '你想靠近海吗？',
     options: [
       { id: 'yes', label: '想', signals: [{ feature: 'coastal', target: 0.9, weight: 1 }] },
       { id: 'no', label: '不想', signals: [{ feature: 'coastal', target: 0.1, weight: 1 }] },
@@ -38,7 +38,7 @@ const questions: Question[] = [
     ],
   },
   {
-    id: 'strong-mountain', type: 'choice', category: 'geography', prompt: '你想靠近山吗？',
+    id: 'strong-mountain', type: 'choice', category: 'geography', facet: '山地偏好', prompt: '你想靠近山吗？',
     options: [
       { id: 'yes', label: '想', signals: [{ feature: 'mountain', target: 0.9, weight: 1 }] },
       { id: 'no', label: '不想', signals: [{ feature: 'mountain', target: 0.1, weight: 1 }] },
@@ -47,7 +47,7 @@ const questions: Question[] = [
     ],
   },
   {
-    id: 'weak-middle', type: 'choice', category: 'pace', prompt: '中间选项？',
+    id: 'weak-middle', type: 'choice', category: 'urbanForm', facet: '中间强度', prompt: '中间选项？',
     options: [
       { id: 'a', label: '甲', signals: [{ feature: 'coastal', target: 0.5, weight: 0.01 }] },
       { id: 'b', label: '乙', signals: [{ feature: 'mountain', target: 0.5, weight: 0.01 }] },
@@ -56,7 +56,7 @@ const questions: Question[] = [
     ],
   },
   {
-    id: 'city-energy', type: 'choice', category: 'pace', prompt: '你想要热闹还是安静？',
+    id: 'city-energy', type: 'choice', category: 'urbanForm', facet: '城市能量', prompt: '你想要热闹还是安静？',
     options: [
       { id: 'busy', label: '热闹', signals: [{ feature: 'urbanIntensity', target: 0.9, weight: 0.8 }] },
       { id: 'quiet', label: '安静', signals: [{ feature: 'urbanIntensity', target: 0.1, weight: 0.8 }] },
@@ -85,11 +85,12 @@ describe('自适应选题', () => {
     expect(forward?.id).toBe(reverse?.id);
   });
 
-  it('优先选择当前区分度更高的题', () => {
+  it('区分度高的题总体优先，但保留多回合随机性', () => {
     const state = createInitialState(cities);
-    const next = selectNextQuestion(state, cities, questions, []);
-    expect(['strong-coast', 'strong-mountain', 'city-energy']).toContain(next?.id);
-    expect(next?.id).not.toBe('weak-middle');
+    const picks = Array.from({ length: 20 }, (_, seed) => selectNextQuestion(state, cities, questions, [], seed)?.id);
+    const strongCount = picks.filter((id) => ['strong-coast', 'strong-mountain', 'city-energy'].includes(id ?? '')).length;
+    const weakCount = picks.filter((id) => id === 'weak-middle').length;
+    expect(strongCount).toBeGreaterThan(weakCount);
   });
 
   it('后面的题会随当前后验变化', () => {

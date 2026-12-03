@@ -2,8 +2,10 @@ import { useEffect, useMemo, useState } from 'react';
 import type { Answer, City, MatchState, Question } from './types';
 import { CANDIDATE_COUNTS, loadCandidates } from './data/candidates';
 import { questions } from './data/questions';
-import { applyAnswer, canReveal, createInitialState, rankCities, undoLastAnswer } from './engine/matcher';
+import { applyAnswers, canReveal, createInitialState, rankCities, undoLastAnswer } from './engine/matcher';
 import { selectNextQuestion } from './engine/selector';
+import { toggleAnswerSelection } from './engine/selection';
+import { readRecentQuestionIds, rememberQuestionExposure } from './engine/exposure';
 import { AtlasBackdrop } from './components/AtlasBackdrop';
 import { ModePicker, type ChinaPrecision, type MapMode } from './components/ModePicker';
 import { QuizView } from './components/QuizView';
@@ -15,11 +17,12 @@ interface Session {
   cities: City[];
   state: MatchState;
   question: Question | null;
-  selectedAnswer: Answer | null;
+  selectedAnswers: Answer[];
+  seed: number;
   insufficient: boolean;
 }
 
-const MAX_QUESTIONS = 30;
+const MAX_QUESTIONS = 80;
 
 export function App() {
   const [view, setView] = useState<View>('landing');
@@ -47,6 +50,10 @@ export function App() {
     return () => { cancelled = true; };
   }, [activeScope]);
 
+  useEffect(() => {
+    if (session?.question) rememberQuestionExposure(session.question.id);
+  }, [session?.question?.id]);
+
   const start = async () => {
     if (loading) return;
     setLoading(true);
@@ -54,8 +61,11 @@ export function App() {
     try {
       const cities = await loadCandidates(activeScope);
       const state = createInitialState(cities);
-      const question = selectNextQuestion(state, cities, questions, []);
-      setSession({ cities, state, question, selectedAnswer: null, insufficient: false });
+      const seed = typeof crypto !== 'undefined' && crypto.getRandomValues
+        ? crypto.getRandomValues(new Uint32Array(1))[0]
+        : Date.now();
+      const question = selectNextQuestion(state, cities, questions, [], seed, readRecentQuestionIds());
+      setSession({ cities, state, question, selectedAnswers: [], seed, insufficient: false });
       setView('quiz');
       window.scrollTo({ top: 0, behavior: 'smooth' });
     } catch {
@@ -65,26 +75,31 @@ export function App() {
     }
   };
 
-  const selectAnswer = (answer: Answer) => {
-    setSession((current) => current ? { ...current, selectedAnswer: answer } : current);
+  const toggleAnswer = (answer: Answer) => {
+    setSession((current) => {
+      if (!current) return current;
+      return { ...current, selectedAnswers: toggleAnswerSelection(current.selectedAnswers, answer) };
+    });
   };
 
   const confirmAnswer = () => {
     setSession((current) => {
-      if (!current?.question || !current.selectedAnswer) return current;
+      if (!current?.question || current.selectedAnswers.length === 0) return current;
 
-      const nextState = applyAnswer(
-        current.state,
-        current.cities,
-        current.question,
-        current.selectedAnswer,
+      const nextState = applyAnswers(current.state, current.cities, current.question, current.selectedAnswers);
+      const reachedGoal = nextState.confidence >= 0.9 && canReveal(
+        nextState.posterior,
+        nextState.answeredIds.length,
+        nextState.evidenceCount,
+        nextState.evidenceFeatures,
       );
-      const reachedGoal = canReveal(nextState.posterior, nextState.answeredIds.length, nextState.evidenceCount);
       const nextQuestion = selectNextQuestion(
         nextState,
         current.cities,
         questions,
         nextState.answeredIds,
+        current.seed,
+        readRecentQuestionIds(),
       );
       const exhausted = !nextQuestion || nextState.answeredIds.length >= MAX_QUESTIONS;
 
@@ -95,7 +110,7 @@ export function App() {
           ...current,
           state: nextState,
           question: null,
-          selectedAnswer: null,
+          selectedAnswers: [],
           insufficient: !reachedGoal,
         };
       }
@@ -104,7 +119,7 @@ export function App() {
         ...current,
         state: nextState,
         question: nextQuestion,
-        selectedAnswer: null,
+        selectedAnswers: [],
       };
     });
   };
@@ -119,10 +134,16 @@ export function App() {
         ...current,
         state: restored,
         question: previousQuestion,
-        selectedAnswer: null,
+        selectedAnswers: [],
       };
     });
     setView('quiz');
+  };
+
+  const finishEarly = () => {
+    setSession((current) => current ? { ...current, question: null, selectedAnswers: [], insufficient: true } : current);
+    setView('result');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
   const restart = () => {
@@ -137,10 +158,11 @@ export function App() {
         cities={session.cities}
         question={session.question}
         state={session.state}
-        selectedAnswer={session.selectedAnswer}
-        onSelect={selectAnswer}
+        selectedAnswers={session.selectedAnswers}
+        onToggle={toggleAnswer}
         onConfirm={confirmAnswer}
         onBack={goBack}
+        onFinishEarly={finishEarly}
       />
     );
   }
@@ -199,7 +221,7 @@ export function App() {
                 {loading ? '正在展开地图' : '开始找城市'}
                 <span aria-hidden="true">↗</span>
               </button>
-              <span className="landing-actions__note">不登录 · 不留痕 · 约 12–24 个有效线索</span>
+              <span className="landing-actions__note">不登录 · 不留痕 · 约 32–55 个有效线索</span>
             </div>
             {loadError ? <p className="load-error" role="alert">{loadError}</p> : null}
           </div>

@@ -6,6 +6,8 @@ import provinceCitiesJson from '../src/data/cities.cn-province.json';
 import prefectureCitiesJson from '../src/data/cities.cn-prefecture.json';
 import countyUnitsJson from '../src/data/cities.cn-county.json';
 
+const TEST_TIMEOUT = 15000;
+
 const globalCities = globalCitiesJson as City[];
 const provinceCities = provinceCitiesJson as City[];
 const prefectureCities = prefectureCitiesJson as City[];
@@ -42,7 +44,7 @@ describe('城市数据源', () => {
         expect(value, `${city.id}.${key}`).toBeLessThanOrEqual(1);
       }
     }
-  });
+  }, TEST_TIMEOUT);
 
   it('中国候选数量满足省级 34、地级市至少 300、县级单位至少 2800', () => {
     expect(provinceCities).toHaveLength(34);

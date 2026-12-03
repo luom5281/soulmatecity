@@ -1,7 +1,7 @@
 # 城市数据来源与生成说明
 
 **更新时间：** 2026-12-03  
-**生成入口：** `pnpm data:build`
+**生成入口：** `pnpm data:build` 依次生成基础数据、应用中文名、构建中国候选、补全 69 维城市基因并接入人口普查特征
 
 输出文件：
 
@@ -10,9 +10,12 @@
 - `src/data/cities.cn-prefecture.json`
 - `src/data/cities.cn-county.json`
 - `scripts/wikidata-county.json`
+- `scripts/wikidata-global.json`
 - `scripts/global-name-zh.json`
+- `scripts/wiki-extracts-global.json`
+- `scripts/wiki-extracts-china.json`
 
-这些数据用于偏好匹配和城市介绍，不是官方统计排名。`features` 中的 24 个维度是产品画像；人口、面积、坐标、官网、图片等字段来自公开资料，能核验的写实，不能核验的不伪造。
+这些数据用于偏好匹配和城市介绍，不是官方统计排名。`features` 共 69 个维度：前 24 维是基础偏好画像，后 45 维补充空间肌理、建筑遗产、产业、日常生活、治理与网络位置。2026-12-03 又接入县区与地级市人口普查数据，用人口变化、年龄结构、家庭规模和城镇化率校正相关维度。缺失字段如实留空或记录缺失原因，不伪造摘要。
 
 ## 1. 当前快照
 
@@ -41,6 +44,13 @@
 - 14 个没有可靠中文标签的候选保留英文名。
 - 426 / 500 个全球城市有 Wikimedia Commons 图片，498 个有人口，397 个有面积，350 个有官网。
 - 城市介绍会同时展示中文名和原始 `nameEn`，便于搜索。
+
+维基缓存当前快照：
+
+- 3,845 / 3,845 个候选写入了标题、页面 URL 与语言。
+- 全球 450 / 500 个候选取得 Wikidata 中文或英文描述，作为摘要正文不可用时的真实资料回退。
+- 2026-12-03 抓取时，`zh.wikipedia.org` 与 `en.wikipedia.org` 的 Action API 在当前网络环境下连接失败；按“单批最多重试两次”后，3,845 条正文摘要均记为缺失，并保留具体失败原因。
+- 中国三级 3,345 个候选中，省、地两级没有 Wikidata QID，县级的 2,894 个 QID 已写入缓存；标题优先使用 Wikidata 站点链接，缺少 QID 时使用行政名称。
 
 ## 2. 原始数据与固定来源
 
@@ -77,14 +87,40 @@
 
 - 来源：Wikidata 中文标签。
 - 缓存文件：`scripts/global-name-zh.json`。
-- 固定文件：`scripts/apply-localized-names.mjs` 在每次数据构建时应用中文名，并合并 `scripts/wikidata-global.json` 中的人口、面积、图片、官网与 Wikidata 实体。
+- `scripts/apply-localized-names.mjs` 在每次数据构建时应用中文名，并合并 `scripts/wikidata-global.json` 中的人口、面积、图片、官网与 Wikidata 实体。
 - 全球结构化资料缓存：`scripts/wikidata-global.json`，刷新脚本：`node scripts/fetch-wikidata-global.mjs`。
 
-### 2.5 Open-Meteo（未纳入当前快照）
+### 2.5 维基百科摘要缓存
+
+抓取脚本：`node scripts/fetch-wiki-extracts.mjs`。
+
+- Wikidata 元数据：`action=wbgetentities&props=descriptions|sitelinks`，最多 50 个 QID 一批，串行请求并保留中西文描述、`zhwiki` / `enwiki` 标题。
+- 维基百科正文：`action=query&prop=extracts&exintro=1&explaintext=1&redirects=1`，最多 45 个标题一批。
+- 重试规则：同一批请求首次失败后最多重试两次；仍失败则写入缺失列表并继续后续批次。
+- 正文优先：全球与中国的 Wikidata QID 先解析精确标题；全球中文条目无摘要时转入英文条目；无 QID 的省、地节点使用行政名称。
+- 缓存字段：城市 ID、QID、标题、语言、摘要、页面 URL、摘要来源、Wikidata 描述、缺失原因。
+- 当前网络无法连接维基百科正文域名。脚本保留官方多流式页面转储回退能力，但默认关闭；因为 3,845 个目标页分散在大量压缩块中，直接下载可能达到数 GB。需要人工确认时可用环境变量 `WIKI_DUMP_FALLBACK=1` 启用。
+
+### 2.6 Open-Meteo（未纳入当前快照）
 
 尝试使用 <https://archive-api.open-meteo.com/v1/archive> 批量补全气候。免费接口在连续多坐标请求时触发分钟级限流，先返回 429，再返回 502。按失败重试约束停止，未把只覆盖 25 个城市的不完整结果混入正式数据。
 
 当前气候维度仍由纬度、经度、海拔、沿海/内陆和区域规则派生。若未来补全，应分批、限速请求，并把聚合结果固化为单独缓存文件后再纳入构建。
+
+
+
+### 2.6 中国人口普查数据
+
+- 仓库：<https://github.com/leiii/census>
+- 许可：MIT。
+- 使用文件：
+  - `data/census/census_county_2010-2020_v1.csv`
+  - `data/census/census_city_2010-2020_v1.csv`
+- 原始数据来自第六、第七次全国人口普查统计公报与地方统计机构，作者进行了行政区划调整与交叉核验。
+- 本项目使用字段：2020/2010 人口、城镇人口、家庭户规模、性别比、0–14/15–59/60+/65+ 年龄结构。
+- 当前匹配：337/337 个地级候选、2,556/2,974 个县级单位。
+- 生成缓存：`scripts/census-features.json`。
+- 应用脚本：`scripts/apply-census-features.mjs`。
 
 ## 3. 候选选取规则
 
@@ -100,12 +136,11 @@
 
 - 31 个大陆省级节点来自 modood 数据。
 - 补入台湾省、香港特别行政区、澳门特别行政区。
-- 每个省级候选绑定代表城市坐标，用于气候与区域画像。
-- 省级画像是产品聚合画像，不是省级统计均值。
+- 每个省级节点使用省会或代表性城市坐标，并根据公开区域特征建立基础画像。
 
 ### 3.3 中国地级 337 个
 
-- 保留名称以“市”“地区”“自治州”“盟”结尾的地级节点。
+- 333 个有效地级节点来自 modood `cities.json`。
 - 排除“市辖区”“省直辖县级行政区划”“自治区直辖县级行政区划”等占位节点。
 - 北京、天津、上海、重庆四个直辖市补建为地级候选。
 
@@ -117,25 +152,40 @@
 - 优先使用 Wikidata 坐标、人口、面积和所属上级；没有 Wikidata 记录时，以父级坐标为锚点，用确定性小偏移生成位置。
 - 县级画像以父级地级画像为基础，与自身坐标、人口密度、面积、名称地理线索和公开标签混合，不直接复制父级模板。
 
-## 4. 24 维画像生成方法
+## 4. 69 维画像生成方法
 
 所有 `features` 写入 `0..1`，保留三位小数。
 
-1. **公开字段基础值**：纬度、经度、海拔、GeoNames 人口、Wikidata 人口/面积/密度、首都身份、行政层级、所属省份。
-2. **地理启发式**：沿海省份、山地省份、自治区域、江河湖海关键词、岛屿、寒冷或干燥区域。
-3. **人工标签**：高辨识度城市使用历史、饮食、海岸、山地、创意、公共交通、成本、家庭友好等主题标签。
-4. **确定性扰动**：使用城市 ID 的 SHA-256 哈希产生固定小扰动，保证派生城市画像不会完全相同，同输入重跑结果一致。
+### 4.1 旧 24 维
 
-维度映射：
+前 24 维继续沿用原生成逻辑：
 
-- `warmth`、`seasonality`、`sunshine`、`humidity`：纬度、南北位置、沿海/内陆、干燥区域。
-- `coastal`、`water`、`mountain`、`natureAccess`：沿海省份、地理关键词、地形主题；避免把“青海”等名称误判成海岸。
-- `urbanIntensity`、`transit`、`walkability`、`nightlife`、`opportunity`：人口、人口密度、行政层级、人工大都市标签。
-- `heritage`、`creativity`、`food`、`diversity`、`openness`：主题标签、自治区域、省会/首都身份。
-- `affordability`、`slowPace`、`quietness`、`familyFriendly`：人口规模、行政层级、自然可达、安全与成本标签的合成。
-- `safety`：基础秩序假设加城市规模和层级校正，不对应官方治安统计。
+1. GeoNames、Wikidata 的坐标、人口、面积、海拔、行政层级和首都身份。
+2. 沿海、山地、水系、气候区域等地理规则。
+3. 既有生活方式人工标签。
+4. 基于城市 ID 的确定性小扰动，保证同输入重跑结果一致。
 
-## 5. 字段来源
+69 维补全脚本不会重算前 24 维，而是原值保留。
+
+### 4.2 新增 45 维
+
+新增维度统一由四类证据合成：
+
+1. **真实文本关键词**：优先使用维基摘要，其次使用 Wikidata 描述、城市中英文名和行政名称。词典包含 45 个维度、538 个中英文关键词。
+2. **结构化先验**：人口规模、人口密度、面积、海拔、行政层级、沿海/水系/山地等旧维度共同形成可解释基础值。
+3. **人工语义规则**：例如“港口/码头/航运/贸易”提高 `portEconomy` 与 `transportHub`；“大学/高校/学院”提高 `universityCity`；“博物馆/剧院/音乐厅”提高 `museumScene` 与 `performingArts`；“古城/遗址/文物”提高 `heritage` 与 `preservationPolicy`。
+4. **缺失回退**：没有关键词命中且没有可用结构化信号时，县级优先使用父级地级画像，地级优先使用所属省级画像，其他情况使用同 scope 或同国家中位数。
+
+新增 45 维不使用随机数，也不使用城市 ID 哈希扰动。相同输入重复运行会得到相同结果。
+
+## 5. 身份标签、叙事与摘要
+
+- `identityTags` 固定 7 组：地理空间、历史、文化、经济、社会、治理、符号网络。每组选择组内得分最高的两个维度，并写成“组名：维度标签”的格式。
+- `narrative` 为 2–4 句：优先引用真实维基摘要，其次引用 Wikidata 描述；随后补充人口、面积、海拔或坐标等结构化字段，最后说明得分最高的新增维度。
+- `summary` 在存在维基摘要时直接使用摘要；只有 Wikidata 描述时使用描述与结构化字段；两者都缺失时保留既有结构化摘要并附加新增维度说明。
+- `sources` 保留原有 GeoNames、modood、Wikidata、官网等链接，并追加维基页面 URL。
+
+## 6. 字段来源
 
 | 字段 | 来源或生成方式 |
 |---|---|
@@ -151,15 +201,21 @@
 | `website` | Wikidata `P856` 官网 |
 | `wikidataId` | Wikidata 实体 ID |
 | `profileLevel` | 有人工标签或省级规则为 `curated`，其余为 `derived` |
-| `summary` / `highlights` | 名称、父级、公开字段、画像高值维度和画像层级生成 |
-| `features` | 基础值、地理规则、人工标签与确定性扰动合成 |
-| `sources` | GeoNames、modood、Wikidata、官网等可核验链接 |
+| `summary` | 维基摘要、Wikidata 描述或结构化摘要 |
+| `highlights` | 新增 45 维中得分最高的维度 |
+| `identityTags` | 七组身份维度的最高分标签 |
+| `narrative` | 摘要/描述、结构化字段与高值维度合成 |
+| `features` | 旧 24 维保留，新增 45 维由关键词、结构化先验与回退规则生成 |
+| `sources` | GeoNames、modood、Wikidata、维基页面、官网等可核验链接 |
 
-## 6. 可重复生成与校验
+## 7. 可重复生成与校验
 
 ```powershell
 pnpm data:build
-pnpm exec vitest run tests/data.sources.test.ts
+node scripts/fetch-wiki-extracts.mjs
+node scripts/build-identity-features.mjs
+pnpm exec vitest run tests/identity-data.test.ts
+pnpm typecheck
 ```
 
 构建顺序：
@@ -167,24 +223,61 @@ pnpm exec vitest run tests/data.sources.test.ts
 1. `node scripts/build-data.mjs`
 2. `node scripts/apply-localized-names.mjs`
 3. `node scripts/build-china-data.mjs`
+4. `node scripts/fetch-wiki-extracts.mjs`
+5. `node scripts/build-identity-features.mjs`
 
-`wikidata-county.json` 和 `global-name-zh.json` 是固定快照。需要更新时再运行对应抓取脚本，并重新跑完整数据测试。
+`wikidata-county.json`、`wikidata-global.json`、`global-name-zh.json` 与两份 `wiki-extracts-*.json` 是固定快照。需要更新时先运行对应抓取脚本，再运行 `build-identity-features.mjs`，最后执行身份数据测试和 typecheck。
 
-当前生成文件 SHA-256：
+当前生成文件 SHA-256 以构建结束后实际文件为准；修改数据后需要重新核对。
 
-- `cities.global.json`：`2196AF8E4D3A78D2FB898FB0F38675EA9AC0668BBD13FFA5CE9FB9700EE919C3`
-- `cities.cn-province.json`：`BF99008657B2995658BC809590CC25961EC7672E4F5AE0EF2163A381327BFA9E`
-- `cities.cn-prefecture.json`：`D14AB762B782B81276D331DFE574AB00706F61996FC602FF7997B658DB9900DE`
-- `cities.cn-county.json`：`00F8B71BD4BFD81075FE60B0660119ADE0B2FB4B85D81FD3ABF33EC9DDB3C8E9`
+## 8. 已知局限
 
-## 7. 已知局限
-
-- 24 维特征是匹配用画像，不是官方统计，也不能解释为城市优劣排名。
+- 69 维特征是匹配用画像，不是官方统计，也不能解释为城市优劣排名。
+- 维基正文域名在当前网络环境不可达，因此当前快照的正文摘要覆盖为 0；全球 450 条 Wikidata 描述可作为真实资料回退。
+- 中国省、地两级没有 Wikidata QID，标题按行政名称匹配；同名县级单位优先依赖 QID 精确标题。
+- 关键词规则对中文多义、简称和同名地名仍是启发式，不等同于人工逐城校订。
 - 人口字段可能来自不同年份；Wikidata 同一实体存在多个人口值时当前选择最大值，仅用于相对规模参考。
 - 县级单位数量大、同名多，部分小单位没有 Wikidata 记录、官方人口或图片，这些字段会如实留空。
 - 全球 14 个城市没有可靠中文标签，保留英文名。
 - Open-Meteo 气候补全因接口限流未纳入当前快照。
 - 海岸、山地、水系等规则仍是启发式，不等同于精确 GIS 距离计算。
+- 中文/英文维基百科正文接口在当前网络环境下连接失败，已保留真实 Wikidata 描述和结构化字段；没有伪造中国城市维基摘要。
+- 城市基因的 69 维用于匹配，不代表官方统计口径；县级派生画像仍应结合结果页来源链接判断。
 - 省、地、县三组独立维护，同一地名可能以不同 scope 和画像出现，这是产品粒度设计。
 
+## 9. 2026-12-03 逐县资料补全
 
+### 9.1 县级政府官网县情
+
+脚本 `scripts/fetch-official-county-pages.py` 按 `src/data/cities.cn-county.json` 的官网字段逐一访问 2,974 个县级单位，优先跟随“县情概况、走进某地、自然地理、历史、文化旅游、产业、生态治理”等栏目，最多抓取每个候选 4 个页面。
+
+当前快照：
+
+- 有官网入口：2,788 / 2,974。
+- 官网可访问：2,290 / 2,974。
+- 提取到可用县情正文：1,964 / 2,974。经过“县情相关性 + 反面新闻词 + 类别覆盖”质量过滤后，1,191 个候选进入正式画像；其余不拿新闻或部门职责文本冒充县情。
+- 命中自然地理：940；历史：1,198；文化：1,363；经济：1,612；旅游：1,173。
+- 未访问成功、无正文或官网缺失的候选保留失败原因和空字段，不使用模型生成文字补写。
+- 输出文件：`scripts/official-county-facts.json`；逐页调试快照：`work/data/official-county-pages.json`。
+- Python 依赖记录在 `requirements-data.txt`；官网抓取可重复执行，但会受各站反爬、证书和页面改版影响。
+
+### 9.2 行政边界
+
+GeoBoundaries CHN ADM3（2017 快照）提供 2,864 个县级边界。通过候选中心点落在哪个边界内匹配；不在边界内的候选使用最近边界并记录距离。当前匹配：
+
+- 2,974 / 2,974 个候选都有边界或最近边界。
+- 2,965 个中心点直接落在边界内。
+- 9 个使用最近边界，最大距离约 15.26 公里。
+- 输出：`scripts/county-boundaries.json`。
+
+### 9.3 气候基线
+
+WorldClim 2.1 10 角分栅格提供年温、温度季节性、最热/最冷月温、年降水、干湿季降水、太阳辐射、水汽压、风速和海拔。当前 2,973 / 2,974 个县级单位有记录；唯一缺失的威海临港经济技术开发区仍需父级回退，页面会标记资料层。
+
+### 9.4 OpenStreetMap 城市生活设施
+
+脚本 `scripts/build-county-osm-features.py` 对中国 OSM 提取包按县级边界做空间归属，统计学校、博物馆、市场、咖啡/茶馆、餐馆、夜生活、酒店、景点、公园、体育设施、宗教场所、工业用地、矿区、港口、铁路/公交站、机场、步行/骑行道路、水系、林地、山峰等可核验地物。只保存类别计数和长度，不复制原始 OSM 数据。
+
+### 9.5 使用边界
+
+这些资料层只用于相对匹配：官网栏目覆盖不完整、OSM 标注密度受地区影响、WorldClim 是 1970–2000 气候平均场、GeoBoundaries 与 2025 年行政区划存在少量变更。结果页显示资料构成，不把覆盖度说成官方统计质量，也不把匹配分数说成城市优劣排名。

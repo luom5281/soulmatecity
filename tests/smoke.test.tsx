@@ -30,6 +30,6 @@ describe('应用骨架', () => {
     render(<App />);
     await user.click(screen.getByRole('button', { name: /开始找城市/ }));
     expect(await screen.findByText(/第 1 个线索/)).toBeInTheDocument();
-    expect(screen.getByRole('radio', { name: /我不太确定/ })).toBeInTheDocument();
+    expect(screen.getByRole('checkbox', { name: /我不太确定/ })).toBeInTheDocument();
   });
 });

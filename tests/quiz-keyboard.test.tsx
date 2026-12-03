@@ -12,7 +12,7 @@ const city: City = {
   features, sources: ['https://example.com'],
 };
 const question: Question = {
-  id: 'q', type: 'choice', category: 'geography', prompt: '测试问题',
+  id: 'q', type: 'choice', category: 'geography', facet: '测试维度', prompt: '测试问题',
   options: [
     { id: 'a', label: '甲', signals: [{ feature: 'water', target: 0.8, weight: 1 }] },
     { id: 'b', label: '乙', signals: [{ feature: 'mountain', target: 0.8, weight: 1 }] },
@@ -31,13 +31,14 @@ describe('问答键盘操作', () => {
         cities={[city]}
         question={question}
         state={createInitialState([city])}
-        selectedAnswer={question.options[0]}
-        onSelect={onSelect}
+        selectedAnswers={[question.options[0]]}
+        onToggle={onSelect}
         onConfirm={onConfirm}
         onBack={vi.fn()}
+        onFinishEarly={vi.fn()}
       />,
     );
-    screen.getByRole('radio', { name: /乙/ }).focus();
+    screen.getByRole('checkbox', { name: /乙/ }).focus();
     await user.keyboard('{Enter}');
     expect(onConfirm).not.toHaveBeenCalled();
   });

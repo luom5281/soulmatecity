@@ -25,11 +25,21 @@ export function ResultView({ cities, state, questions, ranked, insufficient, onR
   const facts = [
     winner.city.population ? `公开资料人口约 ${winner.city.population.toLocaleString('zh-CN')}` : '',
     winner.city.area ? `面积约 ${winner.city.area.toLocaleString('zh-CN')} 平方公里` : '',
-    winner.city.elevation ? `海拔约 ${winner.city.elevation.toLocaleString('zh-CN')} 米` : '',
+    winner.city.climate ? `近三十年年均温约 ${winner.city.climate.meanTemp.toFixed(1)}°C` : winner.city.elevation ? `海拔约 ${winner.city.elevation.toLocaleString('zh-CN')} 米` : '',
+    winner.city.climate ? `年降水约 ${winner.city.climate.annualPrecip.toLocaleString('zh-CN')} 毫米` : '',
+    winner.city.census?.growthRate !== undefined ? `2010–2020 人口变化 ${(winner.city.census.growthRate * 100).toFixed(1)}%` : '',
   ].filter(Boolean);
+  const evidenceLayers = [
+    winner.city.boundary ? '行政边界' : '',
+    winner.city.climate ? '气候基线' : '',
+    winner.city.census ? '人口普查' : '',
+    winner.city.dataQuality?.officialProfile ? '官方县情' : '',
+    winner.city.osmEvidence?.objectCount ? `${winner.city.osmEvidence.objectCount.toLocaleString('zh-CN')} 个 OSM 地物` : '',
+  ].filter(Boolean);
+  const officialSource = winner.city.sources.find((source) => /gov\.cn/i.test(source) && source !== winner.city.website);
   const dimensions = getDimensionScores(winner.city);
   const canShare = typeof navigator !== 'undefined' && typeof navigator.share === 'function';
-  const confidence = Math.round(winner.probability * 100);
+  const confidence = Math.round(state.confidence * 100);
   const searchUrl = `https://www.bing.com/search?q=${encodeURIComponent(`${winner.city.name} ${locationLabel(winner.city)} 城市 介绍 生活`)}`;
   const direction = winner.city.features.coastal >= 0.55
     ? '沿着水岸走，直到城市的边界变成风。'
@@ -76,16 +86,16 @@ export function ResultView({ cities, state, questions, ranked, insufficient, onR
           <p className="result-location">{locationLabel(winner.city)}</p>
 
           <div className={insufficient ? 'result-score result-score--low' : 'result-score'}>
-            <span className="result-score__label">匹配把握</span>
+            <span className="result-score__label">校准命中把握</span>
             <strong>{confidence}%</strong>
             <span className="result-score__rule" />
             <span className="result-score__note">
-              {insufficient ? '线索还不够，保留一点悬念' : '已达到本次匹配的揭晓门槛'}
+              {insufficient ? '线索还不够，保留一点悬念' : `基于 ${state.evidenceCount} 个有效线索 · 留出校准`}
             </span>
           </div>
 
           {insufficient ? (
-            <p className="result-warning">你跳过了较多题目，或给出的偏好彼此接近。现在显示的是最接近的一座，不足以称为“命中注定”。</p>
+            <p className="result-warning">你跳过了较多题目，或给出的偏好仍不足以把某一城从候选中稳定分开。现在显示的是当前最接近的一座，不足以称为“命中注定”。</p>
           ) : null}
 
           <p className="result-summary">{winner.city.summary}</p>
@@ -96,8 +106,15 @@ export function ResultView({ cities, state, questions, ranked, insufficient, onR
               {introduction.slice(1).map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
             </div>
             {facts.length ? <p className="city-facts">{facts.join(' · ')}</p> : null}
+            {evidenceLayers.length ? (
+              <p className="city-evidence">
+                资料层：{evidenceLayers.join(' · ')}。所有数值用于相对匹配，不是城市官方排名。
+              </p>
+            ) : null}
+            {winner.city.identityTags?.length ? <div className="identity-tags">{winner.city.identityTags.map((tag) => <span key={tag}>{tag}</span>)}</div> : null}
             <div className="city-reference-links">
               {winner.city.website ? <a href={winner.city.website} target="_blank" rel="noreferrer">城市官网</a> : null}
+              {officialSource ? <a href={officialSource} target="_blank" rel="noreferrer">官方县情</a> : null}
               {winner.city.wikidataId ? <a href={`https://www.wikidata.org/wiki/${winner.city.wikidataId}`} target="_blank" rel="noreferrer">Wikidata 资料</a> : null}
             </div>
           </section>
@@ -148,7 +165,7 @@ export function ResultView({ cities, state, questions, ranked, insufficient, onR
                   <div className="alternative" key={entry.city.id}>
                     <span>{entry.city.name}</span>
                     <span>{locationLabel(entry.city)}</span>
-                    <strong>{Math.round(entry.probability * 100)}%</strong>
+                    <strong>{entry.rank === 2 ? '第二候选' : '第三候选'}</strong>
                   </div>
                 ))}
               </div>

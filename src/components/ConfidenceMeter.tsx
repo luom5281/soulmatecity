@@ -1,9 +1,10 @@
 interface ConfidenceMeterProps {
   confidence: number;
   answeredCount: number;
+  featureGroups?: number;
 }
 
-export function ConfidenceMeter({ confidence, answeredCount }: ConfidenceMeterProps) {
+export function ConfidenceMeter({ confidence, answeredCount, featureGroups = 0 }: ConfidenceMeterProps) {
   const percentage = Math.min(100, Math.max(0, confidence * 100));
   const marker = Math.max(0.5, percentage);
 
@@ -37,7 +38,7 @@ export function ConfidenceMeter({ confidence, answeredCount }: ConfidenceMeterPr
       </div>
 
       <p className="confidence__note">
-        已收集 {answeredCount} 个有效线索。达到 90% 后揭晓。
+        已收集 {answeredCount} 个有效线索，覆盖 {featureGroups} 类城市维度。校准概率达到 90% 后揭晓单城。
       </p>
     </section>
   );

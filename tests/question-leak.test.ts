@@ -6,8 +6,7 @@ import prefectureCities from '../src/data/cities.cn-prefecture.json';
 import countyUnits from '../src/data/cities.cn-county.json';
 
 const allowedNaturalWords = new Set([
-  '友好', '合作', '和平', '小店', '市中', '延长', '新安',
-  '新建', '日照', '望城', '清城', '资源', '边和', '高密',
+  '小店', '资源',
 ]);
 const cities = [...globalCities, ...provinceCities, ...prefectureCities, ...countyUnits];
 const banned = new Set<string>();

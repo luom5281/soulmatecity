@@ -1,0 +1,7 @@
+beautifulsoup4>=4.15
+lxml>=6.2
+numpy>=2.0
+Pillow>=11.0
+requests>=2.32
+shapely>=2.1
+osmium>=4.0

@@ -1,16 +1,20 @@
 import { expect, test } from '@playwright/test';
 
 async function answerUntilResult(page: import('@playwright/test').Page) {
-  for (let index = 0; index < 30; index += 1) {
+  for (let index = 0; index < 36; index += 1) {
     if (await page.getByTestId('result-city').count()) return;
-    const radios = page.getByRole('radio');
-    if (await radios.count()) {
-      await radios.first().click();
-      await page.getByRole('button', { name: '确认这一项' }).click();
-      await page.waitForTimeout(160);
+    const checkboxes = page.getByRole('checkbox');
+    if (await checkboxes.count()) {
+      await checkboxes.nth(0).click();
+      if (await checkboxes.count() > 1) await checkboxes.nth(1).click();
+      await page.getByRole('button', { name: /确认所选/ }).click();
+      await page.waitForTimeout(180);
     } else {
       await page.waitForTimeout(300);
     }
+  }
+  if (!(await page.getByTestId('result-city').count())) {
+    await page.getByRole('button', { name: '先看当前结果' }).click();
   }
 }
 

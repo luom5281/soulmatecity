@@ -9,8 +9,12 @@
     "preview": "vite preview",
     "test": "vitest",
     "typecheck": "tsc -b --pretty false",
-    "data:build": "node scripts/build-data.mjs && node scripts/apply-localized-names.mjs && node scripts/build-china-data.mjs",
-    "test:e2e": "playwright test"
+    "data:build": "node scripts/build-data.mjs && node scripts/apply-localized-names.mjs && node scripts/build-china-data.mjs && node scripts/build-identity-features.mjs && node scripts/apply-census-features.mjs && node scripts/apply-county-climate.mjs && node scripts/apply-county-osm-features.mjs && node scripts/apply-county-evidence.mjs",
+    "test:e2e": "playwright test",
+    "data:official": "python scripts/fetch-official-county-pages.py",
+    "data:boundaries": "python scripts/build-county-boundaries.py",
+    "data:climate": "python scripts/build-county-climate.py",
+    "data:osm": "python scripts/build-county-osm-features.py"
   },
   "dependencies": {
     "react": "^19.3.1",

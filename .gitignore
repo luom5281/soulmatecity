@@ -12,3 +12,8 @@ test-results/
 scripts/fetch-climate.mjs
 scripts/enrich-climate.mjs
 scripts/climate-normals.json
+
+__pycache__/
+*.pyc
+scripts/fetch-county-climate.mjs
+scripts/fetch-county-climate.py
