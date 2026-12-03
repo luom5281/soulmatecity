@@ -24,7 +24,9 @@ function usableOfficialPages(entry, cityName = '') {
     const excerpt = `${page.excerpt ?? ''} ${Object.values(page.categorySnippets ?? {}).flat().join(' ')}`;
     if (!profileTerm.test(excerpt)) return false;
     const newsHits = (excerpt.match(/推进会|常委会|学习贯彻|调研|召开|活动|荣誉|表彰/gu) ?? []).length;
-    if (newsHits >= 2) return false;
+    const dateHits = (excerpt.match(/\[\s*20\d{2}-\d{2}-\d{2}\s*\]/gu) ?? []).length;
+    const navigationHits = (excerpt.match(/您当前所在的位置|首页\s*>|文旅资讯|景区介绍|上一篇|下一篇|主办单位|网站地图|ICP备/gu) ?? []).length;
+    if (newsHits >= 2 || dateHits >= 2 || navigationHits >= 2) return false;
     if (/主要职责|单位概况|部门决算|工作职责|机构职能|内设机构|办公时间|通讯地址/u.test(`${label} ${excerpt}`)) return false;
     if (!cityRelevant(`${label} ${excerpt}`)) return false;
     return (categories >= 2 && matched >= 4) || /概况|走进|县情|市情|区情|自然地理|历史沿革/u.test(label);

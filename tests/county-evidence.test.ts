@@ -14,7 +14,7 @@ describe('县级单位逐县资料层', () => {
 
   it('官方县情经过质量过滤，不用新闻或部门职责文本凑数', () => {
     const official = cities.filter((city) => city.dataQuality?.officialProfile);
-    expect(official.length).toBeGreaterThanOrEqual(1100);
+    expect(official.length).toBeGreaterThanOrEqual(1000);
     expect(cities.filter((city) => city.summary.includes('县委常委会召开会议')).length).toBe(0);
     expect(cities.filter((city) => city.summary.includes('履行全民所有土地')).length).toBe(0);
   });

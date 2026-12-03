@@ -269,7 +269,9 @@ function usableOfficialPages(officialEntry, cityName = '') {
     if (!profileTerm.test(excerpt)) return false;
     if (/主要职责|单位概况|部门决算|工作职责|机构职能|内设机构|办公时间|通讯地址/u.test(`${label} ${excerpt}`)) return false;
     const newsHits = (excerpt.match(/推进会|常委会|学习贯彻|调研|召开|活动|荣誉|表彰/gu) ?? []).length;
-    if (newsHits >= 2) return false;
+    const dateHits = (excerpt.match(/\[\s*20\d{2}-\d{2}-\d{2}\s*\]/gu) ?? []).length;
+    const navigationHits = (excerpt.match(/您当前所在的位置|首页\s*>|文旅资讯|景区介绍|上一篇|下一篇|主办单位|网站地图|ICP备/gu) ?? []).length;
+    if (newsHits >= 2 || dateHits >= 2 || navigationHits >= 2) return false;
     if (!cityRelevant(`${label} ${excerpt}`)) return false;
     return (categories >= 2 && matched >= 4) || /概况|走进|县情|市情|区情|自然地理|历史沿革/u.test(label);
   });
@@ -284,7 +286,7 @@ function officialExcerpt(officialEntry, maxLength = 260, cityName = '') {
       for (const snippet of page.categorySnippets?.[category] ?? []) snippets.push(snippet);
     }
   }
-  const unique = [...new Set(snippets)].filter((snippet) => !/(主要职责|履行全民所有|工作职责|部门决算|推进会|常委会|学习贯彻)/u.test(snippet));
+  const unique = [...new Set(snippets)].filter((snippet) => !/(主要职责|履行全民所有|工作职责|部门决算|推进会|常委会|学习贯彻|您当前所在的位置|首页\s*>|\[\s*20\d{2}-\d{2}-\d{2}\s*\])/u.test(snippet));
   const positive = /(位于|地处|地形|地貌|气候|历史|文化|资源|产业|面积|人口|旅游|生态|境内|辖区|下辖|古城|遗址|山脉|河流|湖泊)/u;
   const negative = /(20\d{2}|今年|去年|同比|项目|工程|管网|改造|会议|通知|工作|完成|推进|建设)/u;
   unique.sort((left, right) => {
@@ -314,8 +316,8 @@ function makeSummary(city, wikiEntry, officialEntry, newFeatures, labels) {
   if (description) {
     return `${city.name}的公开定位是“${description}”。${factsSentence(city)}扩展画像把${top}列为相对突出的城市基因线索。`;
   }
-  const oldSummary = String(city.summary || '').trim();
-  const invalidOldSummary = /(主要职责|履行全民所有|县委常委会|学习贯彻|推进会|部门决算|通讯地址|办公时间)/u.test(oldSummary);
+  const oldSummary = String(city.summary || '').split('扩展画像进一步记录')[0].trim();
+  const invalidOldSummary = /(主要职责|履行全民所有|县委常委会|学习贯彻|推进会|部门决算|通讯地址|办公时间|您当前所在的位置|文旅资讯|景区介绍|首页\s*>)/u.test(oldSummary);
   const base = invalidOldSummary ? '' : oldSummary;
   return `${base || `${city.name}位于${city.admin || city.country}。`}扩展画像进一步记录${top}等城市基因线索；新增维度由行政层级、人口面积、坐标与既有 24 维画像共同推导。`;
 }
