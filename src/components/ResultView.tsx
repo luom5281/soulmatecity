@@ -159,13 +159,13 @@ export function ResultView({ cities, state, questions, ranked, insufficient, onR
 
           {alternatives.length ? (
             <div className="result-section alternatives">
-              <div className="section-heading"><span>擦肩而过的两座城</span><span className="section-heading__rule" /></div>
+              <div className="section-heading"><span>建议一起看的候选池</span><span className="section-heading__rule" /></div>
               <div className="alternative-list">
                 {alternatives.map((entry) => (
                   <div className="alternative" key={entry.city.id}>
                     <span>{entry.city.name}</span>
                     <span>{locationLabel(entry.city)}</span>
-                    <strong>{entry.rank === 2 ? '次选' : '第三'}</strong>
+                    <strong>{entry.rank === 2 ? '次选' : `第${['', '', '三', '四', '五'][entry.rank] ?? entry.rank}候选`}</strong>
                   </div>
                 ))}
               </div>

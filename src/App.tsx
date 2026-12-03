@@ -36,7 +36,7 @@ export function App() {
   const activeScope = mode === 'china' ? precision : 'global';
   const landingCities = previewCities;
   const ranked = useMemo(
-    () => session ? rankCities(session.state.posterior, session.cities, 3) : [],
+    () => session ? rankCities(session.state.posterior, session.cities, 5) : [],
     [session],
   );
 
