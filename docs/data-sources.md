@@ -90,6 +90,7 @@
 - 缓存文件：`scripts/global-name-zh.json`。
 - `scripts/apply-localized-names.mjs` 在每次数据构建时应用中文名，并合并 `scripts/wikidata-global.json` 中的人口、面积、图片、官网与 Wikidata 实体。
 - 全球结构化资料缓存：`scripts/wikidata-global.json`，刷新脚本：`node scripts/fetch-wikidata-global.mjs`。
+- 中文名人工覆盖：`scripts/global-name-overrides.json`，应用脚本：`node scripts/apply-global-name-overrides.mjs`。用于修复“成”“京”“乔治”等截断译名和缺失中文名。
 
 ### 2.5 维基百科摘要缓存
 

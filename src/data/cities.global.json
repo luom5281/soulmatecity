@@ -145,7 +145,7 @@
   },
   {
     "id": "global-1815286",
-    "name": "成",
+    "name": "成都",
     "nameEn": "Chengdu",
     "country": "中国",
     "countryCode": "CN",
@@ -1148,7 +1148,7 @@
   },
   {
     "id": "global-1566083",
-    "name": "胡志明",
+    "name": "胡志明市",
     "nameEn": "Ho Chi Minh City",
     "country": "越南",
     "countryCode": "VN",
@@ -11607,7 +11607,7 @@
   },
   {
     "id": "global-1871859",
-    "name": "平壌",
+    "name": "平壤",
     "nameEn": "Pyongyang",
     "country": "朝鲜",
     "countryCode": "KP",
@@ -15315,7 +15315,7 @@
   },
   {
     "id": "global-1200109",
-    "name": "Gazipur",
+    "name": "加济布尔",
     "nameEn": "Gazipur",
     "country": "孟加拉国",
     "countryCode": "BD",
@@ -23736,7 +23736,7 @@
   },
   {
     "id": "global-2422488",
-    "name": "Camayenne",
+    "name": "卡马耶讷",
     "nameEn": "Camayenne",
     "country": "几内亚",
     "countryCode": "GN",
@@ -25019,7 +25019,7 @@
   },
   {
     "id": "global-3904906",
-    "name": "Santa Cruz de la Sierra",
+    "name": "圣克鲁斯",
     "nameEn": "Santa Cruz de la Sierra",
     "country": "玻利维亚",
     "countryCode": "BO",
@@ -33307,7 +33307,7 @@
   },
   {
     "id": "global-1622786",
-    "name": "Makassar",
+    "name": "望加锡",
     "nameEn": "Makassar",
     "country": "印度尼西亚",
     "countryCode": "ID",
@@ -33589,7 +33589,7 @@
   },
   {
     "id": "global-1857910",
-    "name": "京",
+    "name": "京都",
     "nameEn": "Kyoto",
     "country": "日本",
     "countryCode": "JP",
@@ -36168,7 +36168,7 @@
   },
   {
     "id": "global-3461786",
-    "name": "Guarulhos",
+    "name": "瓜鲁柳斯",
     "nameEn": "Guarulhos",
     "country": "巴西",
     "countryCode": "BR",
@@ -37024,7 +37024,7 @@
   },
   {
     "id": "global-6940394",
-    "name": "Saitama",
+    "name": "埼玉",
     "nameEn": "Saitama",
     "country": "日本",
     "countryCode": "JP",
@@ -38445,7 +38445,7 @@
   },
   {
     "id": "global-1723510",
-    "name": "Budta",
+    "name": "布达",
     "nameEn": "Budta",
     "country": "菲律宾",
     "countryCode": "PH",
@@ -48016,7 +48016,7 @@
   },
   {
     "id": "global-1273874",
-    "name": "戈奇",
+    "name": "科钦",
     "nameEn": "Kochi",
     "country": "印度",
     "countryCode": "IN",
@@ -54299,7 +54299,7 @@
   },
   {
     "id": "global-681290",
-    "name": "Cluj-Napoca",
+    "name": "克卢日-纳波卡",
     "nameEn": "Cluj-Napoca",
     "country": "罗马尼亚",
     "countryCode": "RO",
@@ -56016,7 +56016,7 @@
   },
   {
     "id": "global-2735943",
-    "name": "波图",
+    "name": "波尔图",
     "nameEn": "Porto",
     "country": "葡萄牙",
     "countryCode": "PT",
@@ -57727,7 +57727,7 @@
   },
   {
     "id": "global-1735106",
-    "name": "乔治",
+    "name": "乔治市",
     "nameEn": "George Town",
     "country": "马来西亚",
     "countryCode": "MY",
@@ -62436,7 +62436,7 @@
   },
   {
     "id": "global-7828758",
-    "name": "Saipan",
+    "name": "塞班",
     "nameEn": "Saipan",
     "country": "北马里亚纳群岛",
     "countryCode": "MP",
@@ -62716,7 +62716,7 @@
   },
   {
     "id": "global-2110257",
-    "name": "Tarawa",
+    "name": "塔拉瓦",
     "nameEn": "Tarawa",
     "country": "基里巴斯",
     "countryCode": "KI",
@@ -63140,7 +63140,7 @@
   },
   {
     "id": "global-2993458",
-    "name": "Monaco",
+    "name": "摩纳哥",
     "nameEn": "Monaco",
     "country": "摩纳哥",
     "countryCode": "MC",
@@ -66715,7 +66715,7 @@
   },
   {
     "id": "global-3041732",
-    "name": "Mariehamn",
+    "name": "玛丽港",
     "nameEn": "Mariehamn",
     "country": "奥兰群岛",
     "countryCode": "AX",
@@ -70116,7 +70116,7 @@
   },
   {
     "id": "global-6691831",
-    "name": "Vatican City",
+    "name": "梵蒂冈城",
     "nameEn": "Vatican City",
     "country": "梵蒂冈",
     "countryCode": "VA",
@@ -70523,7 +70523,7 @@
   },
   {
     "id": "global-7304591",
-    "name": "West Island",
+    "name": "西岛",
     "nameEn": "West Island",
     "country": "科科斯（基林）群岛",
     "countryCode": "CC",

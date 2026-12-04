@@ -14,6 +14,18 @@ function byEnglishName(name: string): City {
   return city;
 }
 
+describe('全球城市名称质量', () => {
+  it('全球候选都有可用中文名，没有一字截断或纯英文名', () => {
+    for (const city of globalCities) {
+      expect(city.name, city.id).toMatch(/[\u4e00-\u9fff]/u);
+      expect(city.name.length, city.id).toBeGreaterThan(1);
+    }
+    expect(byEnglishName('Chengdu').name).toBe('成都');
+    expect(byEnglishName('Kyoto').name).toBe('京都');
+    expect(byEnglishName('George Town').name).toBe('乔治市');
+    expect(byEnglishName('Vatican City').name).toBe('梵蒂冈城');
+  });
+});
 describe('全球与地级市画像增强', () => {
   it('全球城市和地级市气候覆盖率达到可用水平', () => {
     expect(globalCities.filter((city) => city.climate?.meanTemp != null).length).toBeGreaterThanOrEqual(499);
