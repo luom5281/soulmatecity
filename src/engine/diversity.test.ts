@@ -21,11 +21,11 @@ const cities: City[] = Array.from({ length: 180 }, (_, index) => {
   };
 });
 
-function session(seed: number, steps: number) {
+function session(seed: number, steps: number, recentQuestionIds: string[] = []) {
   let state = createInitialState(cities);
   const asked: string[] = [];
   for (let index = 0; index < steps; index += 1) {
-    const question = selectNextQuestion(state, cities, questions, state.answeredIds, seed);
+    const question = selectNextQuestion(state, cities, questions, state.answeredIds, seed, recentQuestionIds);
     if (!question) break;
     asked.push(question.id);
     const option = question.options[index % 3];
@@ -46,6 +46,14 @@ describe('自适应题库多样性', () => {
     }
     expect(nextQuestions.size).toBeGreaterThanOrEqual(6);
   });
+  it('连续两局各 60 题不会重复上一局题目', () => {
+    const first = session(7001, 60);
+    const second = session(7002, 60, first);
+    const overlap = second.filter((id) => id !== 'context-life-focus' && first.includes(id));
+    expect(first).toHaveLength(60);
+    expect(second).toHaveLength(60);
+    expect(overlap).toEqual([]);
+  }, 120000);
   it('不同回合的题目组合有明显变化', () => {
     const runs = Array.from({ length: 5 }, (_, index) => session(index * 1237, 12));
     for (const run of runs) expect(new Set(run).size).toBe(run.length);
