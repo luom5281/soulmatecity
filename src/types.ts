@@ -213,6 +213,7 @@ export interface Question {
   prompt: string;
   options: Answer[];
   requires?: FeatureKey[];
+  scopes?: CityScope[];
 }
 
 export interface RankedCity {

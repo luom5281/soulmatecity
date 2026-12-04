@@ -110,6 +110,14 @@ describe('自适应选题', () => {
     expect(selectNextQuestion(anchored, cities, [conditional], ['water-anchor'])).not.toBeNull();
   });
 
+  it('县级专项题不会进入全球或地级市模式', () => {
+    const countyOnly: Question = { ...questions[0], id: 'county-only', scopes: ['cn-county'] };
+    const globalState = createInitialState(cities);
+    expect(selectNextQuestion(globalState, cities, [countyOnly], [])).toBeNull();
+    const countyCities: City[] = cities.map((city) => ({ ...city, scope: 'cn-county' }));
+    const countyState = createInitialState(countyCities);
+    expect(selectNextQuestion(countyState, countyCities, [countyOnly], [])?.id).toBe('county-only');
+  });
   it('后面的题会随当前后验变化', () => {
     const initial = createInitialState(cities);
     const first = questions[0];

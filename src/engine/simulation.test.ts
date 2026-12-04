@@ -59,14 +59,15 @@ function simulate(city: City) {
   const random = mulberry32([...city.id].reduce((hash, character) => Math.imul(hash ^ character.charCodeAt(0), 16777619), 0x9e3779b9));
   const preference = preferenceFor(city, random);
   let state = createInitialState(cities);
-  for (let count = 0; count < 72; count += 1) {
+  for (let count = 0; count < 60; count += 1) {
     const question = selectNextQuestion(state, cities, questions, state.answeredIds, 0);
     if (!question) break;
     state = applyAnswers(state, cities, question, answersFor(preference, question, random));
   }
   const ranked = rankCities(state.posterior, cities, 10);
   const rank = ranked.findIndex((entry) => entry.city.id === city.id) + 1;
-  return { cityId: city.id, rank, confidence: state.confidence, preferred: ranked[0]?.city.id };
+  const sorted = Array.from(state.posterior).sort((a, b) => b - a);
+  return { cityId: city.id, rank, confidence: state.confidence, p1: sorted[0], p2: sorted[1], p5: sorted.slice(0, 5).reduce((sum, value) => sum + value, 0), preferred: ranked[0]?.city.id };
 }
 
 describe('真实城市画像模拟', () => {

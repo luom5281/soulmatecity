@@ -195,6 +195,15 @@ export function matchConfidence(posterior: Float64Array, evidenceCount: number, 
     calibrated = 0.02 + liftScore + 0.1 * leadScore + 0.02 * coverage;
     calibrated = Math.max(0.01, Math.min(0.92, calibrated));
     if (stability < 0.55) calibrated = Math.min(calibrated, 0.72);
+  } else if (posterior.length >= 100) {
+    // 全球与地级市候选有数百个，p1 的绝对值同样很小。单看 p1 会系统性低估，
+    // 因此改用相对均匀分布的 Lift，并结合 top2、覆盖度与分布集中度做保守换算。
+    const lift = p1 / (1 / posterior.length);
+    const liftScore = Math.max(0, Math.min(1, (lift - 1) / 10));
+    const leadScore = Math.max(0, Math.min(1, (top2Share - 0.5) / 0.3));
+    calibrated = 0.04 + 0.56 * liftScore + 0.18 * leadScore + 0.14 * coverage + 0.1 * concentration;
+    calibrated = Math.max(0.01, Math.min(0.92, calibrated));
+    if (stability < 0.55) calibrated = Math.min(calibrated, 0.72);
   } else {
     const rawScore = 0.45 * p1 + 0.25 * top2Share + 0.2 * concentration + 0.1 * coverage;
     calibrated = sigmoid(-6.3 + 14.9 * rawScore);

@@ -196,7 +196,9 @@ export function selectNextQuestion(
     }
     return score;
   };
+  const cityScope = cities[0]?.scope ?? 'global';
   const candidatesByDiscrimination = questions
+    .filter((question) => !question.scopes?.length || question.scopes.includes(cityScope))
     .filter((question) => !asked.has(question.id))
     .filter((question) => !question.requires?.length || question.requires.some((feature) => (state.preference.weight[feature] ?? 0) > 0 || state.evidenceFeatures.includes(feature)))
     .map((question) => ({
@@ -221,7 +223,11 @@ export function selectNextQuestion(
         : fastDiscrimination(question);
       const noveltyPenalty = 1 - 0.5 * Math.max(0, maxSimilarity - 0.6);
       const categoryNeed = 1 - Math.min(1, (categoryCounts.get(question.category) ?? 0) / 3);
-      const coverageMultiplier = 1 + 0.08 * lowCoverage + 0.25 * missingCore + 0.05 * categoryNeed;
+      const lateStage = state.evidenceCount >= 24;
+      // 后段只保留很弱的覆盖度奖励，避免为了补齐维度而牺牲对领先候选的区分能力。
+      const coverageMultiplier = lateStage
+        ? 1 + 0.02 * lowCoverage + 0.06 * missingCore + 0.02 * categoryNeed
+        : 1 + 0.08 * lowCoverage + 0.25 * missingCore + 0.05 * categoryNeed;
       // 最近几轮见过的题只降权，不永久排除；信息量明显更高时仍可再次出现。
       const exposurePenalty = 1 / (1 + Math.min(3, recentCounts.get(question.id) ?? 0) * 0.18);
       return {

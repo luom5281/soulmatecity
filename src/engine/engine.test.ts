@@ -57,6 +57,17 @@ describe('城市匹配引擎 v2', () => {
     expect(restored.evidenceCount).toBe(0);
     expect(restored.evidenceFeatures).toEqual([]);
   });
+  it('线索超过 12 个后，继续作答不会让界面把握反向下降', () => {
+    let state = createInitialState(cities);
+    let previous = 0;
+    for (let count = 1; count <= 20; count += 1) {
+      state = applyAnswers(state, cities, seaQuestion, [seaQuestion.options[0]]);
+      if (count >= 12) {
+        expect(state.confidence).toBeGreaterThanOrEqual(previous);
+        previous = state.confidence;
+      }
+    }
+  });
   it('达到最低题数且置信度校准通过后才可能揭晓', () => {
     const strong = new Float64Array([0.995, 0.001, 0.001, 0.001, 0.001, 0.001]);
     expect(canReveal(strong, 31, 31, revealFeatures)).toBe(false);

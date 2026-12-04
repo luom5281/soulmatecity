@@ -34,6 +34,17 @@ describe('校准后的 top1 把握', () => {
     expect(confidence).toBeLessThanOrEqual(0.985);
   });
 
+  it('数百个候选时不会把相对领先的 top1 压成个位数把握', () => {
+    const moderate = matchConfidence(posterior(500, 0.01, 0.009), 60, features, 1);
+    expect(moderate).toBeGreaterThan(0.25);
+    expect(moderate).toBeLessThan(0.7);
+  });
+
+  it('数百个候选中出现明显领先时，把握可以接近揭晓阈值', () => {
+    const decisive = matchConfidence(posterior(500, 0.08, 0.01), 60, features, 1);
+    expect(decisive).toBeGreaterThanOrEqual(0.85);
+    expect(decisive).toBeLessThanOrEqual(0.92);
+  });
   it('概率不会随候选数量机械变化到不合常理', () => {
     const small = matchConfidence(posterior(34, 0.4, 0.05), 48, features, 0.9);
     const large = matchConfidence(posterior(2974, 0.4, 0.05), 48, features, 0.9);
