@@ -16,9 +16,15 @@ export async function loadCandidates(scope: CityScope): Promise<City[]> {
     case 'cn-prefecture':
       return (await import('./cities.cn-prefecture.json')).default as City[];
     case 'cn-county': {
-      const response = await fetch(`${import.meta.env.BASE_URL}data/cities.cn-county.runtime.json`);
+      const base = `${import.meta.env.BASE_URL}data/cities.cn-county.runtime.json`;
+      const supportsGzip = typeof DecompressionStream !== 'undefined';
+      const response = await fetch(supportsGzip ? `${base}.gz` : base);
       if (!response.ok) throw new Error(`县级画像加载失败：HTTP ${response.status}`);
-      return await response.json() as City[];
+      if (!supportsGzip) return await response.json() as City[];
+      if (response.headers.get('content-encoding')?.includes('gzip')) return await response.json() as City[];
+      if (!response.body) throw new Error('县级画像解压失败：响应流缺失');
+      const stream = response.body.pipeThrough(new DecompressionStream('gzip'));
+      return await new Response(stream).json() as City[];
     }
   }
 }

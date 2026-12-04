@@ -18,3 +18,4 @@ __pycache__/
 scripts/fetch-county-climate.mjs
 scripts/fetch-county-climate.py
 public/data/cities.cn-county.runtime.json
+public/data/cities.cn-county.runtime.json.gz

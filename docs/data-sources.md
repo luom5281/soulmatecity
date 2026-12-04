@@ -8,7 +8,8 @@
 - `src/data/cities.global.json`
 - `src/data/cities.cn-province.json`
 - `src/data/cities.cn-prefecture.json`
-- `src/data/cities.cn-county.json`（完整证据层）`r`n- `public/data/cities.cn-county.runtime.json`（构建时生成，站点运行时加载）
+- `src/data/cities.cn-county.json`（完整证据层）`r`n- public/data/cities.cn-county.runtime.json（构建时生成，兼容回退）
+- public/data/cities.cn-county.runtime.json.gz（构建时生成，现代浏览器优先加载）
 - `scripts/wikidata-county.json`
 - `scripts/wikidata-global.json`
 - `scripts/global-name-zh.json`
