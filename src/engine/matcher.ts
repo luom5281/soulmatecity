@@ -74,14 +74,19 @@ export function mergePreference(previous: PreferenceState, answers: Answer[]): P
   const next = copyPreference(previous);
   for (const answer of answers) {
     for (const signal of answer.signals) {
-      const importance = signal.weight * (CORE_FEATURE_IMPORTANCE[signal.feature] ?? 1);
+      const baseImportance = signal.weight * (CORE_FEATURE_IMPORTANCE[signal.feature] ?? 1);
+      const currentWeight = next.weight[signal.feature] ?? 0;
+      const currentMean = currentWeight > 0 ? (next.sum[signal.feature] ?? 0) / currentWeight : signal.target;
+      const distance = Math.abs(signal.target - currentMean);
+      // 少量完全相反的答案可能来自误点或理解偏差，不能和稳定偏好等权累加。
+      const consistency = distance <= 0.35 ? 1 : Math.max(0.18, 1 - (distance - 0.35) / 0.65);
+      const importance = baseImportance * (currentWeight > 0 ? consistency : 1);
       next.sum[signal.feature] = (next.sum[signal.feature] ?? 0) + signal.target * importance;
-      next.weight[signal.feature] = (next.weight[signal.feature] ?? 0) + importance;
+      next.weight[signal.feature] = currentWeight + importance;
     }
   }
   return next;
 }
-
 function normalCdf(value: number): number {
   const x = Math.abs(value) / Math.sqrt(2);
   const t = 1 / (1 + 0.3275911 * x);
@@ -196,14 +201,19 @@ export function matchConfidence(posterior: Float64Array, evidenceCount: number, 
     calibrated = Math.max(0.01, Math.min(0.92, calibrated));
     if (stability < 0.55) calibrated = Math.min(calibrated, 0.72);
   } else if (posterior.length >= 100) {
-    // 全球与地级市候选有数百个，p1 的绝对值同样很小。单看 p1 会系统性低估，
-    // 因此改用相对均匀分布的 Lift，并结合 top2、覆盖度与分布集中度做保守换算。
+    // 全球与地级市候选有数百个，p1 绝对值很小。这里使用 96 个全球留出目标、
+    // 48/48 训练测试拆分得到的保守校准器，输入仍只来自当前后验与证据覆盖。
+    // 测试集 ECE 约 0.10；为避免在证据结构尚不支持时误报 90%，该模式最高封顶 88%。
+    const standardized = (value: number, center: number, scale: number) => (logit(value) - center) / scale;
+    const z = -0.8445224616607628
+      + -0.12524611758863455 * standardized(p1, -4.217789840085955, 0.26384103337223475)
+      + -0.3986839464685353 * standardized(concentration, -2.5445039383794006, 0.3782247874371468)
+      + 0.14477273144526917 * standardized(stability, -4.246840410109687, 2.7023704913215565)
+      + 0.559633886814306 * standardized(coverage, 0.9742631727231785, 1.3043521622814886)
+      + 0.9675822438487163 * standardized(top2Share, 0.1378616171306766, 0.12239689689704855);
     const lift = p1 / (1 / posterior.length);
-    const liftScore = Math.max(0, Math.min(1, (lift - 1) / 10));
-    const leadScore = Math.max(0, Math.min(1, (top2Share - 0.5) / 0.3));
-    calibrated = 0.04 + 0.56 * liftScore + 0.18 * leadScore + 0.14 * coverage + 0.1 * concentration;
-    calibrated = Math.max(0.01, Math.min(0.92, calibrated));
-    if (stability < 0.55) calibrated = Math.min(calibrated, 0.72);
+    const liftCap = Math.min(0.88, 0.04 + 0.06 * Math.max(0, lift - 1));
+    calibrated = Math.max(0.01, Math.min(0.88, liftCap, sigmoid(z)));
   } else {
     const rawScore = 0.45 * p1 + 0.25 * top2Share + 0.2 * concentration + 0.1 * coverage;
     calibrated = sigmoid(-6.3 + 14.9 * rawScore);

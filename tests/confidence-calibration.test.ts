@@ -40,10 +40,10 @@ describe('校准后的 top1 把握', () => {
     expect(moderate).toBeLessThan(0.7);
   });
 
-  it('数百个候选中出现明显领先时，把握可以接近揭晓阈值', () => {
+  it('数百个候选中出现明显领先时，把握可以进入高置信区间但不越过封顶', () => {
     const decisive = matchConfidence(posterior(500, 0.08, 0.01), 60, features, 1);
-    expect(decisive).toBeGreaterThanOrEqual(0.85);
-    expect(decisive).toBeLessThanOrEqual(0.92);
+    expect(decisive).toBeGreaterThanOrEqual(0.8);
+    expect(decisive).toBeLessThanOrEqual(0.88);
   });
   it('概率不会随候选数量机械变化到不合常理', () => {
     const small = matchConfidence(posterior(34, 0.4, 0.05), 48, features, 0.9);

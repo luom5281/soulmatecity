@@ -57,6 +57,24 @@ describe('城市匹配引擎 v2', () => {
     expect(restored.evidenceCount).toBe(0);
     expect(restored.evidenceFeatures).toEqual([]);
   });
+  it('少量矛盾答案会被降权，不会把稳定偏好整体拉反', () => {
+    const preferenceQuestion: Question = {
+      id: 'consistency', type: 'choice', category: 'climate', facet: '温度', prompt: '冷热偏好',
+      options: [
+        { id: 'hot', label: '炎热', signals: [{ feature: 'warmth', target: 0.9, weight: 1 }] },
+        { id: 'cold', label: '寒冷', signals: [{ feature: 'warmth', target: 0.1, weight: 1 }] },
+        { id: 'mild', label: '温和', signals: [{ feature: 'warmth', target: 0.5, weight: 0.4 }] },
+        { id: 'unsure', label: '我不太确定', signals: [] },
+      ],
+    };
+    let state = createInitialState(cities);
+    for (let count = 0; count < 3; count += 1) {
+      state = applyAnswers(state, cities, preferenceQuestion, [preferenceQuestion.options[0]]);
+    }
+    state = applyAnswers(state, cities, preferenceQuestion, [preferenceQuestion.options[1]]);
+    const target = (state.preference.sum.warmth ?? 0) / (state.preference.weight.warmth ?? 1);
+    expect(target).toBeGreaterThan(0.75);
+  });
   it('线索超过 12 个后，继续作答不会让界面把握反向下降', () => {
     let state = createInitialState(cities);
     let previous = 0;
