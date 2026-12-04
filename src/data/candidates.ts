@@ -15,7 +15,10 @@ export async function loadCandidates(scope: CityScope): Promise<City[]> {
       return (await import('./cities.cn-province.json')).default as City[];
     case 'cn-prefecture':
       return (await import('./cities.cn-prefecture.json')).default as City[];
-    case 'cn-county':
-      return (await import('./cities.cn-county.json')).default as City[];
+    case 'cn-county': {
+      const response = await fetch(`${import.meta.env.BASE_URL}data/cities.cn-county.runtime.json`);
+      if (!response.ok) throw new Error(`县级画像加载失败：HTTP ${response.status}`);
+      return await response.json() as City[];
+    }
   }
 }

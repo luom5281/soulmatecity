@@ -4,7 +4,9 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
+    "predev": "node scripts/build-runtime-county.mjs",
     "dev": "vite",
+    "prebuild": "node scripts/build-runtime-county.mjs",
     "build": "tsc -b && vite build",
     "preview": "vite preview",
     "test": "vitest",
@@ -17,7 +19,8 @@
     "data:global:climate": "python scripts/build-global-climate.py && node scripts/apply-global-climate.mjs",
     "data:global:geography": "node scripts/fetch-global-geography.mjs && python scripts/build-global-geography.py && node scripts/apply-global-geography.mjs",
     "data:global:derived": "node scripts/apply-global-derived-features.mjs",
-    "data:osm": "python scripts/build-county-osm-features.py"
+    "data:osm": "python scripts/build-county-osm-features.py",
+    "data:runtime": "node scripts/build-runtime-county.mjs"
   },
   "dependencies": {
     "react": "^19.3.1",

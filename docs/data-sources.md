@@ -1,14 +1,14 @@
 # 城市数据来源与生成说明
 
 **更新时间：** 2026-12-04
-**生成入口：** `pnpm data:build` 依次生成基础数据、应用中文名、构建中国候选、补全 69 维城市基因并接入人口普查特征
+**生成入口：** `pnpm data:build` 依次生成基础数据、应用中文名、构建中国候选、补全 69 维城市基因并接入人口普查特征；`pnpm build` 会额外生成县级运行时 JSON
 
 输出文件：
 
 - `src/data/cities.global.json`
 - `src/data/cities.cn-province.json`
 - `src/data/cities.cn-prefecture.json`
-- `src/data/cities.cn-county.json`
+- `src/data/cities.cn-county.json`（完整证据层）`r`n- `public/data/cities.cn-county.runtime.json`（构建时生成，站点运行时加载）
 - `scripts/wikidata-county.json`
 - `scripts/wikidata-global.json`
 - `scripts/global-name-zh.json`
