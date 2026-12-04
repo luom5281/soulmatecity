@@ -8,7 +8,7 @@ const cities = JSON.parse(await fs.readFile(SOURCE, 'utf8'));
 const runtimeKeys = [
   'id', 'name', 'country', 'countryCode', 'admin', 'scope', 'latitude', 'longitude',
   'population', 'area', 'imageUrl', 'imageSourceUrl', 'website', 'wikidataId', 'profileLevel',
-  'summary', 'highlights', 'identityTags', 'narrative', 'census', 'climate', 'features', 'boundary', 'dataQuality',
+  'summary', 'highlights', 'identityTags', 'narrative', 'localProfile', 'census', 'climate', 'features', 'boundary', 'dataQuality',
 ];
 const compact = cities.map((city) => {
   const output = Object.fromEntries(runtimeKeys.filter((key) => city[key] !== undefined).map((key) => [key, city[key]]));

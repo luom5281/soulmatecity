@@ -57,6 +57,29 @@ describe('城市匹配引擎 v2', () => {
     expect(restored.evidenceCount).toBe(0);
     expect(restored.evidenceFeatures).toEqual([]);
   });
+  it('县级候选会用同市相对特色做轻量 tie-breaker', () => {
+    const highLocal: City = {
+      ...city('local-high', '高相对县', { warmth: 0.5 }),
+      scope: 'cn-county',
+      localProfile: { warmth: 0.28, uniqueness: 0.12 },
+    };
+    const lowLocal: City = {
+      ...city('local-low', '低相对县', { warmth: 0.5 }),
+      scope: 'cn-county',
+      localProfile: { warmth: -0.28, uniqueness: 0.12 },
+    };
+    const warmthQuestion: Question = {
+      id: 'local-warmth', type: 'choice', category: 'climate', facet: '相对暖度', prompt: '暖度偏好',
+      options: [
+        { id: 'high', label: '更暖', signals: [{ feature: 'warmth', target: 0.9, weight: 1 }] },
+        { id: 'low', label: '更冷', signals: [{ feature: 'warmth', target: 0.1, weight: 1 }] },
+        { id: 'mid', label: '中间', signals: [{ feature: 'warmth', target: 0.5, weight: 0.2 }] },
+        { id: 'unsure', label: '我不太确定', signals: [] },
+      ],
+    };
+    const state = applyAnswers(createInitialState([highLocal, lowLocal]), [highLocal, lowLocal], warmthQuestion, [warmthQuestion.options[0]]);
+    expect(state.posterior[0]).toBeGreaterThan(state.posterior[1]);
+  });
   it('少量矛盾答案会被降权，不会把稳定偏好整体拉反', () => {
     const preferenceQuestion: Question = {
       id: 'consistency', type: 'choice', category: 'climate', facet: '温度', prompt: '冷热偏好',

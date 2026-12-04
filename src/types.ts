@@ -139,6 +139,7 @@ export interface City {
   highlights: string[];
   identityTags?: string[];
   narrative?: string;
+  localProfile?: Partial<Record<FeatureKey, number>> & { uniqueness?: number };
   census?: {
     population2020?: number;
     population2010?: number;
@@ -201,7 +202,6 @@ export interface City {
     score: number;
   };
   features: CityFeatures;
-  localProfile?: Record<string, number>;
   sources: string[];
 }
 

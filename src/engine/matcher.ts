@@ -109,9 +109,24 @@ function cityDistance(city: City, preference: PreferenceState, stats: Record<Fea
     squared += importance * difference;
     totalWeight += importance;
   }
-  return totalWeight > 0 ? squared / totalWeight : 0;
+  if (city.scope === 'cn-county' && city.localProfile && totalWeight > 0) {
+    let localBonus = 0;
+    let localWeight = 0;
+    for (const [feature, accumulatedWeight] of Object.entries(preference.weight) as Array<[FeatureKey, number]>) {
+      if (accumulatedWeight <= 0) continue;
+      const deltaValue = city.localProfile[feature];
+      if (typeof deltaValue !== 'number' || !Number.isFinite(deltaValue)) continue;
+      const delta = deltaValue;
+      const target = (preference.sum[feature] ?? 0) / accumulatedWeight;
+      const direction = Math.max(-1, Math.min(1, (target - 0.5) * 2));
+      const importance = (1 - Math.exp(-accumulatedWeight)) * (stats[feature]?.weight ?? 0.1);
+      localBonus += direction * delta * importance;
+      localWeight += importance;
+    }
+    if (localWeight > 0) squared -= Math.max(-0.35, Math.min(0.35, localBonus / localWeight)) * 0.4;
+  }
+  return totalWeight > 0 ? Math.max(0, squared / totalWeight) : 0;
 }
-
 export function posteriorForPreference(preference: PreferenceState, cities: City[], stats: Record<FeatureKey, FeatureStat>): Float64Array {
   if (Object.keys(preference.weight).length === 0) {
     const uniform = new Float64Array(cities.length);
