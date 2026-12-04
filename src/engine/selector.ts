@@ -247,10 +247,14 @@ export function selectNextQuestion(
     .sort((a, b) => b.score - a.score || a.question.id.localeCompare(b.question.id));
 
   if (candidates.length === 0) return null;
-  const shortlistSize = state.evidenceCount >= 32 ? 8 : Math.min(20, Math.max(8, Math.ceil(questions.length * 0.045)));
+  const shortlistSize = state.evidenceCount >= 40
+    ? 5
+    : state.evidenceCount >= 32
+      ? 8
+      : Math.min(20, Math.max(8, Math.ceil(questions.length * 0.045)));
   const shortlist = candidates.slice(0, Math.min(shortlistSize, candidates.length));
   const lowest = shortlist.at(-1)!.score;
-  const weightExponent = state.evidenceCount >= 32 ? 1.7 : 1.35;
+  const weightExponent = state.evidenceCount >= 40 ? 3.2 : state.evidenceCount >= 32 ? 1.7 : 1.35;
   const weights = shortlist.map((candidate) => ({ item: candidate.question, weight: Math.max(0.001, candidate.score - lowest + 0.001) ** weightExponent }));
   return chooseWeighted(weights, mulberry32(seed + askedIds.length * 7919));
 }
