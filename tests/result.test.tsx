@@ -1,8 +1,9 @@
 import { render, screen } from '@testing-library/react';
 import { describe, expect, it, vi } from 'vitest';
 import { ResultView } from '../src/components/ResultView';
-import { createInitialState, rankCities } from '../src/engine/matcher';
-import { FEATURE_KEYS, type City, type CityFeatures } from '../src/types';
+import { applyAnswers, createInitialState, rankCities } from '../src/engine/matcher';
+import { buildMatchReasons } from '../src/engine/explain';
+import { FEATURE_KEYS, type City, type CityFeatures, type Question } from '../src/types';
 
 const features = Object.fromEntries(FEATURE_KEYS.map((key) => [key, 0.6])) as CityFeatures;
 const city: City = {
@@ -49,4 +50,28 @@ describe('结果页', () => {
     );
     expect(screen.getByRole('link', { name: 'Wikidata 资料' })).toBeInTheDocument();
   });
-});
+
+describe('匹配理由质量', () => {
+  const question: Question = {
+    id: 'reason-quality', type: 'choice', category: 'climate', facet: '温度', prompt: '冷暖偏好',
+    options: [
+      { id: 'very-hot', label: '炎热', signals: [{ feature: 'warmth', target: 0.95, weight: 0.9 }] },
+      { id: 'mild', label: '温和', signals: [{ feature: 'warmth', target: 0.55, weight: 0.9 }] },
+      { id: 'cool', label: '凉爽', signals: [{ feature: 'warmth', target: 0.2, weight: 0.9 }] },
+      { id: 'unsure', label: '我不太确定', signals: [] },
+    ],
+  };
+
+  it('不把明显不匹配的维度硬凑成结果理由', () => {
+    const coldCity: City = { ...city, features: { ...city.features, warmth: 0.1 } };
+    const initial = createInitialState([coldCity]);
+    const mismatch = applyAnswers(initial, [coldCity], question, [question.options[0]]);
+    expect(buildMatchReasons(coldCity, mismatch, [question])).toEqual([]);
+  });
+
+  it('保留真正接近的回答作为理由', () => {
+    const initial = createInitialState([city]);
+    const matched = applyAnswers(initial, [city], question, [question.options[1]]);
+    expect(buildMatchReasons(city, matched, [question])).toHaveLength(1);
+  });
+});});

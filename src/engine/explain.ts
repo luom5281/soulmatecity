@@ -70,6 +70,8 @@ const specificCopy: Partial<Record<FeatureKey, { high: string; low: string }>> =
 
 const featureCopy: Record<FeatureKey, { high: string; low: string }> = { ...genericCopy, ...specificCopy };
 
+const MIN_MATCH_FIT = 0.35;
+
 export function buildMatchReasons(city: City, state: MatchState, questions: Question[], limit = 4): MatchReason[] {
   const questionMap = new Map(questions.map((question) => [question.id, question]));
   const candidates = new Map<FeatureKey, MatchReason>();
@@ -81,6 +83,7 @@ export function buildMatchReasons(city: City, state: MatchState, questions: Ques
       for (const signal of answer.signals) {
         const difference = city.features[signal.feature] - signal.target;
         const fit = Math.exp(-(difference * difference) / (2 * 0.32 * 0.32));
+        if (fit < MIN_MATCH_FIT) continue;
         const score = fit * signal.weight;
         const previous = candidates.get(signal.feature);
         if (previous && previous.score >= score) continue;
