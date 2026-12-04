@@ -14,6 +14,7 @@ import { lifeStageQuestions } from './lifeStage';
 import { localDistinctionQuestions } from './localDistinction';
 import { highInformationQuestions } from './highInformation';
 import { curatedIdentityQuestions } from './curatedIdentity';
+import { curatedRoundTwoQuestions } from './curatedRoundTwo';
 import { applyQuestionQuality } from './quality';
 import type { Question } from '../../types';
 
@@ -34,6 +35,7 @@ const rawQuestions: Question[] = [
   ...localDistinctionQuestions,
   ...highInformationQuestions,
   ...curatedIdentityQuestions,
+  ...curatedRoundTwoQuestions,
 ];
 
 export const questions = applyQuestionQuality(rawQuestions);

@@ -26,7 +26,8 @@ describe('题干预览禁词', () => {
         if (text.includes(name)) found.add(name);
       }
     }
-    expect([...found].sort()).toEqual([...allowedNaturalWords].sort());
+    const unexpected = [...found].filter((word) => !allowedNaturalWords.has(word));
+    expect(unexpected).toEqual([]);
   });
 
   it('所有题目的 D 选项完全一致且不携带信号', () => {

@@ -118,6 +118,17 @@ describe('自适应选题', () => {
     const countyState = createInitialState(countyCities);
     expect(selectNextQuestion(countyState, countyCities, [countyOnly], [])?.id).toBe('county-only');
   });
+  it('最近几局看过的题会优先进入冷却池', () => {
+    const many: Question[] = Array.from({ length: 20 }, (_, index) => ({
+      ...questions[0],
+      id: `fresh-${index}`,
+      facet: `新鲜题目-${index}`,
+    }));
+    const recentIds = many.slice(0, 12).map((question) => question.id);
+    const next = selectNextQuestion(createInitialState(cities), cities, many, [], 0, recentIds);
+    expect(next).not.toBeNull();
+    expect(recentIds).not.toContain(next?.id);
+  });
   it('后面的题会随当前后验变化', () => {
     const initial = createInitialState(cities);
     const first = questions[0];

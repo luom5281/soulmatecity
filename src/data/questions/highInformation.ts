@@ -61,7 +61,7 @@ export const highInformationQuestions: Question[] = [
   createQuestion('culture', 'hi-tea-cafe', 'high-culture-tea-cafe', '你和朋友想坐一下午时，更愿意去哪些地方？', [
     { label: '老茶馆，声音杂但可以坐很久', description: '桌椅简单，茶可以续水，邻桌聊天和下棋是背景声。', signals: [signal('teaCulture', 0.9, 0.82), signal('slowPace', 0.76, 0.7), signal('communityLife', 0.62, 0.52)] },
     { label: '有插座和长桌的咖啡馆', description: '适合带电脑、看书或安静聊天，空间更像日常工作的延伸。', signals: [signal('cafeCulture', 0.9, 0.82), signal('walkability', 0.6, 0.52), signal('creativity', 0.58, 0.5)] },
-    { label: '街边小店，喝完就走', description: '不需要专门坐很久，买一杯饮料后继续逛街或办事。', signals: [signal('cafeCulture', 0.55, 0.55), signal('marketCulture', 0.72, 0.62), signal('slowPace', 0.34, 0.55)] },
+    { label: '街边小店，喝完就走', description: '不需要专门坐很久，买一杯饮料后继续逛街或办事。', signals: [signal('cafeCulture', 0.55, 0.55), signal('marketCulture', 0.72, 0.62), signal('creativity', 0.25, 0.5), signal('slowPace', 0.34, 0.55)] },
   ]),
   createQuestion('economy', 'hi-port-factory', 'high-econ-port-factory', '如果你的城市主要靠港口和工厂运转，你更愿意接受哪些日常？', [
     { label: '港口、货站和外贸岗位多', description: '城市节奏跟船期和货物走，街头能看到货车、仓库和报关服务。', signals: [signal('portEconomy', 0.9, 0.82), signal('manufacturingEconomy', 0.68, 0.6), signal('regionalHub', 0.62, 0.55)] },

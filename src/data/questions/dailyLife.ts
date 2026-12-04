@@ -82,9 +82,9 @@ export const dailyLifeQuestions: Question[] = [
       signals: [signal('teaCulture', 0.8, 0.75), signal('quietness', 0.7, 0.6)],
     },
     {
-      label: '只在饭后或天冷时喝',
-      description: '茶更像生活里的配角，但你仍希望附近容易买到顺口的茶。',
-      signals: [signal('teaCulture', 0.4, 0.4), signal('food', 0.5, 0.35)],
+      label: '更常喝咖啡、奶茶或饮用水，很少专门喝茶',
+      description: '茶不是固定习惯，日常更依赖咖啡、冷饮或随手可得的饮料。',
+      signals: [signal('teaCulture', 0.2, 0.65), signal('cafeCulture', 0.68, 0.55), signal('urbanIntensity', 0.55, 0.45)],
     },
   ]),
   createQuestion('dailyLife', 'breakfast-variety', 'daily-breakfast-variety', '一周的早餐，你希望有多大变化？', [

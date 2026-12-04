@@ -197,10 +197,14 @@ export function selectNextQuestion(
     return score;
   };
   const cityScope = cities[0]?.scope ?? 'global';
-  const candidatesByDiscrimination = questions
+  const eligibleQuestions = questions
     .filter((question) => !question.scopes?.length || question.scopes.includes(cityScope))
     .filter((question) => !asked.has(question.id))
-    .filter((question) => !question.requires?.length || question.requires.some((feature) => (state.preference.weight[feature] ?? 0) > 0 || state.evidenceFeatures.includes(feature)))
+    .filter((question) => !question.requires?.length || question.requires.some((feature) => (state.preference.weight[feature] ?? 0) > 0 || state.evidenceFeatures.includes(feature)));
+  // 最近几局见过的题先进入冷却池；只有新鲜题不足时，才允许旧题回到候选。
+  const freshQuestions = eligibleQuestions.filter((question) => !recentCounts.has(question.id));
+  const candidateQuestions = freshQuestions.length >= 8 ? freshQuestions : eligibleQuestions;
+  const candidatesByDiscrimination = candidateQuestions
     .map((question) => ({
       question,
       vector: questionWeights(question),
@@ -229,7 +233,7 @@ export function selectNextQuestion(
         ? 1 + 0.02 * lowCoverage + 0.06 * missingCore + 0.02 * categoryNeed
         : 1 + 0.08 * lowCoverage + 0.25 * missingCore + 0.05 * categoryNeed;
       // 最近几轮见过的题只降权，不永久排除；信息量明显更高时仍可再次出现。
-      const exposurePenalty = 1 / (1 + Math.min(3, recentCounts.get(question.id) ?? 0) * 0.18);
+      const exposurePenalty = 1 / (1 + Math.min(3, recentCounts.get(question.id) ?? 0) * 0.9);
       return {
         question,
         score: (gain + 0.0001) * noveltyPenalty * coverageMultiplier * exposurePenalty,

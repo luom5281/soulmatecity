@@ -32,14 +32,15 @@ function writeStore(store: ExposureStore): void {
 }
 
 export function readRecentQuestionIds(): string[] {
-  const items = Object.entries(readStore()).sort((a, b) => b[1].lastSeen - a[1].lastSeen);
-  return items.flatMap(([id, item]) => Array.from({ length: Math.min(3, Math.max(1, Math.ceil(item.count / 2))) }, () => id));
+  return Object.entries(readStore())
+    .sort((a, b) => b[1].lastSeen - a[1].lastSeen)
+    .map(([id]) => id);
 }
 
 export function rememberQuestionExposure(id: string): void {
   const store = readStore();
   const previous = store[id];
   store[id] = { lastSeen: Date.now(), count: Math.min(20, (previous?.count ?? 0) + 1) };
-  const pruned = Object.fromEntries(Object.entries(store).sort((a, b) => b[1].lastSeen - a[1].lastSeen).slice(0, 320));
+  const pruned = Object.fromEntries(Object.entries(store).sort((a, b) => b[1].lastSeen - a[1].lastSeen).slice(0, 500));
   writeStore(pruned);
 }

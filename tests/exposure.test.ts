@@ -12,6 +12,7 @@ describe('跨回合题目曝光记录', () => {
     const ids = readRecentQuestionIds();
     expect(ids).toContain('q-one');
     expect(ids).toContain('q-two');
+    expect(new Set(ids).size).toBe(ids.length);
   });
 
   it('损坏的本地记录不会阻止开始答题', () => {

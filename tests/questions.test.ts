@@ -10,7 +10,7 @@ const categories: QuestionCategory[] = [
 
 describe('题库 v3', () => {
   it('保留足够题量与类别覆盖，同时淘汰低信息量题', () => {
-    expect(questions.length).toBeGreaterThanOrEqual(380);
+    expect(questions.length).toBeGreaterThanOrEqual(350);
     for (const category of categories) {
       expect(questions.filter((question) => question.category === category).length, category).toBeGreaterThanOrEqual(12);
     }

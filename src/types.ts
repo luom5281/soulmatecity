@@ -173,6 +173,19 @@ export interface City {
     distanceKm: number;
     bounds: number[];
   };
+  geography?: {
+    coastDistanceDegrees: number;
+    lakeDistanceDegrees: number;
+    riverDistanceDegrees: number;
+    coastScore: number;
+    lakeScore: number;
+    riverScore: number;
+    waterScore: number;
+    isCoastal: boolean;
+    isRiverCity: boolean;
+    isLakeCity: boolean;
+  };
+  derivedProfile?: string;
   osmEvidence?: {
     counts?: Record<string, number>;
     lengthsKm?: Record<string, number>;
