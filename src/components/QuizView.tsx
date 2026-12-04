@@ -18,7 +18,7 @@ interface QuizViewProps {
 
 export function QuizView({ cities, question, state, selectedAnswers, onToggle, onConfirm, onBack, onFinishEarly }: QuizViewProps) {
   const headingRef = useRef<HTMLHeadingElement>(null);
-  const answeredCount = state.answeredIds.length;
+  const questionIndexLabel = question.contextOnly ? '背景问题' : `第 ${state.evidenceCount + 1} 个线索`;
 
   useEffect(() => {
     headingRef.current?.focus({ preventScroll: true });
@@ -49,7 +49,7 @@ export function QuizView({ cities, question, state, selectedAnswers, onToggle, o
       <main className="quiz-layout">
         <section className="quiz-panel">
           <div className="quiz-meta">
-            <span className="quiz-meta__index">第 {answeredCount + 1} 个线索</span>
+            <span className="quiz-meta__index">{questionIndexLabel}</span>
             <span className="quiz-meta__category"><CategoryGlyph category={question.category} />{categoryLabels[question.category]}</span>
           </div>
           <h2 className="question-prompt" tabIndex={-1} ref={headingRef}>{question.prompt}</h2>

@@ -29,7 +29,7 @@ describe('应用骨架', () => {
     const user = userEvent.setup();
     render(<App />);
     await user.click(screen.getByRole('button', { name: /开始找城市/ }));
-    expect(await screen.findByText(/第 1 个线索/)).toBeInTheDocument();
+    expect(await screen.findByText('背景问题')).toBeInTheDocument();
     expect(screen.getByRole('checkbox', { name: /我不太确定/ })).toBeInTheDocument();
   });
 });
