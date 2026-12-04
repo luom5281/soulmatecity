@@ -11,7 +11,7 @@
     "preview": "vite preview",
     "test": "vitest",
     "typecheck": "tsc -b --pretty false",
-    "data:build": "node scripts/build-data.mjs && node scripts/apply-localized-names.mjs && node scripts/apply-global-name-overrides.mjs && node scripts/build-china-data.mjs && python scripts/build-global-climate.py && node scripts/apply-global-climate.mjs && node scripts/fetch-global-geography.mjs && python scripts/build-global-geography.py && node scripts/apply-global-geography.mjs && node scripts/build-identity-features.mjs && node scripts/apply-global-derived-features.mjs && node scripts/apply-census-features.mjs && node scripts/apply-county-climate.mjs && node scripts/apply-county-osm-features.mjs && node scripts/build-county-local-profiles.mjs && node scripts/apply-county-evidence.mjs",
+    "data:build": "node scripts/build-data.mjs && node scripts/apply-localized-names.mjs && node scripts/apply-global-name-overrides.mjs && node scripts/build-china-data.mjs && python scripts/build-global-climate.py && node scripts/apply-global-climate.mjs && node scripts/fetch-global-geography.mjs && python scripts/build-global-geography.py && node scripts/apply-global-geography.mjs && node scripts/build-identity-features.mjs && node scripts/apply-global-name-overrides.mjs && node scripts/apply-global-derived-features.mjs && node scripts/apply-census-features.mjs && node scripts/apply-county-climate.mjs && node scripts/apply-county-osm-features.mjs && node scripts/build-county-local-profiles.mjs && node scripts/apply-county-evidence.mjs",
     "test:e2e": "playwright test",
     "data:official": "python scripts/fetch-official-county-pages.py",
     "data:boundaries": "python scripts/build-county-boundaries.py",
