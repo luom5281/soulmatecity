@@ -30,6 +30,8 @@ describe('应用骨架', () => {
     render(<App />);
     await user.click(screen.getByRole('button', { name: /开始找城市/ }));
     expect(await screen.findByText('背景问题')).toBeInTheDocument();
+    expect(screen.getByText('待开始')).toBeInTheDocument();
+    expect(screen.getByText(/不参与城市匹配/)).toBeInTheDocument();
     expect(screen.getByRole('checkbox', { name: /我不太确定/ })).toBeInTheDocument();
   });
 });

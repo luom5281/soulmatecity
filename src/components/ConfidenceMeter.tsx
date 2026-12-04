@@ -7,12 +7,13 @@ interface ConfidenceMeterProps {
 export function ConfidenceMeter({ confidence, answeredCount, featureGroups = 0 }: ConfidenceMeterProps) {
   const percentage = Math.min(100, Math.max(0, confidence * 100));
   const marker = Math.max(0.5, percentage);
+  const notStarted = answeredCount === 0;
 
   return (
     <section className="confidence" aria-label="匹配置信度">
       <div className="confidence__headline">
         <span>当前把握</span>
-        <strong>{percentage < 10 ? percentage.toFixed(1) : Math.round(percentage)}%</strong>
+        <strong>{notStarted ? '待开始' : `${percentage < 10 ? percentage.toFixed(1) : Math.round(percentage)}%`}</strong>
       </div>
 
       <div
@@ -38,7 +39,7 @@ export function ConfidenceMeter({ confidence, answeredCount, featureGroups = 0 }
       </div>
 
       <p className="confidence__note">
-        已收集 {answeredCount} 个有效线索，覆盖 {featureGroups} 类城市维度。校准概率达到 90% 后揭晓单城。
+        {notStarted ? '完成背景题后开始积累有效线索。' : `已收集 ${answeredCount} 个有效线索，覆盖 ${featureGroups} 类城市维度。校准概率达到 90% 后揭晓单城。`}
       </p>
     </section>
   );

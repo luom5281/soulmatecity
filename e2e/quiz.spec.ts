@@ -30,7 +30,7 @@ test('县级单位模式可以完成问答、展示资料与搜索入口', async
   await page.getByRole('radio', { name: '县级单位' }).click();
   await expect(page.getByRole('radio', { name: /县级单位/ })).toContainText('2,974');
   await page.getByRole('button', { name: '开始找城市' }).click();
-  await expect(page.getByText('背景问题')).toBeVisible();
+  await expect(page.getByText('背景问题', { exact: true })).toBeVisible();
 
   await answerUntilResult(page);
   const result = page.getByTestId('result-city');
@@ -54,7 +54,7 @@ test('移动端无横向溢出且能够开始作答', async ({ page }, testInfo)
   expect(widths[0]).toBe(widths[1]);
 
   await page.getByRole('button', { name: '开始找城市' }).click();
-  await expect(page.getByText('背景问题')).toBeVisible();
+  await expect(page.getByText('背景问题', { exact: true })).toBeVisible();
   const quizWidths = await page.evaluate(() => [
     document.documentElement.scrollWidth,
     document.documentElement.clientWidth,

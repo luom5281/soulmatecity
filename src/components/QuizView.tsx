@@ -53,7 +53,7 @@ export function QuizView({ cities, question, state, selectedAnswers, onToggle, o
             <span className="quiz-meta__category"><CategoryGlyph category={question.category} />{categoryLabels[question.category]}</span>
           </div>
           <h2 className="question-prompt" tabIndex={-1} ref={headingRef}>{question.prompt}</h2>
-          <p className="question-hint">这一题可以多选。选择“我不太确定”时，其他选项会自动取消。</p>
+          <p className="question-hint">{question.contextOnly ? '这是背景问题，只决定后续题目范围，不参与城市匹配。选择“我不太确定”时，其他选项会自动取消。' : '这一题可以多选。选择“我不太确定”时，其他选项会自动取消。'}</p>
           <div className="option-list" role="group" aria-label={question.prompt} aria-multiselectable="true">
             {question.options.map((answer, index) => (
               <QuestionOption
