@@ -207,15 +207,19 @@ export function matchConfidence(posterior: Float64Array, evidenceCount: number, 
   // 弥散分布低于 5%，只有非常明确的候选才可能越过 90%。
   let calibrated: number;
   if (posterior.length >= 1000) {
-    // 县级候选池有数千个单位，p1 的绝对值很小，但相对均匀分布仍可能已经高出 5–12 倍。
-    // 这里用“相对均匀 Lift + top2 领先 + 覆盖度”单独校准，避免把县级单城把握压成 5%。
+    // 县级候选池有数千个单位。以下校准器来自 48 个县级留出目标的训练/测试拆分，
+    // 在留出集上的 ECE 约 0.05；Lift 下限用于防止完全弥散分布被稳定性误抬高。
+    const standardized = (value: number, center: number, scale: number) => (logit(value) - center) / scale;
+    const z = -1.6468547649390979
+      + 0.40115802648115656 * standardized(p1, -6.006592160730171, 0.35296528730831467)
+      + -0.7836850667682315 * standardized(concentration, -3.283992413631763, 0.49664637287618413)
+      + 0.4929730795402482 * standardized(stability, -2.8750575973870207, 2.7700995430889934)
+      + 0.5666058777912993 * standardized(coverage, 0.8969532707979154, 1.3810788998526327)
+      + 0.379537466363746 * standardized(top2Share, 0.12098198981954487, 0.10281691323957626);
     const lift = p1 / (1 / posterior.length);
-    const liftScore = Math.max(0, Math.min(1, (lift - 1) / 12));
-    const leadScore = Math.max(0, Math.min(1, (top2Share - 0.5) / 0.3));
-    calibrated = 0.02 + liftScore + 0.1 * leadScore + 0.02 * coverage;
-    calibrated = Math.max(0.01, Math.min(0.92, calibrated));
-    if (stability < 0.55) calibrated = Math.min(calibrated, 0.72);
-  } else if (posterior.length >= 100) {
+    const liftCap = Math.min(0.92, 0.03 + 0.075 * Math.max(0, lift - 1));
+    calibrated = Math.max(0.01, Math.min(0.92, liftCap, sigmoid(z)));
+    if (stability < 0.55) calibrated = Math.min(calibrated, 0.72);  } else if (posterior.length >= 100) {
     // 全球与地级市候选有数百个，p1 绝对值很小。这里使用 96 个全球留出目标、
     // 48/48 训练测试拆分得到的保守校准器，输入仍只来自当前后验与证据覆盖。
     // 测试集 ECE 约 0.10；为避免在证据结构尚不支持时误报 90%，该模式最高封顶 88%。
