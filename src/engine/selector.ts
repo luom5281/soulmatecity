@@ -197,11 +197,14 @@ export function selectNextQuestion(
     return score;
   };
   const cityScope = cities[0]?.scope ?? 'global';
-  const eligibleQuestions = questions
+  const anchor = state.history.length === 0
+    ? questions.find((question) => question.anchor && !asked.has(question.id) && (!question.scopes?.length || question.scopes.includes(cityScope)))
+    : undefined;
+  const eligibleQuestions = anchor ? [anchor] : questions
     .filter((question) => !question.scopes?.length || question.scopes.includes(cityScope))
     .filter((question) => !asked.has(question.id))
-    .filter((question) => !question.requires?.length || question.requires.some((feature) => (state.preference.weight[feature] ?? 0) > 0 || state.evidenceFeatures.includes(feature)));
-  // 最近几局见过的题先进入冷却池；只有新鲜题不足时，才允许旧题回到候选。
+    .filter((question) => !question.requires?.length || question.requires.some((feature) => (state.preference.weight[feature] ?? 0) > 0 || state.evidenceFeatures.includes(feature)))
+    .filter((question) => !question.requiresAnswers?.length || question.requiresAnswers.some((answerId) => state.history.some((record) => record.answerIds.includes(answerId))));  // 最近几局见过的题先进入冷却池；只有新鲜题不足时，才允许旧题回到候选。
   const freshQuestions = eligibleQuestions.filter((question) => !recentCounts.has(question.id));
   const candidateQuestions = freshQuestions.length >= 8 ? freshQuestions : eligibleQuestions;
   const candidatesByDiscrimination = candidateQuestions

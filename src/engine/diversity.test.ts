@@ -35,11 +35,17 @@ function session(seed: number, steps: number) {
 }
 
 describe('自适应题库多样性', () => {
-  it('不同随机种子不会总是选择同一道开场题', () => {
-    const firstQuestions = new Set(Array.from({ length: 24 }, (_, index) => selectNextQuestion(createInitialState(cities), cities, questions, [], index * 97)?.id));
-    expect(firstQuestions.size).toBeGreaterThanOrEqual(6);
+  it('生活阶段锚题固定先问，之后的开场方向随种子变化', () => {
+    const nextQuestions = new Set<string | undefined>();
+    for (let index = 0; index < 24; index += 1) {
+      const initial = createInitialState(cities);
+      const anchor = selectNextQuestion(initial, cities, questions, [], index * 97);
+      expect(anchor?.id).toBe('context-life-focus');
+      const contextState = applyAnswers(initial, cities, anchor!, [anchor!.options[0]]);
+      nextQuestions.add(selectNextQuestion(contextState, cities, questions, contextState.answeredIds, index * 97)?.id);
+    }
+    expect(nextQuestions.size).toBeGreaterThanOrEqual(6);
   });
-
   it('不同回合的题目组合有明显变化', () => {
     const runs = Array.from({ length: 5 }, (_, index) => session(index * 1237, 12));
     for (const run of runs) expect(new Set(run).size).toBe(run.length);

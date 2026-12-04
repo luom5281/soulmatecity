@@ -58,6 +58,11 @@ describe('题库 v3', () => {
     }
   });
 
+  it('生活阶段背景题存在且标记为锚题', () => {
+    const anchors = questions.filter((question) => question.anchor);
+    expect(anchors.map((question) => question.id)).toEqual(['context-life-focus']);
+    expect(anchors[0].contextOnly).toBe(true);
+  });
   it('县级专项题只在县级单位模式可用', () => {
     const countyQuestions = questions.filter((question) => question.id.startsWith('local-'));
     expect(countyQuestions.length).toBeGreaterThan(60);

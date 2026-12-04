@@ -272,21 +272,24 @@ export function applyAnswers(state: MatchState, cities: City[], question: Questi
   if (answers.length === 0) return state;
   const normalized = normalizeQuestionAnswers(question);
   const effectiveAnswers = normalized.filter((answer) => answers.some((selected) => selected.id === answer.id));
-  const informative = effectiveAnswers.some((answer) => answer.signals.length > 0);
-  const selectedFeatures = answerFeatures(effectiveAnswers);
-  const preference = mergePreference(state.preference, effectiveAnswers);
-  const posterior = posteriorForPreference(preference, cities, state.featureStats);
+  const contextOnly = question.contextOnly === true;
+  const informative = !contextOnly && effectiveAnswers.some((answer) => answer.signals.length > 0);
+  const selectedFeatures = contextOnly ? [] : answerFeatures(effectiveAnswers);
+  const preference = contextOnly ? copyPreference(state.preference) : mergePreference(state.preference, effectiveAnswers);
+  const posterior = contextOnly ? copyPosterior(state.posterior) : posteriorForPreference(preference, cities, state.featureStats);
   const evidenceCount = state.evidenceCount + (informative ? 1 : 0);
   const evidenceFeatures = [...new Set([...state.evidenceFeatures, ...selectedFeatures])];
-  const stability = evidenceCount >= 20 ? estimateStability(preference, cities, state.featureStats, evidenceCount * 104729) : 0.5;
-  let topIndex = 0;
-  for (let index = 1; index < posterior.length; index += 1) if (posterior[index] > posterior[topIndex]) topIndex = index;
-  const topQuality = cities[topIndex]?.dataQuality?.score ?? (cities[0]?.scope === 'cn-county' ? 0.55 : 0.8);
-  const calibrated = matchConfidence(posterior, evidenceCount, evidenceFeatures, stability, topQuality);
-  // 证据不足时不要把单题造成的偶然领先显示成高把握；超过 20 题后允许置信度随覆盖度缓慢修正。
-  const grounded = calibrated * (0.18 + 0.82 * Math.min(1, evidenceCount / 36));
-  const confidence = evidenceCount >= 12 ? Math.max(grounded, state.confidence) : grounded;
-  const history = [...state.history, {
+  let confidence = state.confidence;
+  if (!contextOnly) {
+    const stability = evidenceCount >= 20 ? estimateStability(preference, cities, state.featureStats, evidenceCount * 104729) : 0.5;
+    let topIndex = 0;
+    for (let index = 1; index < posterior.length; index += 1) if (posterior[index] > posterior[topIndex]) topIndex = index;
+    const topQuality = cities[topIndex]?.dataQuality?.score ?? (cities[0]?.scope === 'cn-county' ? 0.55 : 0.8);
+    const calibrated = matchConfidence(posterior, evidenceCount, evidenceFeatures, stability, topQuality);
+    // 证据不足时不要把单题造成的偶然领先显示成高把握；超过 12 个有效线索后保持单调。
+    const grounded = calibrated * (0.18 + 0.82 * Math.min(1, evidenceCount / 36));
+    confidence = evidenceCount >= 12 ? Math.max(grounded, state.confidence) : grounded;
+  }  const history = [...state.history, {
     questionId: question.id,
     answerIds: answers.map((answer) => answer.id),
     informative,

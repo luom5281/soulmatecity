@@ -227,6 +227,9 @@ export interface Question {
   options: Answer[];
   requires?: FeatureKey[];
   scopes?: CityScope[];
+  requiresAnswers?: string[];
+  anchor?: boolean;
+  contextOnly?: boolean;
 }
 
 export interface RankedCity {

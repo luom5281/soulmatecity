@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import type { City, CityFeatures, Question } from '../types';
 import { FEATURE_KEYS } from '../types';
-import { applyAnswer, createInitialState } from './matcher';
+import { applyAnswer, applyAnswers, createInitialState } from './matcher';
 import { selectNextQuestion } from './selector';
 
 function features(overrides: Partial<CityFeatures> = {}): CityFeatures {
@@ -110,6 +110,30 @@ describe('自适应选题', () => {
     expect(selectNextQuestion(anchored, cities, [conditional], ['water-anchor'])).not.toBeNull();
   });
 
+  it('背景锚题先出现，且只放行对应人生阶段的题', () => {
+    const anchor: Question = {
+      ...questions[0],
+      id: 'context-anchor',
+      facet: '背景锚题',
+      anchor: true,
+      contextOnly: true,
+      options: [
+        { id: 'context-a', label: '个人阶段', signals: [{ feature: 'opportunity', target: 0.6, weight: 0.1 }] },
+        { id: 'context-b', label: '伴侣阶段', signals: [{ feature: 'familyFriendly', target: 0.6, weight: 0.1 }] },
+        { id: 'context-c', label: '家庭照护', signals: [{ feature: 'safety', target: 0.6, weight: 0.1 }] },
+        { id: 'context-d', label: '我不太确定', signals: [] },
+      ],
+    };
+    const soloOnly: Question = { ...questions[0], id: 'solo-only', facet: '个人阶段题', requiresAnswers: ['context-a'] };
+    const careOnly: Question = { ...questions[0], id: 'care-only', facet: '家庭阶段题', requiresAnswers: ['context-c'] };
+    const initial = createInitialState(cities);
+    expect(selectNextQuestion(initial, cities, [anchor, soloOnly, careOnly], [])?.id).toBe('context-anchor');
+    const contextState = applyAnswers(initial, cities, anchor, [anchor.options[0]]);
+    expect(contextState.evidenceCount).toBe(0);
+    expect(Array.from(contextState.posterior)).toEqual(Array.from(initial.posterior));
+    const next = selectNextQuestion(contextState, cities, [anchor, soloOnly, careOnly], ['context-anchor']);
+    expect(next?.id).toBe('solo-only');
+  });
   it('县级专项题不会进入全球或地级市模式', () => {
     const countyOnly: Question = { ...questions[0], id: 'county-only', scopes: ['cn-county'] };
     const globalState = createInitialState(cities);

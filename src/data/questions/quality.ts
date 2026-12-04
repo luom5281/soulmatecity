@@ -99,6 +99,29 @@ const lowInformationQuestionIds = [
 export const excludedQuestionIds = new Set([...userRejectedQuestionIds, ...lowInformationQuestionIds]);
 
 // 这些题只有在前面已经识别出相关环境、产业或生活条件后才允许出现。
+export const questionAnswerRequirements: Record<string, string[]> = {
+  'life-single-social-routine': ['context-life-focus-a'],
+  'life-partner-home-space': ['context-life-focus-b'],
+  'life-partner-commute-balance': ['context-life-focus-b'],
+  'life-partner-dual-career': ['context-life-focus-b'],
+  'life-parenting-childcare': ['context-life-focus-c'],
+  'life-parenting-school-route': ['context-life-focus-c'],
+  'life-parenting-play-space': ['context-life-focus-c'],
+  'life-parenting-independent-travel': ['context-life-focus-c'],
+  'life-caregiving-proximity': ['context-life-focus-c'],
+  'life-caregiving-medical-access': ['context-life-focus-c'],
+  'life-caregiving-home-design': ['context-life-focus-c'],
+  'life-career-family-tradeoff': ['context-life-focus-b', 'context-life-focus-c'],
+  'life-education-weight': ['context-life-focus-c'],
+  'life-aging-in-place': ['context-life-focus-c'],
+  'life-family-expansion': ['context-life-focus-b', 'context-life-focus-c'],
+  'life-career-family-time-choice': ['context-life-focus-b', 'context-life-focus-c'],
+  'life-education-care-support': ['context-life-focus-c'],
+  'local-life-aging-care': ['context-life-focus-c'],
+  'local-life-young-adult': ['context-life-focus-a'],
+  'high-life-stage-career-start': ['context-life-focus-a'],
+  'high-life-stage-retire-pace': ['context-life-focus-c'],
+};
 export const questionRequirements: Record<string, FeatureKey[]> = {
   'geography-coast-walk': ['coastal'],
   'geography-sea-air': ['coastal'],
@@ -156,10 +179,12 @@ export function applyQuestionQuality(questions: Question[]): Question[] {
     .filter((question) => !excludedQuestionIds.has(question.id))
     .map((question) => {
       const requires = questionRequirements[question.id];
+      const requiresAnswers = questionAnswerRequirements[question.id];
       const scopes = question.id.startsWith('local-') ? countyOnlyScopes : undefined;
       return {
         ...question,
         ...(requires ? { requires } : {}),
+        ...(requiresAnswers ? { requiresAnswers } : {}),
         ...(scopes ? { scopes } : {}),
       };
     });
