@@ -446,7 +446,7 @@ export const curatedIdentityQuestions: Question[] = [
       signals: [signal('opportunity', 0.9, 0.82), signal('urbanIntensity', 0.78, 0.72), signal('openness', 0.72, 0.68)],
     },
     {
-      label: '较低生活成本，靠近自然且日常不需要挤',
+      label: '较低生活成本，靠近自然且通勤宽松',
       description: '住房压力较小，通勤短，附近有山水、公园或开放乡野可以频繁使用。',
       signals: [signal('affordability', 0.9, 0.82), signal('natureAccess', 0.82, 0.76), signal('quietness', 0.78, 0.72)],
     },

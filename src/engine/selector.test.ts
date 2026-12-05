@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import type { City, CityFeatures, Question } from '../types';
 import { FEATURE_KEYS } from '../types';
 import { applyAnswer, applyAnswers, createInitialState } from './matcher';
-import { selectNextQuestion } from './selector';
+import { questionDiscrimination, selectNextQuestion } from './selector';
 
 function features(overrides: Partial<CityFeatures> = {}): CityFeatures {
   return { ...(Object.fromEntries(FEATURE_KEYS.map((key) => [key, 0.5])) as CityFeatures), ...overrides };
@@ -70,6 +70,23 @@ describe('自适应选题', () => {
   it('从第一题起就能选出题目', () => {
     const state = createInitialState(cities);
     expect(selectNextQuestion(state, cities, questions, [])).not.toBeNull();
+  });
+
+  it('跨特征选项不能被误判为零区分度', () => {
+    const state = createInitialState(cities);
+    const posterior = new Float64Array(cities.length);
+    posterior.fill(1 / cities.length);
+    const subset = { cities, posterior };
+    const diverse: Question = {
+      id: 'diverse-options', type: 'choice', category: 'geography', facet: '自然边界', prompt: '你想住在哪种自然边界附近？',
+      options: [
+        { id: 'sea', label: '海边', signals: [{ feature: 'coastal', target: 0.9, weight: 1 }] },
+        { id: 'mountain', label: '山地', signals: [{ feature: 'mountain', target: 0.9, weight: 1 }] },
+        { id: 'city', label: '城市中心', signals: [{ feature: 'urbanIntensity', target: 0.9, weight: 1 }] },
+        { id: 'unsure', label: '我不太确定', signals: [] },
+      ],
+    };
+    expect(questionDiscrimination(state, subset, diverse)).toBeGreaterThan(0.05);
   });
 
   it('不重复已问题目', () => {

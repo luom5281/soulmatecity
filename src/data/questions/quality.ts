@@ -96,7 +96,92 @@ const lowInformationQuestionIds = [
   ...Array.from({ length: 30 }, (_, index) => `sym-${String(index + 1).padStart(3, '0')}`),
 ];
 
-export const excludedQuestionIds = new Set([...userRejectedQuestionIds, ...lowInformationQuestionIds]);
+
+// 这些题的选项把一种生活方式写成积极、另一种写成消极，或者用“需要 / 不需要”制造价值优劣。
+// 它们会给玩家明显的社会赞许暗示，无法作为城市偏好证据，因此退出正式题库。
+const valenceMismatchQuestionIds = [
+  'economy-avoid-culture-family',
+  'economy-avoid-green-transit',
+  'economy-avoid-heavy-base',
+  'economy-avoid-openness-cost',
+  'economy-avoid-speed-season',
+  'economy-avoid-tourism-campus',
+  'governance-avoid-green-water',
+  'governance-avoid-heritage-adaptation',
+  'governance-avoid-industry-market-nature',
+  'governance-avoid-open-opportunity',
+  'governance-avoid-planning-density',
+  'governance-avoid-protection-festival',
+  'governance-avoid-transit-walk',
+  'networks-avoid-community-diversity',
+  'networks-avoid-density-safety',
+  'networks-avoid-museum-festival',
+  'networks-avoid-port-tech',
+  'networks-avoid-tourism-campus',
+  'daily-active-travel-mode',
+  'daily-green-indie-weekend',
+  'daily-neighborhood-family-weekend',
+  'daily-night-public-space-safety',
+  'daily-pace-intensity-food-simple',
+  'life-cafe-cycling-routine',
+  'life-education-care-support',
+  'life-public-space-walk',
+  'life-quiet-neighbor-contact',
+  'life-weekend-green-food',
+  'life-career-family-time-choice',
+  'society-community-green-night',
+  'society-community-quiet-walk',
+  'society-community-transit-link',
+  'society-different-family-contact',
+  'society-neighbor-mutual-aid-night',
+  'society-public-space-stranger-contact',
+  'round3-networks-regional-link',
+  'life-career-community-contact',
+  'geography-water-level',
+  'daily-market-walk-food-trip',
+];
+
+
+// 题目审校后移除：这些题只问通用设施、单栋建筑、同城细节或个人行为，
+// 不能稳定对应城市画像，且大多可以用更有区分度的原型题替代。
+const genericDetailQuestionIds = [
+  'climate-heat-adaptation',
+  'climate-home-ventilation',
+  'climate-winter-sun',
+  'geography-outdoor-terrain',
+  'geography-varied-landforms',
+  'geography-coast-activity',
+  'high-geo-island-advanced',
+  'urban-form-public-space-routine',
+  'urban-form-parking-space',
+  'architecture-city-color',
+  'architecture-modern-public-building',
+  'architecture-rooftop-form',
+  'architecture-street-wall-variation',
+  'local-arch-shopfront-opening',
+  'curated-history-museum-room',
+  'local-history-hall-reuse',
+  'local-history-memory-story',
+  'curated-culture-performance-room',
+  'curated-culture-rainy-day',
+  'daily-family-dining',
+  'daily-family-night-out',
+  'daily-family-weekend',
+  'daily-cafe-work-routine',
+  'daily-breakfast-walk-sacrifice',
+  'society-community-event-forms',
+  'society-community-volunteer',
+  'curated-symbol-slogan-style',
+  'local-symbols-souvenir-clue',
+  'life-housing-outdoor-extension',
+  'life-housing-area-location',
+  'round2-life-future-base',
+  'round2-life-work-life',
+  'round3-symbol-postcard-scene',
+  'round3-culture-cultural-night',
+];
+
+export const excludedQuestionIds = new Set([...userRejectedQuestionIds, ...lowInformationQuestionIds, ...valenceMismatchQuestionIds, ...genericDetailQuestionIds]);
 
 // 这些题只有在前面已经识别出相关环境、产业或生活条件后才允许出现。
 export const questionAnswerRequirements: Record<string, string[]> = {

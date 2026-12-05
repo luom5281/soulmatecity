@@ -7747,7 +7747,7 @@
     "longitude": 80.27847,
     "population": 6599000,
     "profileLevel": "curated",
-    "summary": "金奈的公开定位是“印度泰米尔纳德邦首府”。公开资料记录人口约6,599,000，面积约426,830,040平方公里。扩展画像把滨水日常、区域枢纽、交通枢纽、港口经济列为相对突出的城市基因线索。",
+    "summary": "金奈的公开定位是“印度泰米尔纳德邦首府”。公开资料记录人口约6,599,000，面积约426.83平方公里。扩展画像把滨水日常、区域枢纽、交通枢纽、港口经济列为相对突出的城市基因线索。",
     "highlights": [
       "城市基因中滨水日常的线索较突出",
       "城市基因中区域枢纽的线索较突出",
@@ -7837,7 +7837,7 @@
     ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ripon%20Building%20aerial%20view.jpg",
     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Ripon%20Building%20aerial%20view.jpg",
-    "area": 426830040,
+    "area": 426.83,
     "website": "https://chennaicorporation.gov.in/",
     "wikidataId": "Q1352",
     "climate": {
@@ -7877,7 +7877,7 @@
       "治理：公共空间、绿色治理",
       "符号网络：公共交通、区域枢纽"
     ],
-    "narrative": "金奈在 Wikidata 中的简要描述为“印度泰米尔纳德邦首府”。公开资料记录人口约6,599,000，面积约426,830,040平方公里。关键词与结构化字段共同显示，滨水日常、区域枢纽、交通枢纽是这座城市较突出的基因线索。",
+    "narrative": "金奈在 Wikidata 中的简要描述为“印度泰米尔纳德邦首府”。公开资料记录人口约6,599,000，面积约426.83平方公里。关键词与结构化字段共同显示，滨水日常、区域枢纽、交通枢纽是这座城市较突出的基因线索。",
     "derivedProfile": "global-proxy-v2"
   },
   {
@@ -14184,7 +14184,7 @@
     "longitude": 13.23432,
     "population": 2487444,
     "profileLevel": "derived",
-    "summary": "罗安达的公开定位是“安哥拉共和国的首都”。公开资料记录人口约2,487,444，面积约113,000,000平方公里。扩展画像把交通枢纽、滨水日常、公共空间、城市辨识度列为相对突出的城市基因线索。",
+    "summary": "罗安达的公开定位是“安哥拉共和国的首都”。公开资料记录人口约2,487,444，面积约113平方公里。扩展画像把交通枢纽、滨水日常、公共空间、城市辨识度列为相对突出的城市基因线索。",
     "highlights": [
       "城市基因中交通枢纽的线索较突出",
       "城市基因中滨水日常的线索较突出",
@@ -14273,7 +14273,7 @@
     ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Luanda%20feb09%20ost01.jpg",
     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Luanda%20feb09%20ost01.jpg",
-    "area": 113000000,
+    "area": 113,
     "wikidataId": "Q3897",
     "climate": {
       "meanTemp": 25.476,
@@ -14312,7 +14312,7 @@
       "治理：公共空间、历史保护",
       "符号网络：公共交通、交通枢纽"
     ],
-    "narrative": "罗安达在 Wikidata 中的简要描述为“安哥拉共和国的首都”。公开资料记录人口约2,487,444，面积约113,000,000平方公里。关键词与结构化字段共同显示，交通枢纽、滨水日常、公共空间是这座城市较突出的基因线索。",
+    "narrative": "罗安达在 Wikidata 中的简要描述为“安哥拉共和国的首都”。公开资料记录人口约2,487,444，面积约113平方公里。关键词与结构化字段共同显示，交通枢纽、滨水日常、公共空间是这座城市较突出的基因线索。",
     "derivedProfile": "global-proxy-v2"
   },
   {
@@ -15180,7 +15180,7 @@
     "longitude": 7.49508,
     "population": 1693400,
     "profileLevel": "derived",
-    "summary": "阿布贾的公开定位是“尼日利亚首都”。公开资料记录人口约1,693,400，面积约713,000,000平方公里。扩展画像把公共空间、交通枢纽、城市辨识度、现代新区列为相对突出的城市基因线索。",
+    "summary": "阿布贾的公开定位是“尼日利亚首都”。公开资料记录人口约1,693,400，面积约713平方公里。扩展画像把公共空间、交通枢纽、城市辨识度、现代新区列为相对突出的城市基因线索。",
     "highlights": [
       "城市基因中公共空间的线索较突出",
       "城市基因中交通枢纽的线索较突出",
@@ -15270,7 +15270,7 @@
     ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20National%20Assembly%20Globe.jpg",
     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:The%20National%20Assembly%20Globe.jpg",
-    "area": 713000000,
+    "area": 713,
     "website": "https://fcta.gov.ng/",
     "wikidataId": "Q3787",
     "climate": {
@@ -15310,7 +15310,7 @@
       "治理：公共空间、历史保护",
       "符号网络：公共交通、交通枢纽"
     ],
-    "narrative": "阿布贾在 Wikidata 中的简要描述为“尼日利亚首都”。公开资料记录人口约1,693,400，面积约713,000,000平方公里。关键词与结构化字段共同显示，公共空间、交通枢纽、城市辨识度是这座城市较突出的基因线索。",
+    "narrative": "阿布贾在 Wikidata 中的简要描述为“尼日利亚首都”。公开资料记录人口约1,693,400，面积约713平方公里。关键词与结构化字段共同显示，公共空间、交通枢纽、城市辨识度是这座城市较突出的基因线索。",
     "derivedProfile": "global-proxy-v2"
   },
   {
@@ -16602,7 +16602,7 @@
     "longitude": 98.66667,
     "population": 2109330,
     "profileLevel": "derived",
-    "summary": "棉兰的公开定位是“印尼苏门答腊省城市”。公开资料记录人口约2,109,330，面积约265,100,000平方公里。扩展画像把公共空间、交通枢纽、城市辨识度、区域枢纽列为相对突出的城市基因线索。",
+    "summary": "棉兰的公开定位是“印尼苏门答腊省城市”。公开资料记录人口约2,109,330，面积约265.1平方公里。扩展画像把公共空间、交通枢纽、城市辨识度、区域枢纽列为相对突出的城市基因线索。",
     "highlights": [
       "城市基因中公共空间的线索较突出",
       "城市基因中交通枢纽的线索较突出",
@@ -16692,7 +16692,7 @@
     ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Medan%20city%202019%20%28cropped%29.jpg",
     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Medan%20city%202019%20%28cropped%29.jpg",
-    "area": 265100000,
+    "area": 265.1,
     "website": "https://portal.medan.go.id/",
     "wikidataId": "Q5972",
     "climate": {
@@ -16732,7 +16732,7 @@
       "治理：公共空间、历史保护",
       "符号网络：公共交通、交通枢纽"
     ],
-    "narrative": "棉兰在 Wikidata 中的简要描述为“印尼苏门答腊省城市”。公开资料记录人口约2,109,330，面积约265,100,000平方公里。关键词与结构化字段共同显示，公共空间、交通枢纽、城市辨识度是这座城市较突出的基因线索。",
+    "narrative": "棉兰在 Wikidata 中的简要描述为“印尼苏门答腊省城市”。公开资料记录人口约2,109,330，面积约265.1平方公里。关键词与结构化字段共同显示，公共空间、交通枢纽、城市辨识度是这座城市较突出的基因线索。",
     "derivedProfile": "global-proxy-v2"
   },
   {
@@ -16890,7 +16890,7 @@
     "longitude": -1.53388,
     "population": 2453496,
     "profileLevel": "derived",
-    "summary": "瓦加杜古的公开定位是“布吉納法索首都”。公开资料记录人口约2,453,496，面积约219,300,000平方公里。扩展画像把交通枢纽、公共空间、城市辨识度、现代新区列为相对突出的城市基因线索。",
+    "summary": "瓦加杜古的公开定位是“布吉納法索首都”。公开资料记录人口约2,453,496，面积约219.3平方公里。扩展画像把交通枢纽、公共空间、城市辨识度、现代新区列为相对突出的城市基因线索。",
     "highlights": [
       "城市基因中交通枢纽的线索较突出",
       "城市基因中公共空间的线索较突出",
@@ -16980,7 +16980,7 @@
     ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Monument%20aux%20h%C3%A9ros%20nationaux%20-%20Ouagadougou%20-%202024.jpg",
     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Monument%20aux%20h%C3%A9ros%20nationaux%20-%20Ouagadougou%20-%202024.jpg",
-    "area": 219300000,
+    "area": 219.3,
     "website": "https://mairie-ouaga.bf/accueil",
     "wikidataId": "Q3777",
     "climate": {
@@ -17020,7 +17020,7 @@
       "治理：公共空间、历史保护",
       "符号网络：公共交通、交通枢纽"
     ],
-    "narrative": "瓦加杜古在 Wikidata 中的简要描述为“布吉納法索首都”。公开资料记录人口约2,453,496，面积约219,300,000平方公里。关键词与结构化字段共同显示，交通枢纽、公共空间、城市辨识度是这座城市较突出的基因线索。",
+    "narrative": "瓦加杜古在 Wikidata 中的简要描述为“布吉納法索首都”。公开资料记录人口约2,453,496，面积约219.3平方公里。关键词与结构化字段共同显示，交通枢纽、公共空间、城市辨识度是这座城市较突出的基因线索。",
     "derivedProfile": "global-proxy-v2"
   },
   {
@@ -18888,7 +18888,7 @@
     "longitude": 27.47938,
     "population": 1786397,
     "profileLevel": "derived",
-    "summary": "卢本巴希的公开定位是“刚果民主共和国城市”。公开资料记录人口约1,786,397，面积约747,000,000平方公里。扩展画像把公共空间、交通枢纽、城市辨识度、区域枢纽列为相对突出的城市基因线索。",
+    "summary": "卢本巴希的公开定位是“刚果民主共和国城市”。公开资料记录人口约1,786,397，面积约747平方公里。扩展画像把公共空间、交通枢纽、城市辨识度、区域枢纽列为相对突出的城市基因线索。",
     "highlights": [
       "城市基因中公共空间的线索较突出",
       "城市基因中交通枢纽的线索较突出",
@@ -18978,7 +18978,7 @@
     ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Downtown%20Lubumbashi%2C%20Democratic%20Republic%20of%20the%20Congo%20-%2020061130.jpg",
     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Downtown%20Lubumbashi%2C%20Democratic%20Republic%20of%20the%20Congo%20-%2020061130.jpg",
-    "area": 747000000,
+    "area": 747,
     "website": "https://villedelubumbashi.gouv.cd/",
     "wikidataId": "Q187593",
     "climate": {
@@ -19018,7 +19018,7 @@
       "治理：公共空间、历史保护",
       "符号网络：公共交通、交通枢纽"
     ],
-    "narrative": "卢本巴希在 Wikidata 中的简要描述为“刚果民主共和国城市”。公开资料记录人口约1,786,397，面积约747,000,000平方公里。关键词与结构化字段共同显示，公共空间、交通枢纽、城市辨识度是这座城市较突出的基因线索。",
+    "narrative": "卢本巴希在 Wikidata 中的简要描述为“刚果民主共和国城市”。公开资料记录人口约1,786,397，面积约747平方公里。关键词与结构化字段共同显示，公共空间、交通枢纽、城市辨识度是这座城市较突出的基因线索。",
     "derivedProfile": "global-proxy-v2"
   },
   {
@@ -19601,7 +19601,7 @@
     "longitude": 1.22154,
     "population": 2188376,
     "profileLevel": "derived",
-    "summary": "洛美的公开定位是“多哥首都”。公开资料记录人口约2,188,376，面积约90,000,000平方公里。扩展画像把交通枢纽、滨水日常、公共空间、城市辨识度列为相对突出的城市基因线索。",
+    "summary": "洛美的公开定位是“多哥首都”。公开资料记录人口约2,188,376，面积约90平方公里。扩展画像把交通枢纽、滨水日常、公共空间、城市辨识度列为相对突出的城市基因线索。",
     "highlights": [
       "城市基因中交通枢纽的线索较突出",
       "城市基因中滨水日常的线索较突出",
@@ -19690,7 +19690,7 @@
     ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Monuments%20de%20l%27ind%C3%A9pendance%20et%20Palais%20des%20congr%C3%A8s%20de%20Lom%C3%A9.jpg",
     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Monuments%20de%20l%27ind%C3%A9pendance%20et%20Palais%20des%20congr%C3%A8s%20de%20Lom%C3%A9.jpg",
-    "area": 90000000,
+    "area": 90,
     "wikidataId": "Q3792",
     "climate": {
       "meanTemp": 27.407,
@@ -19729,7 +19729,7 @@
       "治理：公共空间、历史保护",
       "符号网络：公共交通、交通枢纽"
     ],
-    "narrative": "洛美在 Wikidata 中的简要描述为“多哥首都”。公开资料记录人口约2,188,376，面积约90,000,000平方公里。关键词与结构化字段共同显示，交通枢纽、滨水日常、公共空间是这座城市较突出的基因线索。",
+    "narrative": "洛美在 Wikidata 中的简要描述为“多哥首都”。公开资料记录人口约2,188,376，面积约90平方公里。关键词与结构化字段共同显示，交通枢纽、滨水日常、公共空间是这座城市较突出的基因线索。",
     "derivedProfile": "global-proxy-v2"
   },
   {
@@ -20312,7 +20312,7 @@
     "longitude": 76.96612,
     "population": 959823,
     "profileLevel": "derived",
-    "summary": "哥印拜陀的公开定位是“印度泰米尔纳德邦城市”。公开资料记录人口约959,823，面积约246,750,000平方公里。扩展画像把公共空间、城市辨识度、交通枢纽、区域枢纽列为相对突出的城市基因线索。",
+    "summary": "哥印拜陀的公开定位是“印度泰米尔纳德邦城市”。公开资料记录人口约959,823，面积约246.75平方公里。扩展画像把公共空间、城市辨识度、交通枢纽、区域枢纽列为相对突出的城市基因线索。",
     "highlights": [
       "城市基因中公共空间的线索较突出",
       "城市基因中城市辨识度的线索较突出",
@@ -20402,7 +20402,7 @@
     ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Panoramic%20View%20of%20Coimbatore%20from%20Atop%20Marudhamalai%20Temple.jpg",
     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Panoramic%20View%20of%20Coimbatore%20from%20Atop%20Marudhamalai%20Temple.jpg",
-    "area": 246750000,
+    "area": 246.75,
     "website": "https://www.ccmc.gov.in/",
     "wikidataId": "Q9885",
     "climate": {
@@ -20442,7 +20442,7 @@
       "治理：公共空间、历史保护",
       "符号网络：公共交通、城市辨识度"
     ],
-    "narrative": "哥印拜陀在 Wikidata 中的简要描述为“印度泰米尔纳德邦城市”。公开资料记录人口约959,823，面积约246,750,000平方公里。关键词与结构化字段共同显示，公共空间、城市辨识度、交通枢纽是这座城市较突出的基因线索。",
+    "narrative": "哥印拜陀在 Wikidata 中的简要描述为“印度泰米尔纳德邦城市”。公开资料记录人口约959,823，面积约246.75平方公里。关键词与结构化字段共同显示，公共空间、城市辨识度、交通枢纽是这座城市较突出的基因线索。",
     "derivedProfile": "global-proxy-v2"
   },
   {
@@ -22458,7 +22458,7 @@
     "longitude": -0.1969,
     "population": 1782150,
     "profileLevel": "curated",
-    "summary": "阿克拉的公开定位是“加纳首都”。公开资料记录人口约1,782,150，面积约173,000,000平方公里。扩展画像把滨水日常、港口经济、交通枢纽、公共空间列为相对突出的城市基因线索。",
+    "summary": "阿克拉的公开定位是“加纳首都”。公开资料记录人口约1,782,150，面积约173平方公里。扩展画像把滨水日常、港口经济、交通枢纽、公共空间列为相对突出的城市基因线索。",
     "highlights": [
       "城市基因中滨水日常的线索较突出",
       "城市基因中港口经济的线索较突出",
@@ -22548,7 +22548,7 @@
     ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Accra%20town.jpg",
     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Accra%20town.jpg",
-    "area": 173000000,
+    "area": 173,
     "website": "https://ama.gov.gh",
     "wikidataId": "Q3761",
     "climate": {
@@ -22588,7 +22588,7 @@
       "治理：公共空间、历史保护",
       "符号网络：公共交通、交通枢纽"
     ],
-    "narrative": "阿克拉在 Wikidata 中的简要描述为“加纳首都”。公开资料记录人口约1,782,150，面积约173,000,000平方公里。关键词与结构化字段共同显示，滨水日常、港口经济、交通枢纽是这座城市较突出的基因线索。",
+    "narrative": "阿克拉在 Wikidata 中的简要描述为“加纳首都”。公开资料记录人口约1,782,150，面积约173平方公里。关键词与结构化字段共同显示，滨水日常、港口经济、交通枢纽是这座城市较突出的基因线索。",
     "derivedProfile": "global-proxy-v2"
   },
   {
@@ -24170,7 +24170,7 @@
     "longitude": 7.43879,
     "population": 760084,
     "profileLevel": "derived",
-    "summary": "卡杜纳的公开定位是“尼日利亚城市”。公开资料记录人口约760,084，面积约431,000,000平方公里。扩展画像把公共空间、城市辨识度、交通枢纽、现代新区列为相对突出的城市基因线索。",
+    "summary": "卡杜纳的公开定位是“尼日利亚城市”。公开资料记录人口约760,084，面积约431平方公里。扩展画像把公共空间、城市辨识度、交通枢纽、现代新区列为相对突出的城市基因线索。",
     "highlights": [
       "城市基因中公共空间的线索较突出",
       "城市基因中城市辨识度的线索较突出",
@@ -24260,7 +24260,7 @@
     ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kaduna%20River%2C%20Kaduna%20%28Nigeria%29%2C%202007.JPG",
     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Kaduna%20River%2C%20Kaduna%20%28Nigeria%29%2C%202007.JPG",
-    "area": 431000000,
+    "area": 431,
     "website": "http://www.kadunastate.gov.ng/",
     "wikidataId": "Q208318",
     "climate": {
@@ -24300,7 +24300,7 @@
       "治理：公共空间、历史保护",
       "符号网络：公共交通、城市辨识度"
     ],
-    "narrative": "卡杜纳在 Wikidata 中的简要描述为“尼日利亚城市”。公开资料记录人口约760,084，面积约431,000,000平方公里。关键词与结构化字段共同显示，公共空间、城市辨识度、交通枢纽是这座城市较突出的基因线索。",
+    "narrative": "卡杜纳在 Wikidata 中的简要描述为“尼日利亚城市”。公开资料记录人口约760,084，面积约431平方公里。关键词与结构化字段共同显示，公共空间、城市辨识度、交通枢纽是这座城市较突出的基因线索。",
     "derivedProfile": "global-proxy-v2"
   },
   {
@@ -25601,7 +25601,7 @@
     "longitude": 104.7458,
     "population": 1535952,
     "profileLevel": "derived",
-    "summary": "巨港的公开定位是“印尼南苏门答腊省城市”。公开资料记录人口约1,535,952，面积约374,030,000平方公里。扩展画像把公共空间、交通枢纽、城市辨识度、区域枢纽列为相对突出的城市基因线索。",
+    "summary": "巨港的公开定位是“印尼南苏门答腊省城市”。公开资料记录人口约1,535,952，面积约374.03平方公里。扩展画像把公共空间、交通枢纽、城市辨识度、区域枢纽列为相对突出的城市基因线索。",
     "highlights": [
       "城市基因中公共空间的线索较突出",
       "城市基因中交通枢纽的线索较突出",
@@ -25691,7 +25691,7 @@
     ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Montage%20of%20Palembang.jpg",
     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Montage%20of%20Palembang.jpg",
-    "area": 374030000,
+    "area": 374.03,
     "website": "https://www.palembang.go.id",
     "wikidataId": "Q8131",
     "climate": {
@@ -25731,7 +25731,7 @@
       "治理：公共空间、历史保护",
       "符号网络：公共交通、交通枢纽"
     ],
-    "narrative": "巨港在 Wikidata 中的简要描述为“印尼南苏门答腊省城市”。公开资料记录人口约1,535,952，面积约374,030,000平方公里。关键词与结构化字段共同显示，公共空间、交通枢纽、城市辨识度是这座城市较突出的基因线索。",
+    "narrative": "巨港在 Wikidata 中的简要描述为“印尼南苏门答腊省城市”。公开资料记录人口约1,535,952，面积约374.03平方公里。关键词与结构化字段共同显示，公共空间、交通枢纽、城市辨识度是这座城市较突出的基因线索。",
     "derivedProfile": "global-proxy-v2"
   },
   {
@@ -27741,7 +27741,7 @@
     "longitude": 32.58219,
     "population": 1680600,
     "profileLevel": "derived",
-    "summary": "坎帕拉的公开定位是“乌干达首都”。公开资料记录人口约1,680,600，面积约189,000,000平方公里。扩展画像把公共空间、交通枢纽、城市辨识度、现代新区列为相对突出的城市基因线索。",
+    "summary": "坎帕拉的公开定位是“乌干达首都”。公开资料记录人口约1,680,600，面积约189平方公里。扩展画像把公共空间、交通枢纽、城市辨识度、现代新区列为相对突出的城市基因线索。",
     "highlights": [
       "城市基因中公共空间的线索较突出",
       "城市基因中交通枢纽的线索较突出",
@@ -27831,7 +27831,7 @@
     ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/View%20from%207th%20floor%20on%20Crane%20Chambers%20at%20Kampala%20road%20-%20panoramio.jpg",
     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:View%20from%207th%20floor%20on%20Crane%20Chambers%20at%20Kampala%20road%20-%20panoramio.jpg",
-    "area": 189000000,
+    "area": 189,
     "website": "https://www.kcca.go.ug/",
     "wikidataId": "Q3894",
     "climate": {
@@ -27871,7 +27871,7 @@
       "治理：公共空间、历史保护",
       "符号网络：公共交通、交通枢纽"
     ],
-    "narrative": "坎帕拉在 Wikidata 中的简要描述为“乌干达首都”。公开资料记录人口约1,680,600，面积约189,000,000平方公里。关键词与结构化字段共同显示，公共空间、交通枢纽、城市辨识度是这座城市较突出的基因线索。",
+    "narrative": "坎帕拉在 Wikidata 中的简要描述为“乌干达首都”。公开资料记录人口约1,680,600，面积约189平方公里。关键词与结构化字段共同显示，公共空间、交通枢纽、城市辨识度是这座城市较突出的基因线索。",
     "derivedProfile": "global-proxy-v2"
   },
   {
@@ -28018,7 +28018,7 @@
   },
   {
     "id": "global-3390760",
-    "name": "李斯腓",
+    "name": "累西腓",
     "nameEn": "Recife",
     "country": "巴西",
     "countryCode": "BR",
@@ -28027,7 +28027,7 @@
     "longitude": -34.88111,
     "population": 1653461,
     "profileLevel": "curated",
-    "summary": "李斯腓的公开定位是“human settlement in Brazil”。公开资料记录人口约1,653,461。扩展画像把滨水日常、港口经济、公共空间、交通枢纽列为相对突出的城市基因线索。",
+    "summary": "累西腓的公开定位是“human settlement in Brazil”。公开资料记录人口约1,653,461。扩展画像把滨水日常、港口经济、公共空间、交通枢纽列为相对突出的城市基因线索。",
     "highlights": [
       "城市基因中滨水日常的线索较突出",
       "城市基因中港口经济的线索较突出",
@@ -28152,7 +28152,7 @@
       "治理：公共空间、绿色治理",
       "符号网络：公共交通、交通枢纽"
     ],
-    "narrative": "李斯腓在 Wikidata 中的简要描述为“human settlement in Brazil”。公开资料记录人口约1,653,461。关键词与结构化字段共同显示，滨水日常、港口经济、公共空间是这座城市较突出的基因线索。",
+    "narrative": "累西腓在 Wikidata 中的简要描述为“human settlement in Brazil”。公开资料记录人口约1,653,461。关键词与结构化字段共同显示，滨水日常、港口经济、公共空间是这座城市较突出的基因线索。",
     "derivedProfile": "global-proxy-v2"
   },
   {
@@ -28883,7 +28883,7 @@
     "longitude": 130.41667,
     "population": 1603043,
     "profileLevel": "curated",
-    "summary": "福冈的公开定位是“日本福岡縣的政令指定都市、福岡縣首府”。公开资料记录人口约1,603,043，面积约340,030,000平方公里。扩展画像把区域枢纽、公共空间、滨水日常、交通枢纽列为相对突出的城市基因线索。",
+    "summary": "福冈的公开定位是“日本福岡縣的政令指定都市、福岡縣首府”。公开资料记录人口约1,603,043，面积约340.03平方公里。扩展画像把区域枢纽、公共空间、滨水日常、交通枢纽列为相对突出的城市基因线索。",
     "highlights": [
       "城市基因中区域枢纽的线索较突出",
       "城市基因中公共空间的线索较突出",
@@ -28973,7 +28973,7 @@
     ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hakata%20Port%20from%20Fukuoka%20Tower.jpg",
     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Hakata%20Port%20from%20Fukuoka%20Tower.jpg",
-    "area": 340030000,
+    "area": 340.03,
     "website": "https://www.city.fukuoka.lg.jp/",
     "wikidataId": "Q26600",
     "climate": {
@@ -29013,7 +29013,7 @@
       "治理：公共空间、绿色治理",
       "符号网络：公共交通、区域枢纽"
     ],
-    "narrative": "福冈在 Wikidata 中的简要描述为“日本福岡縣的政令指定都市、福岡縣首府”。公开资料记录人口约1,603,043，面积约340,030,000平方公里。关键词与结构化字段共同显示，区域枢纽、公共空间、滨水日常是这座城市较突出的基因线索。",
+    "narrative": "福冈在 Wikidata 中的简要描述为“日本福岡縣的政令指定都市、福岡縣首府”。公开资料记录人口约1,603,043，面积约340.03平方公里。关键词与结构化字段共同显示，区域枢纽、公共空间、滨水日常是这座城市较突出的基因线索。",
     "derivedProfile": "global-proxy-v2"
   },
   {
@@ -31039,7 +31039,7 @@
     "longitude": 31.05337,
     "population": 2150000,
     "profileLevel": "derived",
-    "summary": "哈拉雷的公开定位是“津巴布韦的首都”。公开资料记录人口约2,150,000，面积约960,600,000平方公里。扩展画像把交通枢纽、公共空间、城市辨识度、现代新区列为相对突出的城市基因线索。",
+    "summary": "哈拉雷的公开定位是“津巴布韦的首都”。公开资料记录人口约2,150,000，面积约960.6平方公里。扩展画像把交通枢纽、公共空间、城市辨识度、现代新区列为相对突出的城市基因线索。",
     "highlights": [
       "城市基因中交通枢纽的线索较突出",
       "城市基因中公共空间的线索较突出",
@@ -31129,7 +31129,7 @@
     ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Harare%20skyline.jpg",
     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Harare%20skyline.jpg",
-    "area": 960600000,
+    "area": 960.6,
     "website": "http://hararecity.co.zw",
     "wikidataId": "Q3921",
     "climate": {
@@ -31169,7 +31169,7 @@
       "治理：公共空间、历史保护",
       "符号网络：公共交通、交通枢纽"
     ],
-    "narrative": "哈拉雷在 Wikidata 中的简要描述为“津巴布韦的首都”。公开资料记录人口约2,150,000，面积约960,600,000平方公里。关键词与结构化字段共同显示，交通枢纽、公共空间、城市辨识度是这座城市较突出的基因线索。",
+    "narrative": "哈拉雷在 Wikidata 中的简要描述为“津巴布韦的首都”。公开资料记录人口约2,150,000，面积约960.6平方公里。关键词与结构化字段共同显示，交通枢纽、公共空间、城市辨识度是这座城市较突出的基因线索。",
     "derivedProfile": "global-proxy-v2"
   },
   {
@@ -34173,7 +34173,7 @@
     "longitude": 85.3206,
     "population": 845767,
     "profileLevel": "curated",
-    "summary": "加德满的公开定位是“尼泊尔首都”。公开资料记录人口约845,767，面积约49,450,000平方公里。扩展画像把公共空间、交通枢纽、城市辨识度、现代新区列为相对突出的城市基因线索。",
+    "summary": "加德满的公开定位是“尼泊尔首都”。公开资料记录人口约845,767，面积约49.45平方公里。扩展画像把公共空间、交通枢纽、城市辨识度、现代新区列为相对突出的城市基因线索。",
     "highlights": [
       "城市基因中公共空间的线索较突出",
       "城市基因中交通枢纽的线索较突出",
@@ -34263,7 +34263,7 @@
     ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kathmandu%20Avion%2001.JPG",
     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Kathmandu%20Avion%2001.JPG",
-    "area": 49450000,
+    "area": 49.45,
     "website": "https://kathmandu.gov.np/",
     "wikidataId": "Q3037",
     "climate": {
@@ -34303,7 +34303,7 @@
       "治理：公共空间、绿色治理",
       "符号网络：公共交通、城市辨识度"
     ],
-    "narrative": "加德满在 Wikidata 中的简要描述为“尼泊尔首都”。公开资料记录人口约845,767，面积约49,450,000平方公里。关键词与结构化字段共同显示，公共空间、交通枢纽、城市辨识度是这座城市较突出的基因线索。",
+    "narrative": "加德满在 Wikidata 中的简要描述为“尼泊尔首都”。公开资料记录人口约845,767，面积约49.45平方公里。关键词与结构化字段共同显示，公共空间、交通枢纽、城市辨识度是这座城市较突出的基因线索。",
     "derivedProfile": "global-proxy-v2"
   },
   {
@@ -36035,7 +36035,7 @@
     "longitude": 47.53613,
     "population": 1275207,
     "profileLevel": "derived",
-    "summary": "塔那那利佛的公开定位是“马达加斯加首都”。公开资料记录人口约1,275,207，面积约88,000,000平方公里。扩展画像把公共空间、交通枢纽、城市辨识度、现代新区列为相对突出的城市基因线索。",
+    "summary": "塔那那利佛的公开定位是“马达加斯加首都”。公开资料记录人口约1,275,207，面积约88平方公里。扩展画像把公共空间、交通枢纽、城市辨识度、现代新区列为相对突出的城市基因线索。",
     "highlights": [
       "城市基因中公共空间的线索较突出",
       "城市基因中交通枢纽的线索较突出",
@@ -36124,7 +36124,7 @@
     ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lake%20Anosy%2C%20Central%20Antananarivo%2C%20Capital%20of%20Madagascar%2C%20Photo%20by%20Sascha%20Grabow.jpg",
     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Lake%20Anosy%2C%20Central%20Antananarivo%2C%20Capital%20of%20Madagascar%2C%20Photo%20by%20Sascha%20Grabow.jpg",
-    "area": 88000000,
+    "area": 88,
     "wikidataId": "Q3915",
     "climate": {
       "meanTemp": 18.566,
@@ -36163,7 +36163,7 @@
       "治理：公共空间、历史保护",
       "符号网络：公共交通、交通枢纽"
     ],
-    "narrative": "塔那那利佛在 Wikidata 中的简要描述为“马达加斯加首都”。公开资料记录人口约1,275,207，面积约88,000,000平方公里。关键词与结构化字段共同显示，公共空间、交通枢纽、城市辨识度是这座城市较突出的基因线索。",
+    "narrative": "塔那那利佛在 Wikidata 中的简要描述为“马达加斯加首都”。公开资料记录人口约1,275,207，面积约88平方公里。关键词与结构化字段共同显示，公共空间、交通枢纽、城市辨识度是这座城市较突出的基因线索。",
     "derivedProfile": "global-proxy-v2"
   },
   {
@@ -37171,7 +37171,7 @@
     "longitude": 2.1098,
     "population": 1496260,
     "profileLevel": "derived",
-    "summary": "尼亚美的公开定位是“尼日尔首都”。公开资料记录人口约1,496,260，面积约239,300,000平方公里。扩展画像把交通枢纽、公共空间、城市辨识度、现代新区列为相对突出的城市基因线索。",
+    "summary": "尼亚美的公开定位是“尼日尔首都”。公开资料记录人口约1,496,260，面积约239.3平方公里。扩展画像把交通枢纽、公共空间、城市辨识度、现代新区列为相对突出的城市基因线索。",
     "highlights": [
       "城市基因中交通枢纽的线索较突出",
       "城市基因中公共空间的线索较突出",
@@ -37260,7 +37260,7 @@
     ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Niamey%20from%20grand%20mosque%20theatre%202006.jpg",
     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Niamey%20from%20grand%20mosque%20theatre%202006.jpg",
-    "area": 239300000,
+    "area": 239.3,
     "wikidataId": "Q3674",
     "climate": {
       "meanTemp": 29.444,
@@ -37299,7 +37299,7 @@
       "治理：公共空间、历史保护",
       "符号网络：公共交通、交通枢纽"
     ],
-    "narrative": "尼亚美在 Wikidata 中的简要描述为“尼日尔首都”。公开资料记录人口约1,496,260，面积约239,300,000平方公里。关键词与结构化字段共同显示，交通枢纽、公共空间、城市辨识度是这座城市较突出的基因线索。",
+    "narrative": "尼亚美在 Wikidata 中的简要描述为“尼日尔首都”。公开资料记录人口约1,496,260，面积约239.3平方公里。关键词与结构化字段共同显示，交通枢纽、公共空间、城市辨识度是这座城市较突出的基因线索。",
     "derivedProfile": "global-proxy-v2"
   },
   {
@@ -41026,7 +41026,7 @@
     "longitude": -6.24889,
     "population": 592713,
     "profileLevel": "derived",
-    "summary": "都柏林的公开定位是“爱尔兰首都,有”欧洲的硅谷”之称”。公开资料记录人口约592,713，面积约114,990,000平方公里。扩展画像把交通枢纽、公共空间、城市辨识度、现代新区列为相对突出的城市基因线索。",
+    "summary": "都柏林的公开定位是“爱尔兰首都,有”欧洲的硅谷”之称”。公开资料记录人口约592,713，面积约114.99平方公里。扩展画像把交通枢纽、公共空间、城市辨识度、现代新区列为相对突出的城市基因线索。",
     "highlights": [
       "城市基因中交通枢纽的线索较突出",
       "城市基因中公共空间的线索较突出",
@@ -41116,7 +41116,7 @@
     ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dublin%20-%20aerial%20-%202025-07-07%2001.jpg",
     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Dublin%20-%20aerial%20-%202025-07-07%2001.jpg",
-    "area": 114990000,
+    "area": 114.99,
     "website": "http://www.dublincity.ie",
     "wikidataId": "Q1761",
     "climate": {
@@ -41156,7 +41156,7 @@
       "治理：公共空间、历史保护",
       "符号网络：公共交通、交通枢纽"
     ],
-    "narrative": "都柏林在 Wikidata 中的简要描述为“爱尔兰首都,有”欧洲的硅谷”之称”。公开资料记录人口约592,713，面积约114,990,000平方公里。关键词与结构化字段共同显示，交通枢纽、公共空间、城市辨识度是这座城市较突出的基因线索。",
+    "narrative": "都柏林在 Wikidata 中的简要描述为“爱尔兰首都,有”欧洲的硅谷”之称”。公开资料记录人口约592,713，面积约114.99平方公里。关键词与结构化字段共同显示，交通枢纽、公共空间、城市辨识度是这座城市较突出的基因线索。",
     "derivedProfile": "global-proxy-v2"
   },
   {
@@ -44301,7 +44301,7 @@
     "longitude": 18.55496,
     "population": 889231,
     "profileLevel": "derived",
-    "summary": "班吉的公开定位是“中非共和国首都”。公开资料记录人口约889,231，面积约67,339,690平方公里。扩展画像把公共空间、城市辨识度、交通枢纽、现代新区列为相对突出的城市基因线索。",
+    "summary": "班吉的公开定位是“中非共和国首都”。公开资料记录人口约889,231，面积约67.34平方公里。扩展画像把公共空间、城市辨识度、交通枢纽、现代新区列为相对突出的城市基因线索。",
     "highlights": [
       "城市基因中公共空间的线索较突出",
       "城市基因中城市辨识度的线索较突出",
@@ -44390,7 +44390,7 @@
     ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bangui%20City%20Centre.jpg",
     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Bangui%20City%20Centre.jpg",
-    "area": 67339690,
+    "area": 67.34,
     "wikidataId": "Q3832",
     "climate": {
       "meanTemp": 25.192,
@@ -44429,7 +44429,7 @@
       "治理：公共空间、历史保护",
       "符号网络：公共交通、城市辨识度"
     ],
-    "narrative": "班吉在 Wikidata 中的简要描述为“中非共和国首都”。公开资料记录人口约889,231，面积约67,339,690平方公里。关键词与结构化字段共同显示，公共空间、城市辨识度、交通枢纽是这座城市较突出的基因线索。",
+    "narrative": "班吉在 Wikidata 中的简要描述为“中非共和国首都”。公开资料记录人口约889,231，面积约67.34平方公里。关键词与结构化字段共同显示，公共空间、城市辨识度、交通枢纽是这座城市较突出的基因线索。",
     "derivedProfile": "global-proxy-v2"
   },
   {
@@ -44443,7 +44443,7 @@
     "longitude": -13.2356,
     "population": 951000,
     "profileLevel": "derived",
-    "summary": "弗里敦的公开定位是“塞拉利昂首都”。公开资料记录人口约951,000，面积约357,000,000平方公里。扩展画像把滨水日常、交通枢纽、公共空间、城市辨识度列为相对突出的城市基因线索。",
+    "summary": "弗里敦的公开定位是“塞拉利昂首都”。公开资料记录人口约951,000，面积约357平方公里。扩展画像把滨水日常、交通枢纽、公共空间、城市辨识度列为相对突出的城市基因线索。",
     "highlights": [
       "城市基因中滨水日常的线索较突出",
       "城市基因中交通枢纽的线索较突出",
@@ -44533,7 +44533,7 @@
     ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Freetown-aerialview.jpg",
     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Freetown-aerialview.jpg",
-    "area": 357000000,
+    "area": 357,
     "website": "https://fcc.gov.sl/",
     "wikidataId": "Q3780",
     "climate": {
@@ -44573,7 +44573,7 @@
       "治理：公共空间、历史保护",
       "符号网络：公共交通、交通枢纽"
     ],
-    "narrative": "弗里敦在 Wikidata 中的简要描述为“塞拉利昂首都”。公开资料记录人口约951,000，面积约357,000,000平方公里。关键词与结构化字段共同显示，滨水日常、交通枢纽、公共空间是这座城市较突出的基因线索。",
+    "narrative": "弗里敦在 Wikidata 中的简要描述为“塞拉利昂首都”。公开资料记录人口约951,000，面积约357平方公里。关键词与结构化字段共同显示，滨水日常、交通枢纽、公共空间是这座城市较突出的基因线索。",
     "derivedProfile": "global-proxy-v2"
   },
   {
@@ -45736,7 +45736,7 @@
     "longitude": 10.16579,
     "population": 602560,
     "profileLevel": "derived",
-    "summary": "突尼斯的公开定位是“突尼斯共和国首都”。公开资料记录人口约602,560，面积约212,630,000平方公里。扩展画像把公共空间、交通枢纽、城市辨识度、现代新区列为相对突出的城市基因线索。",
+    "summary": "突尼斯的公开定位是“突尼斯共和国首都”。公开资料记录人口约602,560，面积约212.63平方公里。扩展画像把公共空间、交通枢纽、城市辨识度、现代新区列为相对突出的城市基因线索。",
     "highlights": [
       "城市基因中公共空间的线索较突出",
       "城市基因中交通枢纽的线索较突出",
@@ -45826,7 +45826,7 @@
     ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Panoramique%20du%20centre%20de%20Tunis%20%283197369985%29%20%28cropped%29.jpg",
     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Panoramique%20du%20centre%20de%20Tunis%20%283197369985%29%20%28cropped%29.jpg",
-    "area": 212630000,
+    "area": 212.63,
     "website": "http://www.commune-tunis.gov.tn/",
     "wikidataId": "Q3572",
     "climate": {
@@ -45866,7 +45866,7 @@
       "治理：公共空间、历史保护",
       "符号网络：公共交通、交通枢纽"
     ],
-    "narrative": "突尼斯在 Wikidata 中的简要描述为“突尼斯共和国首都”。公开资料记录人口约602,560，面积约212,630,000平方公里。关键词与结构化字段共同显示，公共空间、交通枢纽、城市辨识度是这座城市较突出的基因线索。",
+    "narrative": "突尼斯在 Wikidata 中的简要描述为“突尼斯共和国首都”。公开资料记录人口约602,560，面积约212.63平方公里。关键词与结构化字段共同显示，公共空间、交通枢纽、城市辨识度是这座城市较突出的基因线索。",
     "derivedProfile": "global-proxy-v2"
   },
   {
@@ -47737,7 +47737,7 @@
     "longitude": 79.84868,
     "population": 647557,
     "profileLevel": "curated",
-    "summary": "科伦坡的公开定位是“斯里蘭卡城市”。公开资料记录人口约647,557，面积约37,321,728平方公里。扩展画像把滨水日常、港口经济、交通枢纽、公共空间列为相对突出的城市基因线索。",
+    "summary": "科伦坡的公开定位是“斯里蘭卡城市”。公开资料记录人口约647,557，面积约37.32平方公里。扩展画像把滨水日常、港口经济、交通枢纽、公共空间列为相对突出的城市基因线索。",
     "highlights": [
       "城市基因中滨水日常的线索较突出",
       "城市基因中港口经济的线索较突出",
@@ -47827,7 +47827,7 @@
     ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Colombo%20skyline%202024.jpg",
     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Colombo%20skyline%202024.jpg",
-    "area": 37321728,
+    "area": 37.32,
     "website": "http://www.cmc.lk/",
     "wikidataId": "Q35381",
     "climate": {
@@ -47867,7 +47867,7 @@
       "治理：公共空间、历史保护",
       "符号网络：公共交通、交通枢纽"
     ],
-    "narrative": "科伦坡在 Wikidata 中的简要描述为“斯里蘭卡城市”。公开资料记录人口约647,557，面积约37,321,728平方公里。关键词与结构化字段共同显示，滨水日常、港口经济、交通枢纽是这座城市较突出的基因线索。",
+    "narrative": "科伦坡在 Wikidata 中的简要描述为“斯里蘭卡城市”。公开资料记录人口约647,557，面积约37.32平方公里。关键词与结构化字段共同显示，滨水日常、港口经济、交通枢纽是这座城市较突出的基因线索。",
     "derivedProfile": "global-proxy-v2"
   },
   {
@@ -52164,7 +52164,7 @@
     "longitude": 17.08323,
     "population": 486169,
     "profileLevel": "derived",
-    "summary": "温得和克的公开定位是“纳米比亚的首都”。公开资料记录人口约486,169，面积约5,133,000,000平方公里。扩展画像把城市辨识度、公共空间、交通枢纽、现代新区列为相对突出的城市基因线索。",
+    "summary": "温得和克的公开定位是“纳米比亚的首都”。公开资料记录人口约486,169，面积约5133平方公里。扩展画像把城市辨识度、公共空间、交通枢纽、现代新区列为相对突出的城市基因线索。",
     "highlights": [
       "城市基因中城市辨识度的线索较突出",
       "城市基因中公共空间的线索较突出",
@@ -52254,7 +52254,7 @@
     ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Windhoek-Skyline.jpg",
     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Windhoek-Skyline.jpg",
-    "area": 5133000000,
+    "area": 5133,
     "website": "https://www.windhoekcc.org.na/",
     "wikidataId": "Q3935",
     "climate": {
@@ -52294,7 +52294,7 @@
       "治理：公共空间、历史保护",
       "符号网络：公共交通、城市辨识度"
     ],
-    "narrative": "温得和克在 Wikidata 中的简要描述为“纳米比亚的首都”。公开资料记录人口约486,169，面积约5,133,000,000平方公里。关键词与结构化字段共同显示，城市辨识度、公共空间、交通枢纽是这座城市较突出的基因线索。",
+    "narrative": "温得和克在 Wikidata 中的简要描述为“纳米比亚的首都”。公开资料记录人口约486,169，面积约5133平方公里。关键词与结构化字段共同显示，城市辨识度、公共空间、交通枢纽是这座城市较突出的基因线索。",
     "derivedProfile": "global-proxy-v2"
   },
   {
@@ -53446,7 +53446,7 @@
     "longitude": 51.53096,
     "population": 1186023,
     "profileLevel": "curated",
-    "summary": "多哈的公开定位是“卡塔尔的首都”。公开资料记录人口约1,186,023，面积约132,000,000平方公里。扩展画像把滨水日常、港口经济、交通枢纽、公共空间列为相对突出的城市基因线索。",
+    "summary": "多哈的公开定位是“卡塔尔的首都”。公开资料记录人口约1,186,023，面积约132平方公里。扩展画像把滨水日常、港口经济、交通枢纽、公共空间列为相对突出的城市基因线索。",
     "highlights": [
       "城市基因中滨水日常的线索较突出",
       "城市基因中港口经济的线索较突出",
@@ -53536,7 +53536,7 @@
     ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Doha%20skyline%20in%20the%20morning%20%2812544910974%29.jpg",
     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Doha%20skyline%20in%20the%20morning%20%2812544910974%29.jpg",
-    "area": 132000000,
+    "area": 132,
     "website": "https://visitqatar.com/fr-fr/about-qatar/doha",
     "wikidataId": "Q3861",
     "climate": {
@@ -53576,7 +53576,7 @@
       "治理：公共空间、历史保护",
       "符号网络：公共交通、交通枢纽"
     ],
-    "narrative": "多哈在 Wikidata 中的简要描述为“卡塔尔的首都”。公开资料记录人口约1,186,023，面积约132,000,000平方公里。关键词与结构化字段共同显示，滨水日常、港口经济、交通枢纽是这座城市较突出的基因线索。",
+    "narrative": "多哈在 Wikidata 中的简要描述为“卡塔尔的首都”。公开资料记录人口约1,186,023，面积约132平方公里。关键词与结构化字段共同显示，滨水日常、港口经济、交通枢纽是这座城市较突出的基因线索。",
     "derivedProfile": "global-proxy-v2"
   },
   {
@@ -58017,7 +58017,7 @@
     "longitude": 57.49889,
     "population": 149194,
     "profileLevel": "derived",
-    "summary": "路易港的公开定位是“模里西斯首都”。公开资料记录人口约149,194，面积约46,700,000平方公里。扩展画像把港口经济、滨水日常、公共空间、城市辨识度列为相对突出的城市基因线索。",
+    "summary": "路易港的公开定位是“模里西斯首都”。公开资料记录人口约149,194，面积约46.7平方公里。扩展画像把港口经济、滨水日常、公共空间、城市辨识度列为相对突出的城市基因线索。",
     "highlights": [
       "城市基因中港口经济的线索较突出",
       "城市基因中滨水日常的线索较突出",
@@ -58107,7 +58107,7 @@
     ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mauritius%20port%20louis.jpg",
     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Mauritius%20port%20louis.jpg",
-    "area": 46700000,
+    "area": 46.7,
     "website": "https://mccpl.mu/",
     "wikidataId": "Q3929",
     "climate": {
@@ -58147,7 +58147,7 @@
       "治理：公共空间、历史保护",
       "符号网络：公共交通、城市辨识度"
     ],
-    "narrative": "路易港在 Wikidata 中的简要描述为“模里西斯首都”。公开资料记录人口约149,194，面积约46,700,000平方公里。关键词与结构化字段共同显示，港口经济、滨水日常、公共空间是这座城市较突出的基因线索。",
+    "narrative": "路易港在 Wikidata 中的简要描述为“模里西斯首都”。公开资料记录人口约149,194，面积约46.7平方公里。关键词与结构化字段共同显示，港口经济、滨水日常、公共空间是这座城市较突出的基因线索。",
     "derivedProfile": "global-proxy-v2"
   },
   {
@@ -60008,7 +60008,7 @@
     "longitude": -59.62021,
     "population": 98511,
     "profileLevel": "derived",
-    "summary": "布里奇顿的公开定位是“巴巴多斯首都和最大城市”。公开资料记录人口约98,511，面积约38,849,821平方公里。扩展画像把滨水日常、公共空间、城市辨识度、港口经济列为相对突出的城市基因线索。",
+    "summary": "布里奇顿的公开定位是“巴巴多斯首都和最大城市”。公开资料记录人口约98,511，面积约38.85平方公里。扩展画像把滨水日常、公共空间、城市辨识度、港口经济列为相对突出的城市基因线索。",
     "highlights": [
       "城市基因中滨水日常的线索较突出",
       "城市基因中公共空间的线索较突出",
@@ -60098,7 +60098,7 @@
     ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bridgetown%20aerial.JPG",
     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Bridgetown%20aerial.JPG",
-    "area": 38849821,
+    "area": 38.85,
     "website": "http://www.barbados.org/btown.htm",
     "wikidataId": "Q36168",
     "climate": {
@@ -60138,7 +60138,7 @@
       "治理：公共空间、历史保护",
       "符号网络：公共交通、城市辨识度"
     ],
-    "narrative": "布里奇顿在 Wikidata 中的简要描述为“巴巴多斯首都和最大城市”。公开资料记录人口约98,511，面积约38,849,821平方公里。关键词与结构化字段共同显示，滨水日常、公共空间、城市辨识度是这座城市较突出的基因线索。",
+    "narrative": "布里奇顿在 Wikidata 中的简要描述为“巴巴多斯首都和最大城市”。公开资料记录人口约98,511，面积约38.85平方公里。关键词与结构化字段共同显示，滨水日常、公共空间、城市辨识度是这座城市较突出的基因线索。",
     "derivedProfile": "global-proxy-v2"
   },
   {
@@ -61156,7 +61156,7 @@
     "longitude": 114.94006,
     "population": 50000,
     "profileLevel": "derived",
-    "summary": "斯里巴加湾市的公开定位是“文莱首都”。公开资料记录人口约50,000，面积约100,360,000平方公里。扩展画像把公共空间、城市辨识度、滨水日常、农业底色列为相对突出的城市基因线索。",
+    "summary": "斯里巴加湾市的公开定位是“文莱首都”。公开资料记录人口约50,000，面积约100.36平方公里。扩展画像把公共空间、城市辨识度、滨水日常、农业底色列为相对突出的城市基因线索。",
     "highlights": [
       "城市基因中公共空间的线索较突出",
       "城市基因中城市辨识度的线索较突出",
@@ -61246,7 +61246,7 @@
     ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sultan%20Omar%20Ali%20Saifuddin%20Mosque%2002.jpg",
     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Sultan%20Omar%20Ali%20Saifuddin%20Mosque%2002.jpg",
-    "area": 100360000,
+    "area": 100.36,
     "website": "http://www.municipal-bsb.gov.bn/",
     "wikidataId": "Q9279",
     "climate": {
@@ -61286,7 +61286,7 @@
       "治理：公共空间、历史保护",
       "符号网络：公共交通、城市辨识度"
     ],
-    "narrative": "斯里巴加湾市在 Wikidata 中的简要描述为“文莱首都”。公开资料记录人口约50,000，面积约100,360,000平方公里。关键词与结构化字段共同显示，公共空间、城市辨识度、滨水日常是这座城市较突出的基因线索。",
+    "narrative": "斯里巴加湾市在 Wikidata 中的简要描述为“文莱首都”。公开资料记录人口约50,000，面积约100.36平方公里。关键词与结构化字段共同显示，公共空间、城市辨识度、滨水日常是这座城市较突出的基因线索。",
     "derivedProfile": "global-proxy-v2"
   },
   {
@@ -65863,7 +65863,7 @@
     "longitude": -88.76401,
     "population": 20754,
     "profileLevel": "derived",
-    "summary": "贝尔墨邦的公开定位是“伯利兹的首都”。公开资料记录人口约20,754，面积约32,780,000平方公里。扩展画像把公共空间、城市辨识度、农业底色、社区生活列为相对突出的城市基因线索。",
+    "summary": "贝尔墨邦的公开定位是“伯利兹的首都”。公开资料记录人口约20,754，面积约32.78平方公里。扩展画像把公共空间、城市辨识度、农业底色、社区生活列为相对突出的城市基因线索。",
     "highlights": [
       "城市基因中公共空间的线索较突出",
       "城市基因中城市辨识度的线索较突出",
@@ -65953,7 +65953,7 @@
     ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Belmopan%20Parliament.jpg",
     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Belmopan%20Parliament.jpg",
-    "area": 32780000,
+    "area": 32.78,
     "website": "http://www.belmopancityonline.com/",
     "wikidataId": "Q3043",
     "climate": {
@@ -65993,7 +65993,7 @@
       "治理：公共空间、历史保护",
       "符号网络：公共交通、城市辨识度"
     ],
-    "narrative": "贝尔墨邦在 Wikidata 中的简要描述为“伯利兹的首都”。公开资料记录人口约20,754，面积约32,780,000平方公里。关键词与结构化字段共同显示，公共空间、城市辨识度、农业底色是这座城市较突出的基因线索。",
+    "narrative": "贝尔墨邦在 Wikidata 中的简要描述为“伯利兹的首都”。公开资料记录人口约20,754，面积约32.78平方公里。关键词与结构化字段共同显示，公共空间、城市辨识度、农业底色是这座城市较突出的基因线索。",
     "derivedProfile": "global-proxy-v2"
   },
   {

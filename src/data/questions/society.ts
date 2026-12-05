@@ -320,8 +320,8 @@ export const societyQuestions: Question[] = [
       signals: [signal('quietness', 0.9, 0.8), signal('communityLife', 0.75, 0.65)],
     },
     {
-      label: '尊重差异，减少不必要接触',
-      description: '你认可不同习惯，但更愿意各过各的，少解释少来往。',
+      label: '尊重差异，保持礼貌距离',
+      description: '你认可不同习惯，也愿意在需要时说明边界，平时各过各的。',
       signals: [signal('diversity', 0.6, 0.55), signal('quietness', 0.8, 0.7)],
     },
   ]),

@@ -40,14 +40,17 @@ describe('题库 v3', () => {
     expect(new Set(questions.map((question) => `${question.category}:${question.facet}`)).size).toBe(questions.length);
   });
 
-  it('每个维度都有低、中、高目标覆盖，避免题目只会推高所有偏好', () => {
+  it('每个维度都有可用的偏好方向，社会赞许特征不强迫玩家选择低值', () => {
+    const universalFeatures = new Set(['safety', 'familyFriendly']);
+    const issues: string[] = [];
     for (const feature of FEATURE_KEYS) {
       const targets = questions.flatMap((question) => question.options.flatMap((option) => option.signals.filter((signal) => signal.feature === feature).map((signal) => signal.target)));
-      expect(targets.length, feature).toBeGreaterThanOrEqual(3);
-      expect(Math.min(...targets), `${feature} 低值`).toBeLessThanOrEqual(0.3);
-      expect(Math.max(...targets), `${feature} 高值`).toBeGreaterThanOrEqual(0.7);
-      expect(targets.some((target) => target >= 0.35 && target <= 0.65), `${feature} 中值`).toBe(true);
+      if (targets.length < 3) issues.push(`${feature} 覆盖不足`);
+      if (!universalFeatures.has(feature) && Math.min(...targets) > 0.3) issues.push(`${feature} 缺少低值`);
+      if (Math.max(...targets) < 0.7) issues.push(`${feature} 缺少高值`);
+      if (!targets.some((target) => target >= 0.35 && target <= 0.65)) issues.push(`${feature} 缺少中值`);
     }
+    expect(issues).toEqual([]);
   });
 
   it('玩家判为低质量或前置过强的题已退出正式题库', () => {

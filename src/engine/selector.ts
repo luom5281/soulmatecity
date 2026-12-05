@@ -73,26 +73,11 @@ function activeSubset(state: MatchState, cities: City[], maxCities?: number): Ac
 }
 
 export function questionDiscrimination(state: MatchState, subset: ActiveSubset, question: Question): number {
-  const byFeature = new Map<FeatureKey, number[]>();
-  for (const option of normalizeQuestionAnswers(question)) {
-    for (const signal of option.signals) {
-      const targets = byFeature.get(signal.feature) ?? [];
-      targets.push(signal.target);
-      byFeature.set(signal.feature, targets);
-    }
-  }
-  let score = 0;
-  for (const [feature, targets] of byFeature) {
-    const stat = state.featureStats[feature];
-    if (!stat) continue;
-    let mean = 0;
-    for (let index = 0; index < subset.cities.length; index += 1) mean += subset.cities[index].features[feature] * subset.posterior[index];
-    let variance = 0;
-    for (let index = 0; index < subset.cities.length; index += 1) variance += subset.posterior[index] * (subset.cities[index].features[feature] - mean) ** 2;
-    const spread = targets.length ? Math.max(...targets) - Math.min(...targets) : 0;
-    score += stat.weight * Math.sqrt(Math.max(0, variance)) * spread;
-  }
-  return score;
+  // 直接比较答题前后候选分布的熵，才能识别“不同选项分别指向不同特征”的题。
+  // 旧算法只检查同一特征内各选项的目标差，遇到海滨/山地/城市中心这类题会误判为 0。
+  const before = entropy(subset.posterior);
+  const after = expectedEntropy(state, subset.cities, question, subset);
+  return Math.max(0, before - after);
 }
 
 export function expectedEntropy(state: MatchState, cities: City[], question: Question, subset = activeSubset(state, cities)): number {
@@ -225,7 +210,7 @@ export function selectNextQuestion(
       const lowCoverage = groups.reduce((sum, group) => sum + Math.max(0, 3 - (groupCounts.get(group) ?? 0)), 0);
       const questionFeatures = new Set([...vector.keys()]);
       const missingCore = CORE_FEATURES.reduce((sum, feature) => sum + (questionFeatures.has(feature) && (featureMentions.get(feature) ?? 0) < 3 ? 1 : 0), 0);
-      const gain = state.evidenceCount >= 12
+      const gain = state.evidenceCount >= 32
         ? Math.max(0, currentEntropy - expectedEntropy(state, cities, question, working))
         : fastDiscrimination(question);
       const noveltyPenalty = 1 - 0.5 * Math.max(0, maxSimilarity - 0.6);

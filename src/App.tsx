@@ -251,8 +251,8 @@ export function App() {
           </article>
           <article className="method-item">
             <span className="method-item__index">03</span>
-            <h2>到 90% 才给出名字</h2>
-            <p>如果线索不够，会如实保留悬念，不把猜测包装成命中注定。</p>
+            <h2>90% 才自动揭晓</h2>
+            <p>答满 60 题仍不够确定时，会保留前五候选，不把猜测包装成命中注定。</p>
           </article>
         </section>
 

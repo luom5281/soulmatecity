@@ -30,7 +30,8 @@ for (const city of cities) {
     city.imageSourceUrl = city.imageUrl.replace('/wiki/Special:FilePath/', '/wiki/File:');
   }
   if (Number(wiki?.population) > 0) city.population = Number(wiki.population);
-  if (Number(wiki?.area) > 0) city.area = Number(wiki.area);
+  const wikiArea = Number(wiki?.area);
+  if (wikiArea > 0) city.area = wikiArea > 1_000_000 ? wikiArea / 1_000_000 : wikiArea;
   if (wiki?.website) city.website = String(wiki.website);
   if (wiki?.qid) city.wikidataId = `Q${wiki.qid}`;
   if (wiki?.qid && !city.sources.includes(`https://www.wikidata.org/wiki/Q${wiki.qid}`)) city.sources.push(`https://www.wikidata.org/wiki/Q${wiki.qid}`);

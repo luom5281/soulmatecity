@@ -947,7 +947,7 @@ export const localDistinctionQuestions: Question[] = [
       signals: [signal('communityLife', 0.85, 0.8), signal('religiousHeritage', 0.75, 0.72), signal('festivalCulture', 0.8, 0.76)],
     },
     {
-      label: '尊重但不参加，保持安静',
+      label: '送一份心意，按自己的节奏参与',
       description: '知道仪式的重要性，但更希望生活边界清楚、互不打扰。',
       signals: [signal('diversity', 0.72, 0.7), signal('quietness', 0.68, 0.66)],
     },

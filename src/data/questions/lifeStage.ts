@@ -371,8 +371,8 @@ export const lifeStageQuestions: Question[] = [
       signals: [signal('transit', 0.85, 0.75), signal('affordability', 0.35, 0.6)],
     },
     {
-      label: '线上问诊为主，不必靠近医院',
-      description: '日常问题可以远程处理，更看重安静和住房成本。',
+      label: '线上问诊为主，时间更多留给工作和家庭',
+      description: '日常问题可以远程处理，把更多时间留给安静生活和家庭安排。',
       signals: [signal('safety', 0.45, 0.5), signal('quietness', 0.7, 0.6)],
     },
   ]),
